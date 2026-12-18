@@ -994,57 +994,103 @@
         <div class="slide-body">
           <div class="split-55-45 flex-1">
             <!-- Interactive SVG BCG Matrix -->
-            <div class="svg-stage anim d2">
-              <svg viewBox="0 0 564 392" aria-label="Stanley BCG Matrisi">
+            <div class="svg-stage anim d2" style="flex-direction:column; gap:6px;">
+              <svg viewBox="0 0 580 412" aria-label="Stanley BCG Matrisi">
+                <defs>
+                  <marker id="arrStar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 8 5 L 0 9 z" fill="#a8611a" />
+                  </marker>
+                  <marker id="arrQm" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 8 5 L 0 9 z" fill="#2a4d69" />
+                  </marker>
+                  <marker id="arrDog" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 8 5 L 0 9 z" fill="#a93f37" />
+                  </marker>
+                  <marker id="arrCow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 8 5 L 0 9 z" fill="#1b3b2b" />
+                  </marker>
+                </defs>
+
                 <!-- Quadrants -->
-                <rect x="60" y="20" width="242" height="160" rx="12" fill="#fef6e4" stroke="#e09a4a" stroke-opacity="0.45" />
-                <rect x="310" y="20" width="242" height="160" rx="12" fill="#edf4fa" stroke="#2a4d69" stroke-opacity="0.38" />
-                <rect x="60" y="188" width="242" height="160" rx="12" fill="#e8f4ec" stroke="#25503b" stroke-opacity="0.45" />
-                <rect x="310" y="188" width="242" height="160" rx="12" fill="#fceeed" stroke="#c4564d" stroke-opacity="0.4" />
+                <rect x="60" y="18" width="248" height="166" rx="12" fill="#fef6e4" stroke="#e09a4a" stroke-opacity="0.45" />
+                <rect x="316" y="18" width="248" height="166" rx="12" fill="#edf4fa" stroke="#2a4d69" stroke-opacity="0.38" />
+                <rect x="60" y="192" width="248" height="166" rx="12" fill="#e8f4ec" stroke="#25503b" stroke-opacity="0.45" />
+                <rect x="316" y="192" width="248" height="166" rx="12" fill="#fceeed" stroke="#c4564d" stroke-opacity="0.4" />
 
                 <!-- Quadrant Titles -->
-                <text x="72" y="40" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#a8611a">★ YILDIZLAR (Geliştir / Koru)</text>
-                <text x="322" y="40" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#2a4d69">? SORU İŞARETLERİ (Geliştir / Sat)</text>
-                <text x="72" y="208" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#1b3b2b">$ NAKİT İNEKLERİ (KORU!)</text>
-                <text x="322" y="208" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#a93f37">✕ KÖPEKLER (Hasat / Sat-Kurtul)</text>
+                <text x="72" y="38" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#a8611a">★ YILDIZLAR (Geliştir / Koru)</text>
+                <text x="328" y="38" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#2a4d69">? SORU İŞARETLERİ (Geliştir / Sat)</text>
+                <text x="72" y="212" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#1b3b2b">$ NAKİT İNEKLERİ (KORU!)</text>
+                <text x="328" y="212" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="800" fill="#a93f37">✕ KÖPEKLER (Hasat / Sat-Kurtul)</text>
 
-                <!-- 1.0x Market Leader Divider -->
-                <line x1="306" y1="14" x2="306" y2="354" stroke="#141f19" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.45" />
-                <text x="306" y="370" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#141f19">1,0x (Pazar Lideri Eşiği)</text>
+                <!-- 1.0x Market Leader Divider & Growth Threshold -->
+                <line x1="312" y1="14" x2="312" y2="362" stroke="#141f19" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.45" />
+                <line x1="56" y1="188" x2="566" y2="188" stroke="#141f19" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.32" />
+                <text x="53" y="191" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="#5a6c62">%10</text>
+                <text x="53" y="30" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="#5a6c62">%20+</text>
+                <text x="53" y="354" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="#5a6c62">%0</text>
+                <text x="312" y="376" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#141f19">1,0x (Pazar Lideri Eşiği)</text>
 
                 <!-- Axes Labels -->
-                <text x="18" y="184" text-anchor="middle" transform="rotate(-90 18 184)" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#5a6c62">PAZAR BÜYÜME ORANI (Düşük → Yüksek)</text>
-                <text x="176" y="385" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#1b3b2b">← YÜKSEK GÖRECELİ PAY (&gt;1,0x)</text>
-                <text x="438" y="385" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#5a6c62">DÜŞÜK GÖRECELİ PAY (&lt;1,0x) →</text>
+                <text x="15" y="188" text-anchor="middle" transform="rotate(-90 15 188)" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#5a6c62">PAZAR BÜYÜME ORANI (Düşük → Yüksek)</text>
+                <text x="176" y="392" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700" fill="#1b3b2b">← YÜKSEK GÖRECELİ PAY (2,5x – 1,0x)</text>
+                <text x="446" y="392" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700" fill="#5a6c62">DÜŞÜK GÖRECELİ PAY (1,0x – 0,1x) →</text>
 
-                <!-- Clickable Bubbles -->
-                <g class="map-node active" data-inspect-group="bcg" data-inspect-key="star" transform="translate(180, 110)">
-                  <circle class="ring" r="48" fill="none" stroke="#c77b2c" stroke-width="2.5" opacity="0.9" />
-                  <circle r="41" fill="#c77b2c" />
-                  <text y="-4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11.5" font-weight="800" fill="#fff">Quencher</text>
-                  <text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" fill="#fff3e0">H2.0 &amp; ProTour</text>
+                <!-- Trajectory Arrows (Gidişat Yönleri) -->
+                <!-- Quencher: maturing slightly downward toward Cash Cow through open right lane (x=240..298) -->
+                <path d="M 234 162 Q 252 192 254 226" fill="none" stroke="#a8611a" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrStar)" />
+                <text x="256" y="241" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a8611a">Olgunlaşma</text>
+
+                <!-- Classic Legendary: steady leader cash funding flow cleanly below Quencher to Question Mark -->
+                <path d="M 174 294 C 282 292, 344 222, 418 136" fill="none" stroke="#1b3b2b" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.52" marker-end="url(#arrCow)" />
+                <text x="366" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#1b3b2b" opacity="0.78">Nakit fonu ↗</text>
+
+                <!-- Soğutucu & AeroLight: moving left toward Stars with 2025-26 investment -->
+                <path d="M 410 92 L 330 88" fill="none" stroke="#2a4d69" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrQm)" />
+                <text x="370" y="79" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#2a4d69">Yıldıza yatırım</text>
+
+                <!-- Switchback & Barware: shrinking down-right toward divestment -->
+                <path d="M 488 306 L 526 332" fill="none" stroke="#a93f37" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrDog)" />
+                <text x="518" y="348" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a93f37">Çıkış / Daralma</text>
+
+                <!-- Clickable Share-Scaled Bubbles -->
+                <!-- 1. Quencher: LARGEST (~65% portfolio weight), high share (~1.8x), cooling toward mid-growth -->
+                <g class="map-node active" data-inspect-group="bcg" data-inspect-key="star" transform="translate(202, 112)">
+                  <circle class="ring" r="57" fill="none" stroke="#c77b2c" stroke-width="2.5" opacity="0.92" />
+                  <circle r="50" fill="#c77b2c" />
+                  <text y="-10" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="800" fill="#fff">Quencher</text>
+                  <text y="6" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" fill="#fff3e0">H2.0 &amp; ProTour</text>
+                  <text y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="#ffe4bc">~%65 pay</text>
                 </g>
 
-                <g class="map-node" data-inspect-group="bcg" data-inspect-key="qm" transform="translate(430, 110)">
-                  <circle class="ring" r="41" fill="none" stroke="#2a4d69" stroke-width="2" opacity="0.3" />
-                  <circle r="35" fill="#2a4d69" />
-                  <text y="-3" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="800" fill="#fff">Soğutucu</text>
-                  <text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.5" fill="#d9eaf7">&amp; AeroLight</text>
+                <!-- 2. Classic Legendary: SECOND LARGEST (~22% portfolio weight), highest relative share (~2.5x, far left), mature low growth -->
+                <g class="map-node" data-inspect-group="bcg" data-inspect-key="cow" transform="translate(128, 294)">
+                  <circle class="ring" r="44" fill="none" stroke="#1b3b2b" stroke-width="2" opacity="0.35" />
+                  <circle r="38" fill="#1b3b2b" />
+                  <text y="-7" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="800" fill="#fff">Classic</text>
+                  <text y="7" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.5" fill="#c8e3d2">Legendary</text>
+                  <text y="20" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a7d7bc">~%22 pay</text>
                 </g>
 
-                <g class="map-node" data-inspect-group="bcg" data-inspect-key="cow" transform="translate(180, 278)">
-                  <circle class="ring" r="46" fill="none" stroke="#1b3b2b" stroke-width="2" opacity="0.3" />
-                  <circle r="39" fill="#1b3b2b" />
-                  <text y="-4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11.5" font-weight="800" fill="#fff">Classic</text>
-                  <text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" fill="#c8e3d2">Legendary</text>
+                <!-- 3. Soğutucu & AeroLight: MEDIUM-SMALL (~9% portfolio weight), high growth, low relative share vs YETI -->
+                <g class="map-node" data-inspect-group="bcg" data-inspect-key="qm" transform="translate(446, 94)">
+                  <circle class="ring" r="34" fill="none" stroke="#2a4d69" stroke-width="2" opacity="0.35" />
+                  <circle r="29" fill="#2a4d69" />
+                  <text y="-4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.2" font-weight="800" fill="#fff">Soğutucu</text>
+                  <text y="8" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="8.5" fill="#d9eaf7">&amp; AeroLight</text>
+                  <text y="45" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#2a4d69">~%9 pay</text>
                 </g>
 
-                <g class="map-node" data-inspect-group="bcg" data-inspect-key="dog" transform="translate(430, 278)">
-                  <circle class="ring" r="42" fill="none" stroke="#a93f37" stroke-width="2" opacity="0.3" />
-                  <circle r="36" fill="#a93f37" />
-                  <text y="-3" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" font-weight="800" fill="#fff">Switchback</text>
-                  <text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9" fill="#ffd9d6">&amp; Niş Barware</text>
+                <!-- 4. Switchback & Barware: SMALLEST (~4% portfolio weight), low/declining growth, very low share -->
+                <g class="map-node" data-inspect-group="bcg" data-inspect-key="dog" transform="translate(468, 294)">
+                  <circle class="ring" r="25" fill="none" stroke="#a93f37" stroke-width="2" opacity="0.35" />
+                  <circle r="20" fill="#a93f37" />
+                  <text y="3" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="800" fill="#fff">~%4</text>
+                  <text y="-30" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.5" font-weight="800" fill="#a93f37">Switchback &amp; Barware</text>
                 </g>
+
+                <!-- Legend strip -->
+                <text x="60" y="408" font-family="Plus Jakarta Sans,sans-serif" font-size="9.5" font-weight="600" fill="#5a6c62">◯ Daire boyutu: Portföy satış/pay ağırlığı (tahmini)   ·   ⇢ Kesikli ok: 2025–26 gidişat yönü</text>
               </svg>
             </div>
 
@@ -1055,39 +1101,39 @@
                   <span class="badge badge-copper">★ YILDIZ · STRATEJİ: GELİŞTİR / KORU</span>
                   <div class="card-title mt-8">Quencher H2.0 &amp; Quencher ProTour</div>
                   <ul class="clean-list mt-4">
-                    <li><strong>Pazar Liderine Göre Konum:</strong> Hızlı büyüyen yaşam tarzı/tumbler kategorisinde Owala, Hydro Flask ve YETI karşısında en yüksek bilinirlik ve göreceli paya sahip öncü seri (nitel sektör varsayımı).</li>
-                    <li><strong>Neden Yatırım Gerekir?</strong> Yıldızlar liderliği korumak için yüksek nakit tüketir: sızdırmaz ProTour inovasyonu, Messi iş birliği ve Avrupa/Türkiye açılımı ile pay korunmalıdır.</li>
+                    <li><strong>Boyut (~%65 ağırlık) &amp; Konum:</strong> Portföyün en büyük ciro motoru; yaşam tarzı tumbler kategorisinde lider göreceli paya (~1,8x) sahip.</li>
+                    <li><strong>Gidişat (↓ Olgunlaşma):</strong> ABD pazarında büyüme yavaşladığı için orta çizgiye yaklaşıyor; <strong>ProTour sızdırmaz kapak ve Avrupa/Türkiye açılımıyla</strong> pay korunup gelecekteki güçlü Nakit İneğine dönüşmesi hedeflenir.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="cow">
-                  <span class="badge badge-pine">$ NAKİT İNEĞİ · STRATEJİ: KORU (ASLA HASAT ET DEĞİL!)</span>
+                  <span class="badge badge-pine">$ NAKİT İNEĞİ · STRATEJİ: KORU</span>
                   <div class="card-title mt-8">Classic Legendary Vakumlu Termos (1913)</div>
                   <ul class="clean-list mt-4">
-                    <li><strong>Pazar Liderine Göre Konum:</strong> Geleneksel vakumlu termos pazarı olgun ve yavaş büyür; ancak Stanley 113 yıllık mirasıyla Thermos karşısında en yüksek göreceli paya ve kârlılığa sahiptir.</li>
-                    <li><strong>Doğru Strateji — KORU:</strong> Az pazarlama yatırımıyla düzenli nakit üretir; bu nakit Yıldız (ProTour) ve Soru İşaretlerini (Soğutucu/AeroLight) fonlar. <em>Hasat Et kesinlikle uygulanmaz!</em></li>
+                    <li><strong>Boyut (~%22 ağırlık) &amp; Konum:</strong> En sol altta; olgun (~%2–4 büyüme) geleneksel vakumlu termos pazarında Thermos karşısında en yüksek göreceli paya (~2,5x) sahip tartışmasız lider.</li>
+                    <li><strong>Gidişat (Sabit Lider → Nakit Fonu):</strong> Konumu <strong>KORU</strong> stratejisiyle korunur; ürettiği düzenli nakit Yıldız (ProTour) ve Soru İşareti (Soğutucu/AeroLight) yatırımlarını fonlar.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="qm">
                   <span class="badge badge-slate">? SORU İŞARETİ · STRATEJİ: GELİŞTİR veya SAT-KURTUL</span>
                   <div class="card-title mt-8">Soft Coolers / Çantalar &amp; AeroLight Transit</div>
                   <ul class="clean-list mt-4">
-                    <li><strong>Pazar Liderine Göre Konum:</strong> Hafif şehir matarası ve outdoor soğutucu pazarları hızla büyüyor; ancak soğutucuda <strong>pazar lideri YETI’ye göre</strong> Stanley’nin göreceli payı henüz düşük (&lt;1,0x).</li>
-                    <li><strong>Strateji:</strong> Seçici analiz yapılmalı; yüksek potansiyel görülen AeroLight &amp; soğutucular Nakit İneği fonuyla <strong>Yıldıza taşınmalı</strong>, tutmayan alt serilerden çıkılmalıdır.</li>
+                    <li><strong>Boyut (~%9 ağırlık) &amp; Konum:</strong> Hızlı büyüyen hafif matara ve soğutucu pazarında yüksek dikey konumda; ancak lider <strong>YETI’ye göre</strong> göreceli pay henüz düşük (&lt;1,0x).</li>
+                    <li><strong>Gidişat (← Yıldıza Doğru):</strong> 2025–26 çeşitlendirme yatırımlarıyla sola (1,0x eşiğinin üzerine) taşınmaya çalışılıyor; hedefe ulaşmayan alt serilerden çıkılmalıdır.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="dog">
                   <span class="badge badge-rose">✕ KÖPEK · STRATEJİ: HASAT ET / SAT-KURTUL</span>
                   <div class="card-title mt-8">Eski Switchback / Trigger Action &amp; Niş Barware</div>
                   <ul class="clean-list mt-4">
-                    <li><strong>Pazar Liderine Göre Konum:</strong> Aralık 2024’teki 2,6M kapak geri çağırması sonrası güven kaybeden eski Switchback/Trigger Action ile yavaş büyüyen niş alkol/barware (matara/shot seti) ürünleri.</li>
-                    <li><strong>Doğru Strateji — HASAT ET / SAT-KURTUL:</strong> Geleceği sınırlı bu ürünlerde yeni yatırım kesilmeli, mevcut stoktan son nakit toplanıp portföy sadeleştirilmelidir.</li>
+                    <li><strong>Boyut (~%4 ağırlık) &amp; Konum:</strong> Portföyün en küçük dilimi; Aralık 2024’teki 2,6M kapak geri çağırması sonrası daralan eski seri ve yavaş büyüyen niş barware ürünleri.</li>
+                    <li><strong>Gidişat (↘ Daralma / Çıkış):</strong> Sağ alta geriliyor; yeni yatırım kesilmeli, <strong>Hasat Et / Sat-Kurtul</strong> ile portföy sadeleştirilmelidir.</li>
                   </ul>
                 </div>
               </div>
 
               <div class="card card-stone p-12">
                 <div class="card-kicker">VERİ ŞEFFAFLIĞI &amp; YÖNTEM NOTU</div>
-                <p style="font-size:11.8px;">PMI Worldwide halka kapalı olduğundan ürün bazlı kesin pazar payı açıklanmamaktadır; yerleşimler sektör göstergelerine dayalı <strong>nitel varsayımdır</strong>. Her ürün grubunun pazar büyüme oranı farklıdır ve ayrı SİB olarak değerlendirilmiştir.</p>
+                <p style="font-size:11.8px;">PMI Worldwide halka kapalı olduğundan ürün bazlı kesin ciro payı açıklanmamaktadır; daire boyutları (~%65 / %22 / %9 / %4) ve gidişat yönleri sektör göstergelerine dayalı <strong>nitel varsayımlardır</strong>.</p>
               </div>
             </div>
           </div>
