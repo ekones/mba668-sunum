@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STANLEY 1913 · Pazarlama İlkeleri Stratejik Analiz Sunumu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Progress Hairline -->
+  <div class="progress-rail" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Minimal Top Header Bar -->
+  <header class="deck-header" id="deckHeader">
+    <div class="header-left">
+      <button class="brand-chip" id="goHomeBtn" title="Kapağa Dön (Home)">
+        <span class="brand-dot"></span>
+        <span class="brand-word">STANLEY</span>
+        <span class="brand-year">1913</span>
+      </button>
+      <span class="header-sep">/</span>
+      <button class="chapter-pill" id="chapterMenuBtn" title="Bölüm Seç (G)">
+        <span id="currentChapterBadge">00</span>
+        <span id="currentChapterTitle">Kapak</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="header-right">
+      <div class="timer-pill" id="timerPill" title="Sunum Sayacı (T: Başlat/Durdur, Çift tık: Sıfırla)">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span id="timerDisplay">00:00</span>
+      </div>
+      <button class="hud-btn" id="notesToggleBtn" title="Konuşmacı Notları (N)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg>
+        <span>Notlar</span>
+      </button>
+      <button class="hud-btn icon-only" id="gridToggleBtn" title="Tüm Slaytlar (G)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </button>
+      <button class="hud-btn icon-only" id="fullscreenBtn" title="Tam Ekran (F)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Slide Stage -->
+  <main class="deck-stage" id="deckStage" aria-live="polite"></main>
+
+  <!-- Bottom Floating Navigation Pill -->
+  <nav class="deck-nav" id="deckNav" aria-label="Slayt Gezinme">
+    <button class="nav-arrow" id="prevBtn" aria-label="Önceki Slayt (Sol Ok)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="nav-counter" id="slideCounterBtn" title="Slayta Git (G)">
+      <span id="slideCurrent">01</span>
+      <span class="nav-slash">/</span>
+      <span id="slideTotal">34</span>
+    </div>
+    <button class="nav-arrow" id="nextBtn" aria-label="Sonraki Slayt (Sağ Ok / Boşluk)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </nav>
+
+  <!-- Speaker Notes Drawer (toggled with N) -->
+  <aside class="side-drawer" id="notesDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-kicker">KONUŞMACI NOTLARI</div>
+        <h3 id="notesSlideTitle">Slayt Notları</h3>
+      </div>
+      <button class="drawer-close" data-close="notesDrawer" aria-label="Kapat">✕</button>
+    </div>
+    <div class="drawer-body" id="notesDrawerBody"></div>
+    <div class="drawer-foot">
+      <span>Kısayollar: <kbd>←</kbd><kbd>→</kbd> Gezin · <kbd>G</kbd> Izgara · <kbd>N</kbd> Notlar · <kbd>T</kbd> Sayaç · <kbd>F</kbd> Tam Ekran</span>
+    </div>
+  </aside>
+
+  <!-- Slide Overview Grid Overlay (toggled with G) -->
+  <div class="grid-overlay" id="gridOverlay" aria-hidden="true">
+    <div class="grid-header">
+      <div>
+        <div class="drawer-kicker">TÜM SLAYTLAR · HIZLI GEÇİŞ</div>
+        <h2>STANLEY 1913 · 34 Slaytlık Pazarlama Analizi</h2>
+      </div>
+      <div class="grid-actions">
+        <button class="hud-btn" id="printModeBtn" title="Yazdır / PDF Kaydet">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>PDF / Yazdır</span>
+        </button>
+        <button class="drawer-close" id="closeGridBtn" aria-label="Izgarayı Kapat">✕</button>
+      </div>
+    </div>
+    <div class="grid-chapters" id="gridContent"></div>
+  </div>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Scripts (file:// & HTTP uyumlu) -->
+  <script src="presentation-data.js"></script>
+  <script src="slides-part1.js"></script>
+  <script src="slides-part2.js"></script>
+  <script src="deck-engine.js"></script>
+</body>
+</html>
