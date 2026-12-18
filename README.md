@@ -39,6 +39,6 @@ mba668-sunum/
    # Tarayıcıda: http://localhost:8080
    ```
 
-## Ekip İsmi / Tarih Güncelleme
+## Tarih / Meta Veri Güncelleme
 
-`docs/presentation-data.js` dosyasının en üstündeki `window.DECK_META` nesnesindeki `presenter` ve `date` alanlarını düzenlemeniz yeterlidir; kapak ve kapanış slaytları otomatik güncellenir.
+`docs/presentation-data.js` dosyasının en üstündeki `window.DECK_META` nesnesindeki `course` ve `date` alanlarını düzenlemeniz yeterlidir; kapak ve kapanış slaytları otomatik güncellenir.
