@@ -1437,7 +1437,7 @@
               </div>
               <div class="card card-glass" style="padding:14px 16px;">
                 <div class="card-kicker">SUNUM BİLGİSİ</div>
-                <div class="card-title" style="color:#fff; margin-top:2px;">${M.presenter || 'Enes Koçak'}</div>
+                <div class="card-title" style="color:#fff; margin-top:2px;">STANLEY 1913 · Pazarlama Analizi</div>
                 <p style="margin-top:3px;">${M.course || 'MBA · Pazarlama İlkeleri'} · ${M.date || 'Aralık 2026'}</p>
                 <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
                   <button class="badge badge-copper" data-jump="1">↺ Başa Dön</button>

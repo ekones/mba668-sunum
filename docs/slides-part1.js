@@ -48,8 +48,6 @@
               </div>
             </div>
             <div class="cover-meta anim d5">
-              <span><strong>Hazırlayan:</strong> ${M.presenter || 'Enes Koçak'}</span>
-              <span>·</span>
               <span>${M.date || 'Aralık 2026'}</span>
               <span>·</span>
               <button class="badge badge-glass" data-jump="2">Yol Haritasına Geç →</button>

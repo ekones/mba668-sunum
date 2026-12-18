@@ -6,7 +6,6 @@ window.DECK_META = {
   course: 'MBA · PAZARLAMA İLKELERİ',
   brand: 'STANLEY 1913',
   subtitle: '113 Yıllık Çelik Mirastan Küresel Yaşam Tarzı İkonuna: Bütüncül Pazarlama Analizi',
-  presenter: 'Enes Koçak',
   date: 'Aralık 2026'
 };
 
