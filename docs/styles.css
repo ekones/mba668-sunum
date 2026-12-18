@@ -1428,6 +1428,297 @@ button {
   color: var(--ink-700);
 }
 
+/* ---------- Official Stanley Product Showcases ---------- */
+.prod-gallery-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: linear-gradient(155deg, #fbfaf6 0%, #f1eee5 100%);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+.prod-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  flex: 1;
+  min-height: 0;
+}
+.prod-gallery-tile {
+  background: radial-gradient(circle at 50% 42%, #ffffff 0%, #e5ece7 100%);
+  border: 1px solid rgba(27, 59, 43, 0.12);
+  border-radius: 13px;
+  padding: 10px 10px 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  transition: transform 0.25s var(--ease-out), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.prod-gallery-tile:hover {
+  transform: translateY(-3px);
+  border-color: var(--copper-500);
+  box-shadow: var(--shadow-sm);
+}
+.prod-gallery-tile img {
+  height: 108px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 14px rgba(12, 23, 17, 0.2));
+  transition: transform 0.28s var(--ease-out);
+}
+.prod-gallery-tile:hover img {
+  transform: translateY(-3px) scale(1.04);
+}
+.prod-gallery-info {
+  text-align: center;
+  line-height: 1.2;
+}
+.prod-gallery-name {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+.prod-gallery-role {
+  font-family: var(--font-mono);
+  font-size: 9.8px;
+  font-weight: 600;
+  color: var(--pine-700);
+  margin-top: 2px;
+}
+
+/* BCG Inspector Product Strip (Slide 12) */
+.bcg-prod-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  margin-top: 8px;
+  background: linear-gradient(155deg, #f7f5ee 0%, #e6ede8 100%);
+}
+.bcg-prod-strip.is-star {
+  background: linear-gradient(155deg, #fffaf0 0%, #f4e6ce 100%);
+  border-color: rgba(199, 123, 44, 0.28);
+}
+.bcg-prod-strip.is-cow {
+  background: linear-gradient(155deg, #f2f8f4 0%, #ddebe2 100%);
+  border-color: rgba(37, 80, 59, 0.25);
+}
+.bcg-prod-strip.is-qm {
+  background: linear-gradient(155deg, #f0f6fb 0%, #d9e6f1 100%);
+  border-color: rgba(42, 77, 105, 0.26);
+}
+.bcg-prod-strip.is-dog {
+  background: linear-gradient(155deg, #fdf3f2 0%, #f1e0de 100%);
+  border-color: rgba(169, 63, 55, 0.25);
+}
+.bcg-prod-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+.bcg-prod-item img {
+  height: 104px;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 13px rgba(12, 23, 17, 0.2));
+  transition: transform 0.25s var(--ease-out);
+}
+.bcg-prod-item:hover img {
+  transform: translateY(-3px) scale(1.04);
+}
+.bcg-prod-cap {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--ink-700);
+  text-align: center;
+  line-height: 1.25;
+}
+.bcg-prod-strip.single {
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 10px 16px;
+}
+.bcg-prod-strip.single .bcg-prod-item {
+  flex: 0 0 auto;
+}
+.bcg-prod-strip.single .bcg-prod-item img {
+  height: 112px;
+}
+.bcg-prod-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.bcg-prod-meta-title {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+.bcg-prod-meta-sub {
+  font-size: 11.4px;
+  line-height: 1.4;
+  color: var(--ink-700);
+}
+.bcg-prod-pills {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.bcg-prod-pill {
+  font-family: var(--font-mono);
+  font-size: 9.8px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(20, 31, 25, 0.12);
+  color: var(--ink-700);
+}
+
+/* 4P Mini Product Row (Slide 11) */
+.prod-mini-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 8px 6px 6px;
+  border-radius: 12px;
+  background: linear-gradient(155deg, #f6f4ed 0%, #e5ede8 100%);
+  border: 1px solid var(--stone-200);
+  margin-top: auto;
+}
+.prod-mini-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.prod-mini-cell img {
+  height: 54px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 7px rgba(12, 23, 17, 0.18));
+  transition: transform 0.22s var(--ease-out);
+}
+.prod-mini-cell:hover img {
+  transform: translateY(-2px) scale(1.06);
+}
+.prod-mini-cell span {
+  font-family: var(--font-mono);
+  font-size: 9.2px;
+  font-weight: 700;
+  color: var(--pine-800);
+  white-space: nowrap;
+}
+
+/* ProTour Adoption Hero Banner (Slide 25) */
+.protour-hero-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 11px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 2px;
+}
+.protour-pedestal {
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: radial-gradient(circle at 50% 45%, #ffffff 0%, #dfebe4 100%);
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.24);
+}
+.protour-pedestal img {
+  height: 66px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 8px rgba(12, 23, 17, 0.22));
+}
+.protour-hero-text strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  color: #f3c485;
+  line-height: 1.2;
+}
+.protour-hero-text span {
+  display: block;
+  font-size: 11.4px;
+  color: rgba(246, 244, 238, 0.88);
+  line-height: 1.35;
+  margin-top: 3px;
+}
+
+/* Target Segment Product Pedestal (Slide 30) */
+.seg-prod-stage {
+  height: 76px;
+  border-radius: 11px;
+  background: linear-gradient(155deg, #f6f4ec 0%, #e4ece7 100%);
+  border: 1px solid rgba(27, 59, 43, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 6px 10px;
+  margin-bottom: 2px;
+}
+.seg-prod-stage img {
+  height: 64px;
+  width: auto;
+  max-width: 46%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 9px rgba(12, 23, 17, 0.2));
+  transition: transform 0.25s var(--ease-out);
+}
+.card.interactive:hover .seg-prod-stage img {
+  transform: translateY(-2px) scale(1.04);
+}
+
+/* Perceptual Map Inspector Product Row (Slide 31) */
+.pmap-prod-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pmap-thumb {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: radial-gradient(circle at 50% 45%, #ffffff 0%, #dfebe4 100%);
+  display: grid;
+  place-items: center;
+  padding: 3px;
+}
+.pmap-thumb img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 6px rgba(12, 23, 17, 0.2));
+}
+
 /* ---------- Helper Utilities ---------- */
 .mono { font-family: var(--font-mono); }
 .text-pine { color: var(--pine-700); }

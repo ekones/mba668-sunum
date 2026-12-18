@@ -242,10 +242,40 @@
               </div>
             </div>
 
-            <div class="media-card">
-              <img src="assets/portfolio-stanley.jpg" alt="Stanley ürün portföyü" />
-              <div class="media-label">
-                <strong>4 Temel Ürün Ailesi:</strong> Classic Legendary (miras), Quencher H2.0 / ProTour (yaşam tarzı), IceFlow (spor/hareket) ve Adventure Cooler (outdoor).
+            <div class="prod-gallery-card">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <div class="card-kicker" style="margin:0;">4 TEMEL ÜRÜN AİLESİ · GERÇEK PORTFÖY</div>
+                <span class="badge badge-pine" style="font-size:10px;">Stanley 1913</span>
+              </div>
+              <div class="prod-gallery-grid">
+                <div class="prod-gallery-tile">
+                  <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary 1.5 QT Vakumlu Termos" />
+                  <div class="prod-gallery-info">
+                    <div class="prod-gallery-name">Classic Legendary</div>
+                    <div class="prod-gallery-role">1913 Mirası · Outdoor</div>
+                  </div>
+                </div>
+                <div class="prod-gallery-tile">
+                  <img src="assets/products/quencher-h20.png" alt="Stanley Quencher H2.0 FlowState Tumbler" />
+                  <div class="prod-gallery-info">
+                    <div class="prod-gallery-name">Quencher H2.0</div>
+                    <div class="prod-gallery-role">Yaşam Tarzı · Viral Motor</div>
+                  </div>
+                </div>
+                <div class="prod-gallery-tile">
+                  <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw Spor Matarası" />
+                  <div class="prod-gallery-info">
+                    <div class="prod-gallery-name">IceFlow Flip Straw</div>
+                    <div class="prod-gallery-role">Spor &amp; Aktif Hareket</div>
+                  </div>
+                </div>
+                <div class="prod-gallery-tile">
+                  <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 16 QT" />
+                  <div class="prod-gallery-info">
+                    <div class="prod-gallery-name">Outdoor Cooler</div>
+                    <div class="prod-gallery-role">Kamp &amp; Soğutucu Büyüme</div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -922,6 +952,24 @@
                 <li><strong>IceFlow &amp; AeroLight:</strong> Spor ve %33 daha hafif şehir serisi.</li>
                 <li><strong>Adventure:</strong> Soğutucu, yemek termosu, kamp pişirme + <strong>Built for Life</strong> garanti.</li>
               </ul>
+              <div class="prod-mini-row">
+                <div class="prod-mini-cell">
+                  <img src="assets/products/quencher-h20.png" alt="Quencher H2.0" />
+                  <span>Quencher</span>
+                </div>
+                <div class="prod-mini-cell">
+                  <img src="assets/products/classic-legendary.png" alt="Classic Legendary" />
+                  <span>Classic</span>
+                </div>
+                <div class="prod-mini-cell">
+                  <img src="assets/products/iceflow.png" alt="IceFlow" />
+                  <span>IceFlow</span>
+                </div>
+                <div class="prod-mini-cell">
+                  <img src="assets/products/cooler.png" alt="Adventure Cooler" />
+                  <span>Cooler</span>
+                </div>
+              </div>
             </div>
 
             <div class="card interactive">
@@ -1045,7 +1093,7 @@
 
                 <!-- Soğutucu & AeroLight: moving left toward Stars with 2025-26 investment -->
                 <path d="M 410 92 L 330 88" fill="none" stroke="#2a4d69" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrQm)" />
-                <text x="370" y="79" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#2a4d69">Yıldıza yatırım</text>
+                <text x="364" y="74" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.2" font-weight="700" fill="#2a4d69">Yıldıza yatırım</text>
 
                 <!-- Switchback & Barware: shrinking down-right toward divestment -->
                 <path d="M 488 306 L 526 332" fill="none" stroke="#a93f37" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrDog)" />
@@ -1098,7 +1146,17 @@
                 <div class="tab-panel active" data-inspect-pane="star">
                   <span class="badge badge-copper">★ YILDIZ · STRATEJİ: GELİŞTİR / KORU</span>
                   <div class="card-title mt-8">Quencher H2.0 &amp; Quencher ProTour</div>
-                  <ul class="clean-list mt-4">
+                  <div class="bcg-prod-strip is-star">
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/quencher-h20.png" alt="Stanley Quencher H2.0 FlowState 40 oz" />
+                      <div class="bcg-prod-cap">Quencher H2.0 FlowState</div>
+                    </div>
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/quencher-protour.png" alt="Stanley Quencher ProTour Flip Straw 40 oz" />
+                      <div class="bcg-prod-cap">Quencher ProTour Flip Straw</div>
+                    </div>
+                  </div>
+                  <ul class="clean-list mt-8">
                     <li><strong>Boyut (~%65 ağırlık) &amp; Konum:</strong> Portföyün en büyük ciro motoru; yaşam tarzı tumbler kategorisinde lider göreceli paya (~1,8x) sahip.</li>
                     <li><strong>Gidişat (↓ Olgunlaşma):</strong> ABD pazarında büyüme yavaşladığı için orta çizgiye yaklaşıyor; <strong>ProTour sızdırmaz kapak ve Avrupa/Türkiye açılımıyla</strong> pay korunup gelecekteki güçlü Nakit İneğine dönüşmesi hedeflenir.</li>
                   </ul>
@@ -1106,15 +1164,38 @@
                 <div class="tab-panel" data-inspect-pane="cow">
                   <span class="badge badge-pine">$ NAKİT İNEĞİ · STRATEJİ: KORU</span>
                   <div class="card-title mt-8">Classic Legendary Vakumlu Termos (1913)</div>
-                  <ul class="clean-list mt-4">
+                  <div class="bcg-prod-strip is-cow single">
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary 1.5 QT Hammertone Green" />
+                    </div>
+                    <div class="bcg-prod-meta">
+                      <div class="bcg-prod-meta-title">Classic Legendary 1.5 QT</div>
+                      <div class="bcg-prod-meta-sub">İkonik <em>Hammertone Green</em> gövde, çift duvar vakum ve 113 yıllık kesintisiz miras.</div>
+                      <div class="bcg-prod-pills">
+                        <span class="bcg-prod-pill">~2,5x Göreceli Pay</span>
+                        <span class="bcg-prod-pill">Built for Life®</span>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="clean-list mt-8">
                     <li><strong>Boyut (~%22 ağırlık) &amp; Konum:</strong> En sol altta; olgun (~%2–4 büyüme) geleneksel vakumlu termos pazarında Thermos karşısında en yüksek göreceli paya (~2,5x) sahip tartışmasız lider.</li>
                     <li><strong>Gidişat (Sabit Lider → Nakit Fonu):</strong> Konumu <strong>KORU</strong> stratejisiyle korunur; ürettiği düzenli nakit Yıldız (ProTour) ve Soru İşareti (Soğutucu/AeroLight) yatırımlarını fonlar.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="qm">
                   <span class="badge badge-slate">? SORU İŞARETİ · STRATEJİ: GELİŞTİR veya SAT-KURTUL</span>
-                  <div class="card-title mt-8">Soft Coolers / Çantalar &amp; AeroLight Transit</div>
-                  <ul class="clean-list mt-4">
+                  <div class="card-title mt-8">Soft Coolers / Soğutucular &amp; AeroLight Transit</div>
+                  <div class="bcg-prod-strip is-qm">
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 16 QT" />
+                      <div class="bcg-prod-cap">Easy Carry Outdoor Cooler</div>
+                    </div>
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/aerolight.png" alt="Stanley AeroLight Transit Bottle 16 oz" />
+                      <div class="bcg-prod-cap">AeroLight Transit (%33 Hafif)</div>
+                    </div>
+                  </div>
+                  <ul class="clean-list mt-8">
                     <li><strong>Boyut (~%9 ağırlık) &amp; Konum:</strong> Hızlı büyüyen hafif matara ve soğutucu pazarında yüksek dikey konumda; ancak lider <strong>YETI’ye göre</strong> göreceli pay henüz düşük (&lt;1,0x).</li>
                     <li><strong>Gidişat (← Yıldıza Doğru):</strong> 2025–26 çeşitlendirme yatırımlarıyla sola (1,0x eşiğinin üzerine) taşınmaya çalışılıyor; hedefe ulaşmayan alt serilerden çıkılmalıdır.</li>
                   </ul>
@@ -1122,7 +1203,20 @@
                 <div class="tab-panel" data-inspect-pane="dog">
                   <span class="badge badge-rose">✕ KÖPEK · STRATEJİ: HASAT ET / SAT-KURTUL</span>
                   <div class="card-title mt-8">Eski Switchback / Trigger Action &amp; Niş Barware</div>
-                  <ul class="clean-list mt-4">
+                  <div class="bcg-prod-strip is-dog single">
+                    <div class="bcg-prod-item">
+                      <img src="assets/products/flask-barware.png" alt="Stanley Classic Easy Fill Wide Mouth Flask 8 oz" />
+                    </div>
+                    <div class="bcg-prod-meta">
+                      <div class="bcg-prod-meta-title">Classic Flask Barware &amp; Eski Seriler</div>
+                      <div class="bcg-prod-meta-sub">Düşük devirli niş cep matarası / barware ve Aralık 2024 kapak geri çağırması sonrası daralan eski Switchback serisi.</div>
+                      <div class="bcg-prod-pills">
+                        <span class="bcg-prod-pill">~%4 Portföy Payı</span>
+                        <span class="bcg-prod-pill">Hasat / Çıkış</span>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="clean-list mt-8">
                     <li><strong>Boyut (~%4 ağırlık) &amp; Konum:</strong> Portföyün en küçük dilimi; Aralık 2024’teki 2,6M kapak geri çağırması sonrası daralan eski seri ve yavaş büyüyen niş barware ürünleri.</li>
                     <li><strong>Gidişat (↘ Daralma / Çıkış):</strong> Sağ alta geriliyor; yeni yatırım kesilmeli, <strong>Hasat Et / Sat-Kurtul</strong> ile portföy sadeleştirilmelidir.</li>
                   </ul>

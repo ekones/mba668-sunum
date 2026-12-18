@@ -653,7 +653,16 @@
             <!-- 5 Diffusion Characteristics -->
             <div class="card card-pine">
               <div class="card-kicker">YAYILIM HIZINI ETKİLEYEN 5 ÖZELLİK (s. 163)</div>
-              <ul class="clean-list mt-4">
+              <div class="protour-hero-banner">
+                <div class="protour-pedestal">
+                  <img src="assets/products/quencher-protour.png" alt="Stanley Quencher ProTour Flip Straw 40 oz" />
+                </div>
+                <div class="protour-hero-text">
+                  <strong>Quencher ProTour Flip Straw (40 oz)</strong>
+                  <span>Entegre katlanır sızdırmaz kapak · İkonik Quencher ergonomisiyle çanta uyumlu yeni nesil inovasyon.</span>
+                </div>
+              </div>
+              <ul class="clean-list mt-4" style="gap:5px;">
                 <li><strong>1. Göreli Avantaj:</strong> Klasik Quencher’a göre çantada tam <em>sızdırmazlık</em> ve tek elle içim konforu.</li>
                 <li><strong>2. Uyumluluk:</strong> Daraltılmış tabanıyla araç bardaklığına ve mevcut yaşam rutinine tam uyum.</li>
                 <li><strong>3. Karmaşıklık (Düşük):</strong> Karmaşık kurulum gerektirmez; tek hareketle açılan flip-straw.</li>
@@ -1036,24 +1045,40 @@
 
           <div class="grid-4 flex-1 anim d3">
             <div class="card interactive">
+              <div class="seg-prod-stage">
+                <img src="assets/products/quencher-h20.png" alt="Stanley Quencher H2.0" />
+                <img src="assets/products/quencher-protour.png" alt="Stanley Quencher ProTour" />
+              </div>
               <div class="card-kicker">SEGMENT 01</div>
               <div class="card-title">Kentli Wellness &amp; Yaşam Tarzı</div>
               <p><strong>Ürün:</strong> Quencher H2.0 &amp; ProTour Flip Straw</p>
               <p><strong>Mesaj:</strong> <em>“Gün boyu buz gibi stil, artık çantada da tam sızdırmaz.”</em></p>
             </div>
             <div class="card interactive">
+              <div class="seg-prod-stage">
+                <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary" />
+                <img src="assets/products/cooler.png" alt="Stanley Outdoor Cooler" />
+              </div>
               <div class="card-kicker">SEGMENT 02</div>
               <div class="card-title">Outdoor, Kamp &amp; Saha Çalışanları</div>
               <p><strong>Ürün:</strong> Classic Legendary, Master Series, Adventure Cooler</p>
               <p><strong>Mesaj:</strong> <em>“1913’ten beri en zorlu koşullarda ömür boyu dayanıklı.”</em></p>
             </div>
             <div class="card interactive">
+              <div class="seg-prod-stage">
+                <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw" />
+                <img src="assets/products/aerolight.png" alt="Stanley AeroLight Transit" />
+              </div>
               <div class="card-kicker">SEGMENT 03</div>
               <div class="card-title">Sporcular &amp; Aktif Şehirli</div>
               <p><strong>Ürün:</strong> IceFlow, AeroLight &amp; Lionel Messi Koleksiyonu</p>
               <p><strong>Mesaj:</strong> <em>“Tüy kadar hafif, antrenmanda yüksek performans.”</em></p>
             </div>
             <div class="card interactive">
+              <div class="seg-prod-stage">
+                <img src="assets/products/aerolight.png" alt="Stanley Kurumsal AeroLight" />
+                <img src="assets/products/flask-barware.png" alt="Stanley Classic Flask Hediye" />
+              </div>
               <div class="card-kicker">SEGMENT 04</div>
               <div class="card-title">Kurumsal B2B &amp; Hediye</div>
               <p><strong>Ürün:</strong> Stanley Create özel logolu toplu kurumsal setler</p>
@@ -1107,12 +1132,22 @@
 
               <div class="card card-pine p-12" data-inspect-output="pmap">
                 <div class="tab-panel active" data-inspect-pane="stanley-q">
-                  <div class="card-kicker">SEÇİLİ MARKA · STANLEY QUENCHER / PROTOUR</div>
-                  <p style="margin-top:3px;"><strong>Sağ Üst (Premium · Yüksek Prestij &amp; Dayanıklılık):</strong> Yaşam tarzı ikonu + 1913 mühendisliği. En büyük tehdit: sol-üstten yaklaşan <em>Owala</em>.</p>
+                  <div class="pmap-prod-row">
+                    <div class="pmap-thumb"><img src="assets/products/quencher-protour.png" alt="Stanley Quencher ProTour" /></div>
+                    <div>
+                      <div class="card-kicker">SEÇİLİ MARKA · STANLEY QUENCHER / PROTOUR</div>
+                      <p style="margin-top:3px;"><strong>Sağ Üst (Premium · Yüksek Prestij &amp; Dayanıklılık):</strong> Yaşam tarzı ikonu + 1913 mühendisliği. En büyük tehdit: sol-üstten yaklaşan <em>Owala</em>.</p>
+                    </div>
+                  </div>
                 </div>
                 <div class="tab-panel" data-inspect-pane="stanley-c">
-                  <div class="card-kicker">SEÇİLİ MARKA · STANLEY CLASSIC LEGENDARY</div>
-                  <p style="margin-top:3px;"><strong>Üst-Orta Sağ:</strong> Saf dayanıklılık ve 113 yıllık outdoor otoritesi; YETI’ye göre daha erişilebilir fiyatlı miras lideri.</p>
+                  <div class="pmap-prod-row">
+                    <div class="pmap-thumb"><img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary" /></div>
+                    <div>
+                      <div class="card-kicker">SEÇİLİ MARKA · STANLEY CLASSIC LEGENDARY</div>
+                      <p style="margin-top:3px;"><strong>Üst-Orta Sağ:</strong> Saf dayanıklılık ve 113 yıllık outdoor otoritesi; YETI’ye göre daha erişilebilir fiyatlı miras lideri.</p>
+                    </div>
+                  </div>
                 </div>
                 <div class="tab-panel" data-inspect-pane="yeti">
                   <div class="card-kicker">RAKİP · YETI</div>
