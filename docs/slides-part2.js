@@ -841,54 +841,54 @@
           </div>
         </div>
 
-        <div class="slide-body">
+        <div class="slide-body" style="gap:11px;">
           <!-- 5 Buying Center Roles -->
-          <div class="grid-5 anim d2">
-            <div class="card p-12">
+          <div class="grid-5 anim d2" style="gap:9px;">
+            <div class="card" style="padding:10px 12px; gap:4px;">
               <div class="card-kicker">ROL 1</div>
-              <div class="fw-700" style="font-size:13.5px;">Kullanıcılar</div>
-              <p style="font-size:11.5px;">Ürünü fiilen kullananlar: Fabrika üretim hattı çalışanları / Kurumsal hediyeyi kullanacak personel.</p>
+              <div class="fw-700" style="font-size:13px;">Kullanıcılar</div>
+              <p style="font-size:11.3px; line-height:1.35;">Ürünü fiilen kullananlar: Fabrika üretim hattı çalışanları / Kurumsal hediyeyi kullanacak personel.</p>
             </div>
-            <div class="card p-12">
+            <div class="card" style="padding:10px 12px; gap:4px;">
               <div class="card-kicker">ROL 2</div>
-              <div class="fw-700" style="font-size:13.5px;">Etkileyiciler</div>
-              <p style="font-size:11.5px;">Teknik şartnameyi çizenler: Malzeme/kalite mühendisleri (FDA/CPSC) / İK ve Kurumsal İletişim.</p>
+              <div class="fw-700" style="font-size:13px;">Etkileyiciler</div>
+              <p style="font-size:11.3px; line-height:1.35;">Teknik şartnameyi çizenler: Malzeme/kalite mühendisleri (FDA/CPSC) / İK ve Kurumsal İletişim.</p>
             </div>
-            <div class="card p-12">
+            <div class="card" style="padding:10px 12px; gap:4px;">
               <div class="card-kicker">ROL 3</div>
-              <div class="fw-700" style="font-size:13.5px;">Satın Almacılar</div>
-              <p style="font-size:11.5px;">Teklif toplayıp sözleşme ve fiyat pazarlığı yürüten Satın Alma Departmanı.</p>
+              <div class="fw-700" style="font-size:13px;">Satın Almacılar</div>
+              <p style="font-size:11.3px; line-height:1.35;">Teklif toplayıp sözleşme ve fiyat pazarlığı yürüten Satın Alma Departmanı.</p>
             </div>
-            <div class="card p-12">
+            <div class="card" style="padding:10px 12px; gap:4px;">
               <div class="card-kicker">ROL 4</div>
-              <div class="fw-700" style="font-size:13.5px;">Karar Vericiler</div>
-              <p style="font-size:11.5px;">Nihai bütçe ve tedarikçi onayını veren Tedarik Direktörü, CFO veya Genel Müdür.</p>
+              <div class="fw-700" style="font-size:13px;">Karar Vericiler</div>
+              <p style="font-size:11.3px; line-height:1.35;">Nihai bütçe ve tedarikçi onayını veren Tedarik Direktörü, CFO veya Genel Müdür.</p>
             </div>
-            <div class="card card-pine p-12" style="border:2px solid var(--copper-400);">
+            <div class="card card-pine" style="padding:10px 12px; gap:4px; border:2px solid var(--copper-400);">
               <div class="card-kicker">ROL 5 ★ KRİTİK</div>
-              <div class="fw-700" style="font-size:13.5px; color:#fff;">Kapı Bekçileri</div>
-              <p style="font-size:11.5px;">Satıcı temsilcisinin bilgi ve randevu akışını süzen <strong>yönetici asistanı, sekreter ve teknik şartname ön eleme sorumlusu!</strong></p>
+              <div class="fw-700" style="font-size:13px; color:#fff;">Kapı Bekçileri</div>
+              <p style="font-size:11.3px; line-height:1.35;">Satıcı temsilcisinin bilgi ve randevu akışını süzen <strong>yönetici asistanı, sekreter ve şartname ön eleme sorumlusu</strong>.</p>
             </div>
           </div>
 
           <!-- 8 Stages -->
-          <div class="card flex-1 anim d3">
+          <div class="card anim d3" style="padding:13px 15px; gap:8px;">
             <div class="card-kicker">8 AŞAMALI ENDÜSTRİYEL SATIN ALMA SÜRECİ (ÖRNEK: YENİ KURŞUNSUZ KAPAK/VAKUM TEDARİKÇİSİ)</div>
-            <div class="grid-4 mt-4" style="gap:10px;">
-              <div class="card card-copper p-12"><span class="mono fw-700 text-copper">01</span> <strong>Sorunun Tanınması:</strong> CPSC güvenlik/kurşun hassasiyeti veya yeni ProTour kapağı ihtiyacı.</div>
-              <div class="card card-copper p-12"><span class="mono fw-700 text-copper">02</span> <strong>Genel İhtiyaç Tanımı:</strong> Yıllık milyon adet kapasite, ısı dayanımı ve sıfır kurşun hedefi.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">03</span> <strong>Ürün Spesifikasyonu:</strong> Ar-Ge: 18/8 %90 geri dönüştürülmüş çelik, FDA/BPA-free, sızdırmazlık toleransı.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">04</span> <strong>Tedarikçi Araştırması:</strong> Asya, Avrupa ve Amerika’da sertifikalı üreticilerin taranması.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">05</span> <strong>Teklif İsteme (RFP):</strong> Birim fiyat, kalıp maliyeti, teslim süresi ve laboratuvar numunesi talebi.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">06</span> <strong>Tedarikçi Seçimi:</strong> Yalnızca en düşük fiyat değil; kalite tutarlılığı, etik üretim ve zamanında teslimat.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">07</span> <strong>Sipariş Rutini:</strong> Çeyreklik teslim takvimi, kalite kontrol protokolü ve garanti koşulları.</div>
-              <div class="card card-stone p-12"><span class="mono fw-700 text-pine">08</span> <strong>Performans Değerlendirme:</strong> Hata/iade oranı, teslimat sadakati ve sözleşme yenileme kararı.</div>
+            <div class="grid-4" style="gap:9px;">
+              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">01</span><span>Sorunun Tanınması</span></div><p>CPSC güvenlik/kurşun hassasiyeti veya yeni ProTour kapağı ihtiyacı.</p></div>
+              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">02</span><span>Genel İhtiyaç Tanımı</span></div><p>Yıllık milyon adet kapasite, ısı dayanımı ve sıfır kurşun hedefi.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">03</span><span>Ürün Spesifikasyonu</span></div><p>Ar-Ge: 18/8 %90 geri dönüştürülmüş çelik, FDA/BPA-free, sızdırmazlık toleransı.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">04</span><span>Tedarikçi Araştırması</span></div><p>Asya, Avrupa ve Amerika’da sertifikalı üreticilerin taranması.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">05</span><span>Teklif İsteme (RFP)</span></div><p>Birim fiyat, kalıp maliyeti, teslim süresi ve laboratuvar numunesi talebi.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">06</span><span>Tedarikçi Seçimi</span></div><p>Yalnızca en düşük fiyat değil; kalite tutarlılığı, etik üretim ve zamanında teslimat.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">07</span><span>Sipariş Rutini</span></div><p>Çeyreklik teslim takvimi, kalite kontrol protokolü ve garanti koşulları.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">08</span><span>Performans Değerlendirme</span></div><p>Hata/iade oranı, teslimat sadakati ve sözleşme yenileme kararı.</p></div>
             </div>
           </div>
 
-          <div class="verdict-bar anim d4">
-            <div class="verdict-icon">💡</div>
-            <p><strong>SÜPER B2B HAMLESİ:</strong> Satıcı firma (Stanley B2B ekibi) <strong>ücretsiz numune ve lazer tasarım danışmanlığıyla 1. ve 2. aşamaya erken girerse</strong>, 3. aşamadaki teknik şartnameyi kendi kalite üstünlüğüne göre şekillendirme avantajı kazanır!</p>
+          <div class="verdict-bar anim d4" style="padding:10px 15px;">
+            <div class="verdict-icon" style="width:32px; height:32px; font-size:15px;">💡</div>
+            <p style="font-size:12.5px;"><strong>SÜPER B2B HAMLESİ:</strong> Satıcı firma (Stanley B2B ekibi) <strong>ücretsiz numune ve lazer tasarım danışmanlığıyla 1. ve 2. aşamaya erken girerse</strong>, 3. aşamadaki teknik şartnameyi kendi kalite üstünlüğüne göre şekillendirme avantajı kazanır.</p>
           </div>
         </div>
 

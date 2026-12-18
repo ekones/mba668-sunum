@@ -288,7 +288,7 @@ button {
   z-index: 2;
   width: 100%;
   max-width: 1360px;
-  height: 100%;
+  min-height: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -1384,6 +1384,48 @@ button {
 .grid-thumb-sub {
   font-size: 11.2px;
   color: rgba(245, 243, 236, 0.62);
+}
+
+.stage8-card {
+  background: var(--stone-100);
+  border: 1px solid var(--stone-200);
+  border-radius: 11px;
+  padding: 9px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stage8-card.stage8-early {
+  background: linear-gradient(155deg, #fffaf3, #fbf0e2);
+  border-color: rgba(199, 123, 44, 0.38);
+}
+.stage8-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-900);
+  line-height: 1.2;
+}
+.stage8-num {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: var(--pine-100);
+  color: var(--pine-800);
+  flex-shrink: 0;
+}
+.stage8-early .stage8-num {
+  background: var(--copper-500);
+  color: #fff;
+}
+.stage8-card p {
+  font-size: 11.4px;
+  line-height: 1.35;
+  color: var(--ink-700);
 }
 
 /* ---------- Helper Utilities ---------- */
