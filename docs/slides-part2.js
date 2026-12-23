@@ -180,18 +180,18 @@
     },
 
     /* ======================================================================
-       SLIDE 19 · TÜKETİCİNİN KARA KUTUSU (s. 142)
+       SLIDE 19 · TÜKETİCİ SATIN ALMA DAVRANIŞI MODELİ (s. 142)
        ====================================================================== */
     {
       chapterCode: '10',
       chapter: 'Tüketici Davranışı',
-      title: 'Tüketicinin Kara Kutusu (Kitap s. 142)',
+      title: 'Tüketici Satın Alma Davranışı Modeli (Kitap s. 142)',
       summary: 'Pazarlama & Çevresel Uyaranlar → Alıcının Kara Kutusu → Alıcı Tepkileri',
       html: `
         <div class="slide-head anim d1">
           <div>
             <div class="slide-kicker">10 · TÜKETİCİ DAVRANIŞI · BÖLÜM 5 (s. 142)</div>
-            <h2 class="slide-title">Tüketicinin Kara Kutusu Modeli</h2>
+            <h2 class="slide-title">Tüketici Satın Alma Davranışı Modeli</h2>
             <p class="slide-subtitle">Pazarlama ve çevre uyaranları alıcının zihnine girer; kişisel özellikler ve karar süreci bunları işleyerek gözlemlenebilir satın alma tepkisine dönüştürür.</p>
           </div>
           <div class="head-badges"><span class="badge badge-pine">Kitap s. 142–143</span></div>
@@ -247,7 +247,7 @@
 
         <div class="slide-foot">
           <span>Kotler &amp; Armstrong, Bölüm 5, s. 142–143 · 3 sütunun tamamı Stanley satın alma senaryosuna uyarlandı.</span>
-          <span>Bölüm 10 · Tüketicinin Kara Kutusu</span>
+          <span>Bölüm 10 · Satın Alma Davranışı Modeli</span>
         </div>
       `
     },

@@ -116,7 +116,7 @@
           </button>
           <button class="roadmap-card" data-jump="11">
             <div class="roadmap-num">06</div>
-            <div><div class="roadmap-title">BCG &amp; Büyüme Stratejileri</div><div class="roadmap-desc">Pazar liderine göre BCG portföyü, Yoğun, Bütünleştirici &amp; Çeşitlendirme</div></div>
+            <div><div class="roadmap-title">BCG &amp; Ansoff Matrisi</div><div class="roadmap-desc">Pazar liderine göre BCG portföyü, 2×2 Ansoff matrisi ve bütünleştirici büyüme</div></div>
             <div class="roadmap-meta"><span>Slayt 11–12</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="13">
@@ -136,7 +136,7 @@
           </button>
           <button class="roadmap-card" data-jump="19">
             <div class="roadmap-num">10</div>
-            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">Kara kutu, 4 faktör + persona &amp; inançlar, karar süreci ve Rogers eğrisi</div></div>
+            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">Satın alma davranışı modeli, 4 faktör + persona &amp; inançlar, karar süreci ve Rogers eğrisi</div></div>
             <div class="roadmap-meta"><span>Slayt 19–25</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="26">
@@ -1167,148 +1167,170 @@
     },
 
     /* ======================================================================
-       SLIDE 12 · ANSOFF & BÜYÜME STRATEJİLERİ (s. 85–89)
+       SLIDE 12 · ANSOFF BÜYÜME MATRİSİ (s. 46–48 & s. 85–89)
        ====================================================================== */
     {
       chapterCode: '06',
-      chapter: 'Büyüme Stratejileri',
-      title: 'İşletme Büyüme Stratejileri (Ansoff & Alt Yollar)',
-      summary: 'Pazara Nüfuz (baaa/baab/baac) · Pazar Geliştirme · Ürün Geliştirme · Bütünleştirici · Çeşitlendirme',
+      chapter: 'Ansoff Matrisi',
+      title: 'Ansoff Matrisi: Ürün / Pazar Genişleme Izgarası',
+      summary: '2×2 Ansoff Matrisi (Pazara Nüfuz · Ürün Geliştirme · Pazar Geliştirme · Çeşitlendirme) + Bütünleştirici',
       html: `
         <div class="slide-head anim d1">
           <div>
-            <div class="slide-kicker">06 · STRATEJİK BÜYÜME · ANSOFF &amp; BÜYÜME MATRİSİ</div>
-            <h2 class="slide-title">İşletme Büyüme Stratejileri (Tam Alt Yollar)</h2>
-            <p class="slide-subtitle">Yoğun büyüme (Pazara Nüfuz, Pazar Geliştirme, Ürün Geliştirme), Bütünleştirici büyüme ve Çeşitlendirme stratejilerinin <strong>tüm alt yolları</strong> sekmelerde etkileşimli sunulmuştur.</p>
+            <div class="slide-kicker">06 · STRATEJİK PLANLAMA · KİTAP s. 46–48 &amp; s. 85–89</div>
+            <h2 class="slide-title">Ansoff Matrisi: Ürün / Pazar Genişleme Izgarası</h2>
+            <p class="slide-subtitle">Stanley hangi yollarla büyüyor? <strong>2×2 Ansoff Matrisi</strong> hücrelerine veya alttaki <strong>Bütünleştirici Büyüme</strong> şeridine tıklayarak alt yolları inceleyin.</p>
           </div>
           <div class="head-badges">
-            <span class="badge badge-pine">Yoğun · Bütünleştirici · Çeşitlendirici</span>
+            <span class="badge badge-pine">← Düşük Risk · Risk Artar →</span>
+            <span class="badge badge-copper">Ansoff + Bütünleştirici</span>
           </div>
         </div>
 
-        <div class="slide-body" data-tab-group>
-          <div class="tab-bar anim d2">
-            <button class="tab-btn active" data-tab-target="f-baa">baa · Pazara Nüfuz (3 Alt Yol)</button>
-            <button class="tab-btn" data-tab-target="f-bab">bab · Pazar Geliştirme (4 Yol)</button>
-            <button class="tab-btn" data-tab-target="f-bac">bac · Ürün Geliştirme (5 Yol)</button>
-            <button class="tab-btn" data-tab-target="f-bb">bb · Bütünleştirici (3 Yol)</button>
-            <button class="tab-btn" data-tab-target="f-bc">bc · Çeşitlendirme (3 Tür + Risk)</button>
-          </div>
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: Interactive 2x2 Ansoff Matrix + Integrative Growth Strip -->
+            <div class="ansoff-wrap anim d2">
+              <div class="ansoff-grid">
+                <div class="ansoff-corner">PAZAR ↓<br/>ÜRÜN →</div>
+                <div class="ansoff-col-h">MEVCUT ÜRÜN</div>
+                <div class="ansoff-col-h">YENİ ÜRÜN</div>
 
-          <!-- baa: Pazara Nüfuz -->
-          <div class="tab-panel active grid-mode grid-3 flex-1 anim d3" data-tab-panel="f-baa">
-            <div class="card">
-              <div class="card-kicker">baaa · KULLANIM MİKTARINI / HIZINI ARTIRMA (5 YOL)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Satın alma birimini büyütme:</strong> 64 oz büyük boy, çiftli aile/kamp setleri ve aksesuar paketleri.</li>
-                <li><strong>2. Modası geçmeyi hızlandırma:</strong> Sezonluk trend renkler ve eski termosu getirip yenide indirim <em>(Take Back · ABD/küresel)</em>.</li>
-                <li><strong>3. Yeni kullanım alanları duyurma:</strong> Sadece su değil; buzlu kahve, smoothie, protein shake, kamp çayı.</li>
-                <li><strong>4. Fazla kullanım indirimi:</strong> 2+ ürün veya kurumsal çoklu alımda kademeli fiyat avantajı.</li>
-                <li><strong>5. Dağıtım &amp; sergilemeyi artırma:</strong> Boyner/Target/Starbucks içinde özel Stanley renk duvarları.</li>
-              </ul>
-            </div>
+                <div class="ansoff-row-h">MEVCUT PAZAR</div>
 
-            <div class="card card-copper">
-              <div class="card-kicker">baab · RAKİBİN MÜŞTERİSİNİ ÇEKME = RAKİBE DAVRANIŞ (3 YOL)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Avantaj sağlama:</strong> Rakiplerde sınırlı garantiye karşı <em>Built for Life®</em> ömür boyu garanti ve yedek kapak desteği.</li>
-                <li><strong>2. Belirgin marka farklılaştırması:</strong> 1913 mirası + ikonik kulp + sızdırmaz ProTour ile Owala/Hydro Flask’tan ayrışma.</li>
-                <li><strong>3. Tutundurma çabalarını artırma:</strong> Messi / Starbucks lansmanları ve mağaza deneyim standları.</li>
-              </ul>
-              <div style="margin-top:auto; padding:8px 10px; border-radius:8px; background:rgba(169,63,55,0.1); font-size:11.5px; color:var(--rose-600);">
-                <strong>⚠ Stratejik Risk:</strong> Agresif fiyat/promosyon <strong>rakipte (Owala/YETI) misilleme</strong> doğurur; durgun pazarda pay kolay büyümez.
+                <!-- 1. Pazara Nüfuz (baa) -->
+                <button class="ansoff-cell q-pen active" data-inspect-group="ansoff" data-inspect-key="baa">
+                  <div class="ansoff-cell-top">
+                    <span class="card-kicker" style="margin:0;">01 · baa</span>
+                    <span class="ansoff-risk">En Düşük Risk</span>
+                  </div>
+                  <div class="ansoff-cell-title">Pazara Nüfuz</div>
+                  <p>64 oz büyük boy &amp; setler, 14–20 oz giriş boyu + taksit, Boyner/Target renk duvarları, ömür boyu garantiyle rakip müşteriyi çekme.</p>
+                  <div class="ansoff-cell-cta">3 alt yolu gör (baaa/baab/baac) →</div>
+                </button>
+
+                <!-- 2. Ürün Geliştirme (bac) -->
+                <button class="ansoff-cell q-prod" data-inspect-group="ansoff" data-inspect-key="bac">
+                  <div class="ansoff-cell-top">
+                    <span class="card-kicker" style="margin:0;">02 · bac</span>
+                    <span class="ansoff-risk">Orta Risk</span>
+                  </div>
+                  <div class="ansoff-cell-title">Ürün Geliştirme</div>
+                  <p>Sızdırmaz <strong>Quencher ProTour</strong> kapak, %33 hafif <strong>AeroLight</strong>, 14–64 oz yeni boyutlar, Master Series ve Messi GOAT serisi.</p>
+                  <div class="ansoff-cell-cta">5 alt yolu gör (s. 87–88) →</div>
+                </button>
+
+                <div class="ansoff-row-h">YENİ PAZAR</div>
+
+                <!-- 3. Pazar Geliştirme (bab) -->
+                <button class="ansoff-cell q-mkt" data-inspect-group="ansoff" data-inspect-key="bab">
+                  <div class="ansoff-cell-top">
+                    <span class="card-kicker" style="margin:0; color:var(--slate-700);">03 · bab</span>
+                    <span class="badge badge-copper" style="font-size:9px; padding:2px 6px;">★ $73M→$800M+ Motoru</span>
+                  </div>
+                  <div class="ansoff-cell-title">Pazar Geliştirme</div>
+                  <p>Outdoor/erkek odağından kadın yaşam tarzı, öğrenci ve B2B’ye; Target/Boyner/Starbucks kanallarına ve Avrupa, Türkiye, LatAm’a açılım.</p>
+                  <div class="ansoff-cell-cta">4 alt yolu gör (s. 86–87) →</div>
+                </button>
+
+                <!-- 4. Çeşitlendirme (bc) -->
+                <button class="ansoff-cell q-div" data-inspect-group="ansoff" data-inspect-key="bc">
+                  <div class="ansoff-cell-top">
+                    <span class="card-kicker" style="margin:0; color:var(--rose-600);">04 · bc</span>
+                    <span class="ansoff-risk" style="color:var(--rose-600);">En Yüksek Risk</span>
+                  </div>
+                  <div class="ansoff-cell-title">Çeşitlendirme</div>
+                  <p><strong>Konsantrik:</strong> Hard/Soft Coolers &amp; kamp pişirme. <strong>Yatay:</strong> All Day çanta &amp; taşıma kılıfı. <em>(Konglomeratif: ✕)</em></p>
+                  <div class="ansoff-cell-cta">3 tür &amp; odak kaybı riski →</div>
+                </button>
               </div>
+
+              <!-- 5. Bütünleştirici Büyüme (bb) -->
+              <button class="ansoff-extra-btn" data-inspect-group="ansoff" data-inspect-key="bb">
+                <span><strong>+ Bütünleştirici Büyüme (bb):</strong> Geriye Dikey (PMI/HAVI tedarik) · İleriye Dikey (stanley1913.com D2C) · Yatay (Aladdin)</span>
+                <span class="ansoff-risk">3 Yol →</span>
+              </button>
             </div>
 
-            <div class="card">
-              <div class="card-kicker">baac · HİÇ KULLANMAYANLARI ÇEKME (3 YOL)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Parasız eşantiyon / deneme:</strong> Spor salonu, festival ve mağaza etkinliklerinde buz tutma testi &amp; hediye pipet/aksesuar (Turyağ Yayla mantığı).</li>
-                <li><strong>2. Fiyatı düzenleme:</strong> 14 oz / 20 oz daha erişilebilir giriş boyları ve taksit seçenekleri.</li>
-                <li><strong>3. Yeni kullanım yolları duyurma:</strong> Pet şişe kullananlara <em>“günde 2 litre su içme rutini”</em> ve ofis ergonomisi reklamı.</li>
-              </ul>
-            </div>
-          </div>
+            <!-- Right: Detailed Sub-path Inspector -->
+            <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
+              <div class="card flex-1" data-inspect-output="ansoff">
+                <!-- baa: Pazara Nüfuz -->
+                <div class="tab-panel active" data-inspect-pane="baa">
+                  <span class="badge badge-pine">01 · MEVCUT ÜRÜN × MEVCUT PAZAR · PAZARA NÜFUZ (baa)</span>
+                  <div class="card-title mt-8">3 Alt Yol: Kullanım, Rakip &amp; Kullanmayanlar</div>
+                  <ul class="clean-list mt-4" style="gap:6px;">
+                    <li><strong>baaa · Kullanım hızını artırma (5 yol):</strong> 64 oz büyük boy/setler; sezonluk renk &amp; Take Back <em>(ABD/küresel)</em>; buzlu kahve/smoothie kullanımı; çoklu alım indirimi; Boyner/Target renk duvarları.</li>
+                    <li><strong>baab · Rakibin müşterisini çekme (3 yol):</strong> <em>Built for Life®</em> ömür boyu garanti avantajı; 1913 mirası + sızdırmaz ProTour farkı; Messi/Starbucks lansmanları. <em>(⚠ Risk: agresif fiyat Owala/YETI misillemesi doğurur.)</em></li>
+                    <li><strong>baac · Hiç kullanmayanları çekme (3 yol):</strong> Festival/mağaza buz testi ve hediye pipet; 14–20 oz giriş boyu &amp; taksit; pet şişe yerine “günde 2L su rutini” reklamı.</li>
+                  </ul>
+                </div>
 
-          <!-- bab: Pazar Geliştirme -->
-          <div class="tab-panel grid-mode grid-2 flex-1" data-tab-panel="f-bab">
-            <div class="card card-pine">
-              <div class="card-kicker">bab · MEVCUT ÜRÜN · YENİ PAZAR (4 YOL — s. 86–87)</div>
-              <div class="card-title" style="color:#fff;">Stanley’nin $73M → $800M+ Sıçramasının Ana Motoru</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Yeni coğrafi pazarlar açma:</strong> ABD dışına Avrupa, Asya, Latin Amerika ve Türkiye pazarında derinleşme (2025–26 odağı).</li>
-                <li><strong>2. Başka pazar dilimlerini çekme:</strong> Geleneksel outdoor/erkek kitlesinden <strong>kadın yaşam tarzı, üniversite öğrencisi ve B2B kurumsal</strong> dilimlere geçiş (J&amp;J bebek şampuanı örneği!).</li>
-                <li><strong>3. Diğer dağıtım kanallarına girme:</strong> Outdoor dükkanlarından Target, Sephora, Starbucks, Boyner, Beymen ve D&amp;R’a yayılma.</li>
-                <li><strong>4. Kullanılan dışındaki medyada reklam:</strong> Outdoor dergilerinden TikTok (#WaterTok), podcast ve yaşam tarzı fenomenlerine geçiş.</li>
-              </ul>
-            </div>
-            <div class="card card-stone">
-              <div class="card-kicker">STRATEJİK YORUM</div>
-              <div class="card-title">ABD Doygunluğuna Karşı Uluslararası Pazar Geliştirme</div>
-              <p>2024 sonunda ABD tumbler pazarında doygunluk (tumbler fatigue) hissedilince CEO Matt Navarro, mevcut Quencher ve Classic ürünlerini <strong>Avrupa, Latin Amerika (Messi/mate) ve Asya</strong> pazarlarına taşıyarak büyümeyi korudu.</p>
-            </div>
-          </div>
+                <!-- bac: Ürün Geliştirme -->
+                <div class="tab-panel" data-inspect-pane="bac">
+                  <span class="badge badge-copper">02 · YENİ ÜRÜN × MEVCUT PAZAR · ÜRÜN GELİŞTİRME (bac)</span>
+                  <div class="card-title mt-8">Mevcut Müşteriye Yeni / Geliştirilmiş 5 Yol</div>
+                  <ul class="clean-list mt-4" style="gap:5px;">
+                    <li><strong>1. Yeni özellik &amp; adaptasyon:</strong> Sızdırma şikâyetine yanıt olarak <strong>Quencher ProTour Flip Straw</strong> sızdırmaz kapak.</li>
+                    <li><strong>2. Değiştirme (renk/yüzey):</strong> Pastel, metalik ve iş birliği (Barbie, Olivia Rodrigo) yüzeyleri.</li>
+                    <li><strong>3. Büyütme / Küçültme:</strong> Aynı Quencher formunu 14, 20, 30, 40 ve 64 oz boyutlara yayma.</li>
+                    <li><strong>4. İkame / Birleştirme:</strong> <em>AeroLight</em> ile %33 hafifleştirme; French Press + termos birleştirmesi.</li>
+                    <li><strong>5. Kalite farkı / Ek model:</strong> <em>Master Series</em> ve <em>Messi GOAT</em> özel serisi.</li>
+                  </ul>
+                  <div class="card card-copper p-12 mt-8" style="font-size:11.3px;">
+                    <strong>Stratejik Ayrım:</strong> ProTour ve AeroLight mevcut içecek müşterisine sunulduğu için <strong>Ürün Geliştirme</strong>dir; Çeşitlendirme için hem ürün hem pazar yeni olmalıdır.
+                  </div>
+                </div>
 
-          <!-- bac: Ürün Geliştirme -->
-          <div class="tab-panel grid-mode grid-2 flex-1" data-tab-panel="f-bac">
-            <div class="card">
-              <div class="card-kicker">bac · YENİ / GELİŞTİRİLMİŞ ÜRÜN · MEVCUT PAZAR (5 YOL — s. 87–88)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Yeni özellik &amp; adaptasyon:</strong> Sızdırma şikâyetine yanıt olarak entegre <strong>Quencher ProTour Flip Straw</strong> sızdırmaz kapak.</li>
-                <li><strong>2. Değiştirme (renk, form, yüzey):</strong> Hammertone yeşil yerine pastel, metalik, mat ve iş birliği (Barbie, Olivia Rodrigo) yüzeyleri.</li>
-                <li><strong>3. Büyütme / Küçültme:</strong> Aynı Quencher formunu 14 oz (mini), 20 oz, 30 oz, 40 oz ve 64 oz boyutlara yayma.</li>
-                <li><strong>4. İkame / Birleştirme:</strong> <em>AeroLight</em> bükülmüş çelik ile %33 hafifleştirme; French Press + vakumlu termos birleştirmesi.</li>
-                <li><strong>5. Kalite farklılıkları / Ek model:</strong> <em>Master Series</em> (kalın çelik, ekstrem yalıtım) ve <em>Messi GOAT</em> özel koleksiyonu.</li>
-              </ul>
-            </div>
-            <div class="card card-copper">
-              <div class="card-kicker">STRATEJİK AYRIM</div>
-              <div class="card-title">Ürün Geliştirme mi, Çeşitlendirme mi?</div>
-              <p>Yeni çıkarılan <strong>Quencher ProTour</strong> veya <strong>AeroLight</strong> mevcut içecek/termos müşterisine sunulduğu için <strong>Ürün Geliştirme</strong>dir. Çeşitlendirme olabilmesi için <strong>HEM ürünün HEM müşteri pazarının yeni</strong> olması gerekir!</p>
-            </div>
-          </div>
+                <!-- bab: Pazar Geliştirme -->
+                <div class="tab-panel" data-inspect-pane="bab">
+                  <span class="badge badge-slate">03 · MEVCUT ÜRÜN × YENİ PAZAR · PAZAR GELİŞTİRME (bab)</span>
+                  <div class="card-title mt-8">$73M → $800M+ Sıçramasının 4 Ana Yolu</div>
+                  <ul class="clean-list mt-4" style="gap:6px;">
+                    <li><strong>1. Yeni coğrafi pazarlar:</strong> ABD doygunluğuna (<em>tumbler fatigue</em>) karşı Avrupa, Türkiye, Asya ve Latin Amerika (Messi/mate) açılımı.</li>
+                    <li><strong>2. Başka pazar dilimleri:</strong> Geleneksel erkek/outdoor kitlesinden <strong>kadın yaşam tarzı, öğrenci ve B2B kurumsal</strong> dilimlere geçiş (<em>J&amp;J bebek şampuanı örneği</em>).</li>
+                    <li><strong>3. Yeni dağıtım kanalları:</strong> Outdoor mağazalarından Target, Sephora, Starbucks, Boyner, Beymen ve D&amp;R’a yayılma.</li>
+                    <li><strong>4. Yeni medya:</strong> Outdoor dergilerinden TikTok (#WaterTok), podcast ve yaşam tarzı fenomenlerine geçiş.</li>
+                  </ul>
+                </div>
 
-          <!-- bb: Bütünleştirici -->
-          <div class="tab-panel grid-mode grid-3 flex-1" data-tab-panel="f-bb">
-            <div class="card">
-              <div class="card-kicker">1 · GERİYE DOĞRU DİKEY</div>
-              <div class="card-title">Tedarik Kaynaklarının Denetimi</div>
-              <p>Çatı şirket <strong>PMI Worldwide &amp; HAVI</strong>’nin tedarik zinciri gücüyle geri dönüştürülmüş çelik tedarikini ve kalite standartlarını doğrudan denetlemesi; Çin dışına alternatif fabrika/tedarikçi entegrasyonu önerisi.</p>
-            </div>
-            <div class="card card-pine">
-              <div class="card-kicker">2 · İLERİYE DOĞRU DİKEY</div>
-              <div class="card-title" style="color:#fff;">Dağıtımın Denetimi</div>
-              <p>Toptancı ve perakendeciye bağımlılığı azaltmak için <strong>stanley1913.com (D2C)</strong> doğrudan satış kanalını, <em>Stanley Create</em> kişiselleştirme platformunu ve küresel pop-up marka mağazalarını genişletmesi.</p>
-            </div>
-            <div class="card">
-              <div class="card-kicker">3 · YATAY BÜTÜNLEŞME</div>
-              <div class="card-title">Rakiplerle İş Birliği / Satın Alma</div>
-              <p>PMI Worldwide çatısı altında Aladdin ve Stanley markalarının birlikte yönetilmesi; tamamlayıcı outdoor ekipman markalarıyla olası stratejik ortaklık/satın alma seçenekleri.</p>
-            </div>
-          </div>
+                <!-- bc: Çeşitlendirme -->
+                <div class="tab-panel" data-inspect-pane="bc">
+                  <span class="badge badge-rose">04 · YENİ ÜRÜN × YENİ PAZAR · ÇEŞİTLENDİRME (bc)</span>
+                  <div class="card-title mt-8">3 Çeşitlendirme Türü &amp; Odak Kaybı Riski</div>
+                  <ul class="clean-list mt-4" style="gap:6px;">
+                    <li><strong>1. Konsantrik (Eşmerkezli):</strong> Mevcut yalıtım teknolojisi/outdoor sinerjisiyle <em>Hard/Soft Coolers (soğutucu kutular) ve kamp pişirme setleri</em>.</li>
+                    <li><strong>2. Yatay Çeşitlendirme:</strong> Vakum çeliğiyle ilgisiz ama mevcut müşteriye çekici <em>All Day çanta, kılıf ve çapraz askılar</em>.</li>
+                    <li><strong>3. Konglomeratif:</strong> İlgisiz sektör (ör. giyim/elektronik) → <strong>Stanley uygulamamalıdır!</strong></li>
+                  </ul>
+                  <div class="card card-rose p-12 mt-8" style="font-size:11.3px;">
+                    <strong>⚠ “Her Çorbaya Maydanoz Olma” Riski (s. 89):</strong> Çeşitlendirme vakum/yalıtım ve mobil hidrasyon çekirdek yetkinliğine yakın <em>konsantrik</em> sınırda tutulmalıdır.
+                  </div>
+                </div>
 
-          <!-- bc: Çeşitlendirme -->
-          <div class="tab-panel grid-mode grid-2 flex-1" data-tab-panel="f-bc">
-            <div class="card">
-              <div class="card-kicker">bc · ÇEŞİTLENDİREREK BÜYÜME (YENİ ÜRÜN · YENİ PAZAR — EN RİSKLİ!)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Konsantrik (Eşmerkezli) Çeşitlendirme:</strong> Mevcut yalıtım teknolojisi veya outdoor pazarlama sinerjisiyle yeni kategori → <em>Hard/Soft Coolers (soğutucu kutular) ve kamp pişirme setleri</em>.</li>
-                <li><strong>2. Yatay Çeşitlendirme:</strong> Vakum çelik teknolojisiyle ilgisiz ama mevcut müşteriye çekici ürün → <em>All Day çanta, termos kılıfı, çapraz askı (carry-all) ve aksesuarlar</em>.</li>
-                <li><strong>3. Konglomeratif Çeşitlendirme:</strong> Mevcut teknoloji, ürün ve pazarla ilgisi olmayan alan (ör. giyim veya elektronik) → Stanley uygulamamalıdır!</li>
-              </ul>
-            </div>
-            <div class="card card-rose">
-              <div class="card-kicker" style="color:var(--rose-600);">STRATEJİK RİSK UYARISI (s. 89)</div>
-              <div class="card-title">“Her Çorbaya Maydanoz Olma” Riski!</div>
-              <p>2025–26’da Quencher doygunluğunu aşmak için çanta, spor ekipmanı ve soğutucuya aynı anda agresifçe açılmak <strong>kaynak dağılmasına ve marka odak kaybına</strong> yol açabilir.</p>
-              <p class="mt-4"><strong>Öneri:</strong> Çeşitlendirme mutlaka vakum/yalıtım ve mobil hidrasyon çekirdek yetkinliğine yakın <em>konsantrik</em> sınırda tutulmalıdır.</p>
+                <!-- bb: Bütünleştirici -->
+                <div class="tab-panel" data-inspect-pane="bb">
+                  <span class="badge badge-pine">05 · DİKEY &amp; YATAY · BÜTÜNLEŞTİRİCİ BÜYÜME (bb)</span>
+                  <div class="card-title mt-8">Tedarik, Dağıtım ve Sektörel Bütünleşme</div>
+                  <ul class="clean-list mt-4" style="gap:7px;">
+                    <li><strong>1. Geriye Doğru Dikey (Tedarik Denetimi):</strong> Çatı şirket <em>PMI Worldwide &amp; HAVI</em> gücüyle %90 geri dönüştürülmüş çelik tedarik ve kalite denetimi; Çin dışına alternatif fabrika önerisi.</li>
+                    <li><strong>2. İleriye Doğru Dikey (Dağıtım Denetimi):</strong> Aracı bağımlılığını azaltmak için <strong>stanley1913.com (D2C)</strong>, <em>Stanley Create</em> kişiselleştirme platformu ve pop-up mağazalar.</li>
+                    <li><strong>3. Yatay Bütünleşme (Rakip/Tamamlayıcı):</strong> PMI çatısı altında <em>Aladdin</em> ve <em>Stanley</em>’nin birlikte yönetimi; tamamlayıcı outdoor markalarıyla stratejik ortaklık/satın alma seçenekleri.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="card card-stone p-12">
+                <div class="card-kicker">ANSOFF RİSK İLKESİ</div>
+                <p style="font-size:11.6px;">Ortak yetkinlik olan <strong>çift duvarlı vakum çelik ve yalıtım mühendisliğinden</strong> uzaklaştıkça (matriste sağa ve aşağıya indikçe) başarısızlık riski hızla artar.</p>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="slide-foot">
-          <span>Pazarlama Planlamasının İlkeleri, Bölüm 2 (s. 85–89: baa, bab, bac, bb, bc) &amp; Kotler &amp; Armstrong, Bölüm 2</span>
-          <span>Bölüm 06 · Büyüme Stratejileri</span>
+          <span>Kotler &amp; Armstrong, Bölüm 2, s. 46–48 · Pazarlama Planlamasının İlkeleri, Bölüm 2 (s. 85–89: baa, bab, bac, bb, bc)</span>
+          <span>Bölüm 06 · Ansoff Matrisi</span>
         </div>
       `
     },

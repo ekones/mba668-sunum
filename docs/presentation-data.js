@@ -56,8 +56,8 @@ window.SPEAKER_NOTES = {
     qa: 'BCG yaşam döngüsü (? → ★ → $ → ✕): Quencher olgunlaştıkça gelecekteki Nakit İneğine dönüşmeyi hedefler. PMI halka kapalı olduğundan boyutlar nitel varsayımlardır.'
   },
   12: {
-    talk: '5 sekmeye tek tek geçerek Yoğun Büyüme (Pazara Nüfuz: kullanım hızı, rakibe davranış ve kullanmayanı çekme; Pazar Geliştirme; Ürün Geliştirme), Bütünleştirici Büyüme ve Çeşitlendirme türlerini Stanley örnekleriyle aktarın.',
-    qa: 'Çeşitlendirme sınırı: Yeni ürün mevcut müşteriye gidiyorsa ürün geliştirme/yatay uzantıdır; hem yeni ürün hem yeni pazar birlikteyse çeşitlendirme olur ve odak kaybı (“her çorbaya maydanoz olma”) riski taşır.'
+    talk: 'Soldaki 2×2 Ansoff Matrisinde (Mevcut/Yeni Ürün × Mevcut/Yeni Pazar) 4 stratejiyi risk artışıyla birlikte özetleyin; her hücreye ve alttaki Bütünleştirici Büyüme şeridine tıklayarak sağ panelde s. 85–89 alt yollarını (baaa/baab/baac, bab, bac, bb, bc) açın.',
+    qa: 'Çeşitlendirme sınırı: Yeni ürün mevcut müşteriye gidiyorsa Ürün Geliştirme’dir; hem yeni ürün hem yeni pazar birlikteyse Çeşitlendirme olur ve odak kaybı (“her çorbaya maydanoz olma”) riski taşır.'
   },
   13: {
     talk: 'Mikro çevrede 6 yakın aktörü sıralarken özellikle Müşterilerin (TikTok viral büyümesi vs XRF kurşun testi krizi) ve Rakiplerin (Owala’nın sızdırmaz/kurşunsuz atağının ProTour’u tetiklemesi) Stanley’yi nasıl etkilediğini vurgulayın.',
@@ -84,8 +84,8 @@ window.SPEAKER_NOTES = {
     qa: 'Etik & yanlılık: KVKK açık rızası şarttır; anketi yalnızca mevcut Stanley takipçilerine yapmak örneklem yanlılığı yaratacağından rakip kullanıcıları ve almayanlar da örnekleme katılmalıdır.'
   },
   19: {
-    talk: 'Kitap s. 142’deki Tüketicinin Kara Kutusu modelini (4P & çevresel uyaranlar → alıcı özellikleri ve karar süreci → gözlemlenebilir tepkiler) somut bir ~3.700 TL Quencher ProTour alımı üzerinden özetleyin.',
-    qa: 'Model mantığı: Aynı pazarlama uyaranına farklı tüketicilerin farklı tepki vermesi kara kutudaki kişisel/psikolojik özellikler ve karar sürecinden kaynaklanır.'
+    talk: 'Kitap s. 142’deki Tüketici Satın Alma Davranışı Modelini (4P & çevresel uyaranlar → alıcının kara kutusu → gözlemlenebilir tepkiler) somut bir ~3.700 TL Quencher ProTour alımı üzerinden özetleyin.',
+    qa: 'Model mantığı: Aynı pazarlama uyaranına farklı tüketicilerin farklı tepki vermesi orta sütundaki (alıcının kara kutusu) kişisel/psikolojik özellikler ve karar sürecinden kaynaklanır.'
   },
   20: {
     talk: 'Kültürel (kültür, alt kültür, sosyal sınıf) ve Sosyal (referans grupları, aile, roller ve statü) faktörleri aktarın. Alt kültürde coğrafi bölge (Ege/Akdeniz) ve milliyet (Arjantin mate kültürü) örneklerini vurgulayın.',
