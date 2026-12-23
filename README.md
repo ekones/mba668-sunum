@@ -1,6 +1,6 @@
-# STANLEY 1913 · Etkileşimli Pazarlama İlkeleri Web Sunumu
+# STANLEY 1913 · IceFlow™ Flip Straw · Etkileşimli Pazarlama İlkeleri Web Sunumu
 
-MBA Pazarlama İlkeleri dersi için **Stanley 1913** markası üzerine hazırlanmış, **34 slaytlık etkileşimli HTML/CSS/JS web sunumu**.
+MBA 668 Pazarlama İlkeleri dersi için **Stanley 1913** çatısı altında **IceFlow™ Flip Straw (0,89 L / 30 oz)** ürünü odağında hazırlanmış, **34 slaytlık etkileşimli HTML/CSS/JS web sunumu**.
 
 - **Canlı Adres (GitHub Pages):** https://mba668-sunum.eneskocak.com
 

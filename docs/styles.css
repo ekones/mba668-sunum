@@ -661,6 +661,59 @@ button {
   display: block;
   transition: transform 6s ease;
 }
+.cover-visual-frame.product-hero {
+  background: radial-gradient(circle at 50% 42%, #2c5741 0%, #142b1f 58%, #0a150f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cover-visual-frame.product-hero img {
+  width: auto;
+  height: 82%;
+  max-width: 78%;
+  object-fit: contain;
+  margin-bottom: 34px;
+  filter: drop-shadow(0 28px 32px rgba(0, 0, 0, 0.58));
+}
+.cover-hero-pin {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(199, 123, 44, 0.24);
+  border: 1px solid rgba(243, 196, 133, 0.5);
+  color: #f3c485;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  z-index: 2;
+}
+.prod-gallery-tile.is-hero {
+  position: relative;
+  border: 2px solid var(--copper-500);
+  background: radial-gradient(circle at 50% 40%, #ffffff 0%, #f8ebd7 100%);
+  box-shadow: 0 8px 20px rgba(199, 123, 44, 0.16);
+}
+.hero-tile-tag {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--copper-500);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+.card.is-hero-seg {
+  border: 2px solid var(--copper-500);
+  background: linear-gradient(160deg, #fffdf8 0%, #f9efe0 100%);
+  box-shadow: 0 10px 24px rgba(199, 123, 44, 0.14);
+}
 .slide.active .cover-visual-frame img {
   transform: scale(1.04);
 }

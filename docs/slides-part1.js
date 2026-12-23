@@ -12,8 +12,8 @@
     {
       chapterCode: '00',
       chapter: 'Kapak',
-      title: 'STANLEY 1913 · Pazarlama İlkeleri Analizi',
-      summary: '113 yıllık çelik mirastan küresel yaşam tarzı ikonuna',
+      title: 'STANLEY 1913 · IceFlow™ Flip Straw Pazarlama Analizi',
+      summary: 'IceFlow Flip Straw (0,89 L) odaklı bütüncül pazarlama ilkeleri incelemesi',
       theme: 'dark',
       html: `
         <div class="cover-layout">
@@ -21,30 +21,30 @@
             <div class="cover-kicker anim d1">
               <span>●</span> ${M.course || 'MBA 668 – PAZARLAMA İLKELERİ · PROF. DR. LEYLA ÖZER'}
             </div>
-            <h1 class="cover-title anim d2">
-              STANLEY <span>1913</span>
+            <h1 class="cover-title anim d2" style="font-size:clamp(38px,4.5vw,58px);">
+              STANLEY <span>IceFlow™</span><br/>Flip Straw
             </h1>
             <p class="cover-lead anim d3">
-              <strong>113 yıllık çelik termos mirasından</strong> küresel yaşam tarzı ikonuna:
-              Kotler &amp; Armstrong Pazarlama İlkeleri (Bölüm 1–7) ve Stratejik Büyüme Çerçevesi
-              kapsamında bütüncül pazarlama analizi.
+              <strong>Çantada sıfır sızıntı, 48 saat buzlu hidrasyon:</strong> Stanley 1913 çatısı altında
+              <strong>IceFlow™ Flip Straw (0,89 L / 30 oz)</strong> ürününün Kotler &amp; Armstrong (Bölüm 1–7)
+              ve Stratejik Büyüme Çerçevesi kapsamında bütüncül pazarlama analizi.
             </p>
             <div class="cover-kpis anim d4">
               <div class="cover-kpi">
-                <div class="cover-kpi-val" data-count="113" data-suffix=" Yıl">0 Yıl</div>
-                <div class="cover-kpi-lbl">1913’ten beri vakum çelik</div>
+                <div class="cover-kpi-val" data-count="48" data-suffix=" Sa">0 Sa</div>
+                <div class="cover-kpi-lbl">Buzlu (12 sa soğuk) koruma</div>
               </div>
               <div class="cover-kpi">
-                <div class="cover-kpi-val" data-count="800" data-prefix="$" data-suffix="M+">$0M+</div>
-                <div class="cover-kpi-lbl">2024 tahmini yıllık ciro</div>
+                <div class="cover-kpi-val" data-count="890" data-suffix=" ml">0 ml</div>
+                <div class="cover-kpi-lbl">0,89 L (30 oz) · ~600 g</div>
               </div>
               <div class="cover-kpi">
                 <div class="cover-kpi-val" data-count="90" data-prefix="%" data-suffix="">%0</div>
-                <div class="cover-kpi-lbl">Geri dönüştürülmüş çelik</div>
+                <div class="cover-kpi-lbl">Geri dönüştürülmüş 18/8 çelik</div>
               </div>
               <div class="cover-kpi">
-                <div class="cover-kpi-val" data-count="11" data-suffix="×">0×</div>
-                <div class="cover-kpi-lbl">2019–2024 ciro büyümesi</div>
+                <div class="cover-kpi-val" data-count="113" data-suffix=" Yıl">0 Yıl</div>
+                <div class="cover-kpi-lbl">1913 mirası · Built for Life®</div>
               </div>
             </div>
             <div class="cover-meta anim d5">
@@ -56,11 +56,12 @@
             </div>
           </div>
 
-          <div class="cover-visual-frame anim d3">
-            <img src="assets/hero-stanley.jpg" alt="Stanley 1913 Classic vakumlu termos ve Quencher bardak" />
+          <div class="cover-visual-frame product-hero anim d3">
+            <span class="cover-hero-pin">● SEÇİLİ ÜRÜN · 0,89 L (30 OZ)</span>
+            <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw 0,89 L Sızdırmaz Pipetli Termos Bardak" />
             <div class="cover-visual-caption">
-              <span><strong>Classic Legendary (1913)</strong> × <strong>Quencher H2.0 (2020+)</strong></span>
-              <span class="mono" style="color:#f3c485;">BUILT FOR LIFE®</span>
+              <span><strong>IceFlow™ Flip Straw</strong> · Sızdırmaz Pipet · Katlanır Sap</span>
+              <span class="mono" style="color:#f3c485;">~2.900–3.350 TL</span>
             </div>
           </div>
         </div>
@@ -80,7 +81,7 @@
           <div>
             <div class="slide-kicker">YOL HARİTASI · 12 MODÜL</div>
             <h2 class="slide-title">Ne Konuşacağız?</h2>
-            <p class="slide-subtitle">Stanley 1913 pazarlama analizinin 12 ana bölümü. Herhangi bir modüle tıklayarak ilgili bölüme doğrudan geçebilirsiniz.</p>
+            <p class="slide-subtitle">Stanley 1913 çatısı altında <strong>IceFlow™ Flip Straw (0,89 L)</strong> ürününün 12 ana modülde incelenmesi. Herhangi bir modüle tıklayarak doğrudan geçebilirsiniz.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">Kotler &amp; Armstrong · 16. Baskı</span>
@@ -91,7 +92,7 @@
         <div class="roadmap-grid anim d2">
           <button class="roadmap-card" data-jump="3">
             <div class="roadmap-num">01</div>
-            <div><div class="roadmap-title">Stanley Tarihçesi</div><div class="roadmap-desc">1913 icadından $73M → $800M+ dönüşüme ve 2025–26 stabilizasyona</div></div>
+            <div><div class="roadmap-title">Marka &amp; Ürünümüz: IceFlow</div><div class="roadmap-desc">1913’ten 2026’ya Stanley mirası ve portföy içinde IceFlow’un yeri</div></div>
             <div class="roadmap-meta"><span>Slayt 03</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="4">
@@ -106,7 +107,7 @@
           </button>
           <button class="roadmap-card" data-jump="8">
             <div class="roadmap-num">04</div>
-            <div><div class="roadmap-title">CRM &amp; Sadakat Grupları</div><div class="roadmap-desc">Delight, 2,6M kapak krizi ve 4 müşteri sadakat grubu</div></div>
+            <div><div class="roadmap-title">CRM &amp; Sadakat Grupları</div><div class="roadmap-desc">IceFlow algılanan değeri, TR şikâyetleri, Kutupayısı QR ve 4 sadakat grubu</div></div>
             <div class="roadmap-meta"><span>Slayt 08–09</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="10">
@@ -116,7 +117,7 @@
           </button>
           <button class="roadmap-card" data-jump="11">
             <div class="roadmap-num">06</div>
-            <div><div class="roadmap-title">BCG &amp; Ansoff Matrisi</div><div class="roadmap-desc">Pazar liderine göre BCG portföyü, 2×2 Ansoff matrisi ve bütünleştirici büyüme</div></div>
+            <div><div class="roadmap-title">BCG &amp; Ansoff Matrisi</div><div class="roadmap-desc">IceFlow = BCG Soru İşareti → Yıldız &amp; Ansoff Ürün Geliştirme konumu</div></div>
             <div class="roadmap-meta"><span>Slayt 11–12</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="13">
@@ -136,7 +137,7 @@
           </button>
           <button class="roadmap-card" data-jump="19">
             <div class="roadmap-num">10</div>
-            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">Satın alma davranışı modeli, 4 faktör + persona &amp; inançlar, karar süreci ve Rogers eğrisi</div></div>
+            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">IceFlow alıcısı (Selin, 29), engelleyici inançlar, karar süreci ve Rogers eğrisi</div></div>
             <div class="roadmap-meta"><span>Slayt 19–25</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="26">
@@ -159,14 +160,14 @@
     {
       chapterCode: '01',
       chapter: 'Tarihçe',
-      title: '1913’ten 2026’ya: Stanley’nin İki Hayat Hikâyesi',
-      summary: 'Kuruluş, PMI Worldwide, Quencher viral patlaması ve küresel dönüşüm',
+      title: 'Stanley 1913 Mirası ve Ürünümüz: IceFlow™ Flip Straw',
+      summary: '1913–2026 marka dönüşümü ve 4 ürün ailesi içinde IceFlow (0,89 L) konumu',
       html: `
         <div class="slide-head anim d1">
           <div>
-            <div class="slide-kicker">01 · ŞİRKET TARİHÇESİ</div>
-            <h2 class="slide-title">1913’ten 2026’ya: İki Hayatlı Marka</h2>
-            <p class="slide-subtitle">Bir asırlık işçi ve kamp termosu, 2020 sonrası nasıl küresel bir yaşam tarzı ikonuna dönüştü? Yıllara tıklayarak dönüm noktalarını inceleyin.</p>
+            <div class="slide-kicker">01 · MARKA TARİHÇESİ &amp; ÜRÜNÜMÜZ · ICEFLOW FLIP STRAW</div>
+            <h2 class="slide-title">Stanley Mirası ve Ürünümüz: IceFlow™ Flip Straw</h2>
+            <p class="slide-subtitle">113 yıllık çelik mirası içinde <strong>IceFlow Flip Straw (0,89 L)</strong> sızdırmaz spor &amp; aktif yaşam giriş kapısıdır. Dönüm noktalarına tıklayın.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">Çatı Şirket: PMI Worldwide (HAVI)</span>
@@ -246,15 +247,16 @@
 
             <div class="prod-gallery-card">
               <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                <div class="card-kicker" style="margin:0;">4 TEMEL ÜRÜN AİLESİ · TR FİYAT MERDİVENİ</div>
-                <span class="badge badge-copper" style="font-size:9.8px;">Aralık 2026 · Yetkili Satıcı</span>
+                <div class="card-kicker" style="margin:0;">STANLEY PORTFÖYÜNDE ICEFLOW’UN YERİ · TR FİYAT MERDİVENİ</div>
+                <span class="badge badge-copper" style="font-size:9.8px;">● ICEFLOW BURADA</span>
               </div>
               <div class="prod-gallery-grid">
-                <div class="prod-gallery-tile">
+                <div class="prod-gallery-tile is-hero">
+                  <span class="hero-tile-tag">● SEÇİLİ ÜRÜN</span>
                   <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw Spor Matarası" />
                   <div class="prod-gallery-info">
-                    <div class="prod-gallery-name">IceFlow Flip Straw</div>
-                    <div class="prod-gallery-role">0,89 L · Spor &amp; Sızdırmaz</div>
+                    <div class="prod-gallery-name">IceFlow Flip Straw (0,89 L)</div>
+                    <div class="prod-gallery-role">12 sa Soğuk · 48 sa Buz · Sızdırmaz</div>
                     <div class="prod-price-pill">~2.900–3.350 TL</div>
                   </div>
                 </div>
@@ -262,7 +264,7 @@
                   <img src="assets/products/quencher-h20.png" alt="Stanley Quencher H2.0 FlowState Tumbler" />
                   <div class="prod-gallery-info">
                     <div class="prod-gallery-name">Quencher H2.0 / ProTour</div>
-                    <div class="prod-gallery-role">1,18 L · 48 sa Buz · Viral</div>
+                    <div class="prod-gallery-role">1,18 L · Büyük Masa/Araç</div>
                     <div class="prod-price-pill">~3.500–4.100 TL</div>
                   </div>
                 </div>
@@ -270,7 +272,7 @@
                   <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary Vakumlu Termos" />
                   <div class="prod-gallery-info">
                     <div class="prod-gallery-name">Classic Legendary</div>
-                    <div class="prod-gallery-role">1,0–1,4 L · 24–40 sa Isı</div>
+                    <div class="prod-gallery-role">1,0–1,4 L · Sıcak Çay/Kamp</div>
                     <div class="prod-price-pill">~3.800–5.500 TL</div>
                   </div>
                 </div>
@@ -278,10 +280,13 @@
                   <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 15.1 L" />
                   <div class="prod-gallery-info">
                     <div class="prod-gallery-name">Outdoor Cooler</div>
-                    <div class="prod-gallery-role">15,1 L · 36 sa Soğutucu</div>
+                    <div class="prod-gallery-role">15,1 L · Toplu Soğutucu</div>
                     <div class="prod-price-pill">~5.800–9.600 TL</div>
                   </div>
                 </div>
+              </div>
+              <div style="font-size:10.6px; line-height:1.32; color:var(--ink-700); background:rgba(27,59,43,0.06); padding:6px 9px; border-radius:8px;">
+                <strong>Neden IceFlow?</strong> Sızdırmaz entegre pipeti, katlanır sapı, ~600 g kompakt gövdesi ve daha erişilebilir fiyatıyla <strong>aktif şehir &amp; spor giriş kapısı</strong>dır <em>(yalnızca soğuk içecek içindir; sıcak içecekte Classic/AeroLight devreye girer)</em>.
               </div>
             </div>
           </div>
@@ -322,8 +327,8 @@
               <div class="card-title">Temel Fizyolojik &amp; Sosyal Gereksinim</div>
               <p>İnsanın mahrumiyet hissettiği durumdur; <strong>pazarlamacı ihtiyaç yaratmaz</strong>, keşfeder.</p>
               <div class="card card-stone p-12 mt-4">
-                <div class="card-kicker">STANLEY ÖRNEĞİ (MASLOW)</div>
-                <p><strong>Fizyolojik:</strong> Gün boyu temiz, soğuk su veya sıcak kahve/çay içebilme. <strong>Sosyal/Saygınlık:</strong> Aktif topluluğa aidiyet ve kendine özen gösterme.</p>
+                <div class="card-kicker">ICEFLOW ÖRNEĞİ (MASLOW)</div>
+                <p><strong>Fizyolojik:</strong> Spor, ulaşım ve ofiste gün boyu temiz, soğuk su içebilme. <strong>Sosyal/Saygınlık:</strong> Sağlıklı, aktif topluluğa aidiyet ve kendine özen gösterme.</p>
               </div>
             </div>
 
@@ -332,8 +337,8 @@
               <div class="card-title">İhtiyacın Biçimlenmiş Hâli</div>
               <p>İhtiyaçların <strong>kültür ve bireysel kişilik</strong> ile somut ürün/markaya yönelmesidir.</p>
               <div class="card card-stone p-12 mt-4">
-                <div class="card-kicker">STANLEY ÖRNEĞİ</div>
-                <p><em>“Araç bardaklığıma sığan, suyumu 48 saat buzlu tutan, estetik pastel renkli bir Stanley Quencher 40 oz ya da kampta çayımı 24 saat sıcak tutan Classic termos istiyorum.”</em></p>
+                <div class="card-kicker">ICEFLOW FLIP STRAW ÖRNEĞİ</div>
+                <p><em>“Spor çantamda tek damla sızdırmayan, koşu bandı ve araç bardaklığına sığan, tek elle içilen ve suyumu 48 saat buzlu tutan bir Stanley IceFlow Flip Straw 0,89 L istiyorum.”</em></p>
               </div>
             </div>
 
@@ -342,8 +347,8 @@
               <div class="card-title">Ödeme Gücüyle Desteklenen İstek</div>
               <p>Satın alma gücü ve ödeme istekliliği birleştiğinde istek <strong>talebe</strong> dönüşür.</p>
               <div class="card card-copper p-12 mt-4">
-                <div class="card-kicker">STANLEY &amp; ENFLASYON YORUMU</div>
-                <p>Türkiye’de ana içecek serisinde <strong>2.900–4.700 TL</strong> bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Enflasyonda istek sürse de ödeme gücü daraldığı için orijinal talep azalır</strong> ve imitasyona kayar.</p>
+                <div class="card-kicker">ICEFLOW &amp; ENFLASYON YORUMU</div>
+                <p>Türkiye’de yetkili satıcıda <strong>~2.900–3.350 TL</strong> bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Quencher’dan (~3.500–4.100 TL) daha erişilebilir</strong> olsa da enflasyonda ödeme gücü daraldıkça talep sahte ilanlara kayabilir.</p>
               </div>
             </div>
           </div>
@@ -354,7 +359,7 @@
               <div class="grid-2 mt-4" style="gap:10px;">
                 <div style="background:rgba(255,255,255,0.08); padding:10px 12px; border-radius:10px;">
                   <strong style="color:#f3c485; font-size:13px;">Müşteri (Fiili Alıcı)</strong>
-                  <p style="margin-top:3px;">Stanley markasını hâlihazırda satın alan ve kullanan kişiler (ör. Quencher / Classic sahibi).</p>
+                  <p style="margin-top:3px;">Stanley IceFlow Flip Straw’u hâlihazırda satın alan ve kullanan kişiler (ve diğer Stanley serisi sahipleri).</p>
                 </div>
                 <div style="background:rgba(255,255,255,0.08); padding:10px 12px; border-radius:10px;">
                   <strong style="color:#f3c485; font-size:13px;">Tüketici (Potansiyel Müşteri)</strong>
@@ -367,8 +372,8 @@
             <div class="card">
               <div class="card-kicker">PAZAR SUNUMU &amp; PAZARLAMA MİYOPİSİ</div>
               <ul class="clean-list mt-4">
-                <li><strong>Pazar Sunumu (Ürün + Hizmet + Deneyim):</strong> Stanley yalnızca çelik bir kap satmaz; <em>ömür boyu garanti, kişiselleştirme (Stanley Create), renk koleksiyonu ve “Built for Life” yaşam deneyimi</em> sunar.</li>
-                <li><strong>Pazarlama Miyopisi (Miyopluk):</strong> Yalnızca “çelik termos üretiyoruz” vizyonunda kalsaydı klasik erkek/kamp nişinde sıkışacaktı. Müşterinin <em>“gün boyu konforlu hidrasyon ve stil”</em> faydasına odaklanarak miyopiyi aştı.</li>
+                <li><strong>Pazar Sunumu (Ürün + Hizmet + Deneyim):</strong> IceFlow yalnızca çelik bir matara değil; <em>çantada sıfır sızıntı güveni, ömür boyu garanti, Kutupayısı QR güvencesi ve aktif sağlıklı yaşam deneyimi</em> sunar.</li>
+                <li><strong>Pazarlama Miyopisi (Miyopluk):</strong> Yalnızca “klasik sıcak kamp termosu üretiyoruz” darlığında kalsaydı spor ve günlük soğuk su pazarını kaçıracaktı. <em>“Hareket hâlinde zahmetsiz soğuk hidrasyon”</em> faydasıyla miyopiyi aştı.</li>
               </ul>
             </div>
           </div>
@@ -405,7 +410,7 @@
         <div class="slide-body">
           <div class="verdict-bar anim d2">
             <div class="verdict-icon">★</div>
-            <p><strong>NET KARAR:</strong> Stanley, <strong>uygulamada MODERN PAZARLAMA</strong> anlayışını benimsemekte; söylem ve malzeme tarafında ise <strong>toplumsal/sürdürülebilir unsurlar</strong> taşımaktadır. Ancak iş modelindeki yapısal çelişkiler nedeniyle <strong>tam bir Toplumsal Pazarlama örneği değildir.</strong></p>
+            <p><strong>NET KARAR (● ICEFLOW BURADA):</strong> Stanley 1913 ve <strong>IceFlow Flip Straw</strong>, <strong>uygulamada MODERN PAZARLAMA</strong> anlayışına dayanır; %90 geri dönüştürülmüş çelik ile toplumsal unsurlar taşısa da yapısal çelişkiler nedeniyle <strong>tam bir Toplumsal Pazarlama örneği değildir.</strong></p>
           </div>
 
           <div class="grid-5 anim d3">
@@ -431,7 +436,7 @@
               <div class="card-kicker">04 · ANA ANLAYIŞ ✓</div>
               <div class="card-title" style="color:#fff;">Modern Pazarlama</div>
               <p>Farklı ihtiyaçlara farklı ürünler; rakipten iyi tatmin.</p>
-              <span class="badge badge-copper">STANLEY BURADA</span>
+              <span class="badge badge-copper">● ICEFLOW BURADA</span>
             </button>
             <button class="card interactive card-rose" data-inspect-group="phil" data-inspect-key="toplumsal">
               <div class="card-kicker" style="color:var(--rose-600);">05 · SÖYLEM VS GERÇEK</div>
@@ -461,8 +466,8 @@
                 <div class="card-kicker">NEDEN MODERN PAZARLAMA? (DIŞTAN İÇERİYE BAKIŞ)</div>
                 <div class="card-title">Farklı ihtiyaç ve yaşam tarzlarına ayrı ürün serileri</div>
                 <ul class="clean-list mt-4">
-                  <li><strong>Farklı segment = farklı ürün:</strong> Outdoor/kampçıya <em>Classic Legendary</em>, ofis/araç kullanıcısına <em>Quencher H2.0</em>, sızdırmazlık isteyene <em>Quencher ProTour Flip Straw</em>, hafiflik isteyene <em>AeroLight</em>, sporcuya <em>IceFlow</em>.</li>
-                  <li><strong>Tüketiciyi dinleyerek uyarlama:</strong> Sızdırma şikâyetleri üzerine 2024 sonunda flip-straw sızdırmaz ProTour geliştirildi; bu tipik dıştan içeriye modern pazarlama refleksidir.</li>
+                  <li><strong>IceFlow = dıştan içeriye tasarım:</strong> Tüketicinin <em>“Quencher çantada sızdırıyor, Classic ise sporda tek elle pratik değil”</em> ihtiyacından doğdu: entegre sızdırmaz flip pipet, katlanır sap ve bardaklık uyumu.</li>
+                  <li><strong>Dinleyerek sürekli uyarlama:</strong> ~600 g ağırlık eleştirisine yanıt olarak <em>IceFlow 2.0 AeroLight</em> (%33 daha hafif çelik) geliştirildi; bu doğrudan modern pazarlama refleksidir.</li>
                 </ul>
               </div>
               <div class="tab-panel" data-inspect-pane="toplumsal">
@@ -471,7 +476,7 @@
                 <p>Toplumsal pazarlama; <strong>tüketici isteği + şirket kârı + toplumun uzun dönem refahını</strong> çelişkisiz dengelemelidir. Tek bir zarar/çelişki varsa tam toplumsal sayılmaz:</p>
                 <ul class="clean-list mt-4">
                   <li><strong>Toplumsal unsurlar:</strong> %90 geri dönüştürülmüş çelik, ömür boyu garanti ile tek kullanımlık plastiği azaltma, Take Back geri dönüşüm programı <em>(ABD/küresel)</em>.</li>
-                  <li><strong>Yapısal çelişkiler:</strong> Sınırlı renk drop’larıyla (Target/Starbucks) bir tüketicinin 15–30 termos biriktirmesi (<strong>aşırı tüketim paradoksu</strong>) + 2024 kurşun lehim şeffaflık krizi.</li>
+                  <li><strong>Yapısal çelişkiler:</strong> Sezonluk renk drop’larının tetiklediği <strong>aşırı tüketim paradoksu</strong> + 2024 kurşun lehim şeffaflık krizi + IceFlow’un yalnızca soğuk içecek kısıtı nedeniyle tüketicinin 2. termos alma gereksinimi.</li>
                 </ul>
               </div>
             </div>
@@ -547,29 +552,29 @@
           <div class="grid-3 flex-1 anim d3">
             <div class="card interactive">
               <div class="card-kicker">1 · YAŞAM BOYU DEĞER (CLV)</div>
-              <div class="card-title">5 Yıllık Örnek TR Müşteri Değeri (≈ 4×)</div>
+              <div class="card-title">IceFlow Giriş Kapısı: 5 Yıllık TR CLV (≈ 3,7×)</div>
               <div class="clv-mini-track">
                 <div class="clv-step">
                   <span class="clv-yr">1. YIL</span>
-                  <strong>4.300 TL</strong>
-                  <span>Quencher + aksesuar</span>
+                  <strong>3.600 TL</strong>
+                  <span>IceFlow + pipet/taban</span>
                 </div>
                 <div class="clv-arrow">→</div>
                 <div class="clv-step">
                   <span class="clv-yr">2. YIL</span>
-                  <strong>7.400 TL</strong>
-                  <span>+ IceFlow (+3.100)</span>
+                  <strong>7.800 TL</strong>
+                  <span>+ Classic/Sıcak (+4.200)</span>
                 </div>
                 <div class="clv-arrow">→</div>
                 <div class="clv-step is-total">
                   <span class="clv-yr">4–5. YIL</span>
-                  <strong>14.700 TL</strong>
-                  <span>+ Classic &amp; hediye</span>
+                  <strong>11.500 TL</strong>
+                  <span>+ Quencher / hediye</span>
                 </div>
               </div>
               <ul class="clean-list mt-4">
-                <li><strong>Çarpan etkisi:</strong> Tekil ~3.700 TL’lik ilk satış, farklı boy + aksesuar + hediyeyle 5 yılda <strong>≈ 4 katına</strong> çıkar <em>(Cooler hariç)</em>.</li>
-                <li><strong>Tavsiye değeri:</strong> Memnun kullanıcının çevresine yarattığı organik ağızdan ağıza etki ek değer üretir.</li>
+                <li><strong>Giriş kapısı çarpanı:</strong> ~3.100 TL’lik IceFlow ile markaya giren müşteri, kışın sıcak içecek termosu + hediyeyle 5 yılda <strong>≈ 3,7× değer</strong> bırakır <em>(Cooler hariç)</em>.</li>
+                <li><strong>Tavsiye değeri:</strong> Spor/ofis çevresindeki görünürlük yeni müşteri kazanım maliyetini düşürür.</li>
               </ul>
             </div>
 
@@ -578,8 +583,8 @@
               <div class="card-title">Kategorideki Harcamadan Alınan Pay</div>
               <p>Bir müşterinin tüm içecek ve outdoor saklama harcamasında Stanley’nin payı çapraz satışla büyütülür:</p>
               <ul class="clean-list mt-4">
-                <li><strong>İçecekten yemeğe:</strong> Termos müşterisine yemek termosu, French Press ve kamp pişirme seti satmak.</li>
-                <li><strong>Evden doğaya:</strong> Quencher kullanıcısını yazın <em>Adventure Cooler</em> soğutucu ve taşıma çantasına taşımak.</li>
+                <li><strong>Soğuktan sıcağa (doğal çapraz satış):</strong> Yalnızca soğuk tutan <em>IceFlow</em> kullanıcısına kışın sıcak kahve/çay için <em>Classic Legendary</em> veya <em>AeroLight</em> satmak.</li>
+                <li><strong>Spordan doğaya:</strong> IceFlow müşterisini yemek termosu, <em>Adventure Cooler</em> ve yedek aksesuarlara taşımak.</li>
               </ul>
             </div>
 
@@ -630,7 +635,7 @@
                 <div class="card card-stone p-12">
                   <div class="card-kicker">1 · BUGÜNKÜ TÜKETİCİ</div>
                   <div class="fw-700" style="font-size:14px;">Güvenli &amp; Uzun Ömürlü Kullanım</div>
-                  <p>BPA-free kapaklar, saatlerce ısı koruma ve <strong>Built for Life®</strong> ömür boyu garanti ile tüketiciye kalıcı fayda.</p>
+                  <p>BPA-free flip pipet, 48 saat buz koruma, bulaşık makinesinde yıkanabilirlik ve <strong>Built for Life®</strong> garanti ile IceFlow’da uzun ömürlü fayda.</p>
                 </div>
                 <div class="card card-stone p-12">
                   <div class="card-kicker">2 · İŞLETME SÜREKLİLİĞİ</div>
@@ -640,7 +645,7 @@
                 <div class="card card-pine p-12">
                   <div class="card-kicker">3 · GELECEK NESİLLER</div>
                   <div class="fw-700" style="font-size:14px; color:#fff;">Çevresel &amp; Sosyal Koruma</div>
-                  <p>Quencher serisinde <strong>%90+ hurda kaynaklı geri dönüştürülmüş 18/8 çelik</strong>, tek kullanımlık plastik şişe ikamesi ve ABD/küresel <em>Take Back</em> döngüsü <em>(TR’de henüz yaygın değil — gelişim alanı)</em>.</p>
+                  <p>IceFlow serisinde <strong>%90 geri dönüştürülmüş 18/8 paslanmaz çelik</strong>, spor salonundaki tek kullanımlık pet şişelerin doğrudan ikamesi ve ABD/küresel <em>Take Back</em> <em>(TR’de henüz yok — gelişim alanı)</em>.</p>
                 </div>
               </div>
 
@@ -650,7 +655,7 @@
                 <ul class="clean-list mt-4">
                   <li><strong>Aşırı Tüketim Paradoksu:</strong> Tek kullanımlık plastiği bitirmek için üretilen çelik bardağın, TikTok koleksiyonculuğu nedeniyle kişi başı 10+ adet alınması çelik ve boya ayak izini büyütüyor.</li>
                   <li><strong>Üretim ve Lojistik Karbon Ayak İzi:</strong> Üretimin ağırlıkla Çin/Asya tesislerinde yapılıp ABD ve Avrupa’ya taşınması lojistik emisyonu doğuruyor; gerçek etki yaşam döngüsü (LCA) verisiyle izlenmeli.</li>
-                  <li><strong>Kurşun Lehim &amp; Kapak Atığı:</strong> Vakum tabanında kurşun lehim kullanımı ve 2024’te 2,6M kapağın değişimi, malzeme şeffaflığı ve geri dönüşüm zorunluluğunu artırdı.</li>
+                  <li><strong>Kurşun Algısı &amp; Çift Ürün İhtiyacı:</strong> Çatı markadaki kurşun lehim tartışması (2024) ve IceFlow’un yalnızca soğuk içecek kısıtı nedeniyle tüketicinin ikinci termos alma eğilimi şeffaf sertifika ve modüler kapak gerektirir.</li>
                 </ul>
               </div>
             </div>
@@ -697,11 +702,11 @@
             <div class="card card-pine">
               <div class="card-kicker">ALGILANAN MÜŞTERİ DEĞERİ &amp; TATMİN</div>
               <div class="card-title" style="color:#fff;">Algılanan Değer = Algılanan Faydalar − Algılanan Maliyetler</div>
-              <p><strong>Faydalar:</strong> 24–48 saat ısı/buz koruma, kırılmaz çelik, ömür boyu garanti, estetik statü.<br/>
-                 <strong>Maliyetler:</strong> Yüksek fiyat (2.900–4.700 TL), ağırlık, sahte ürün araştırma zahmeti.</p>
+              <p><strong>IceFlow Faydaları:</strong> 12 sa soğuk / 48 sa buz, çantada sıfır sızıntı, katlanır sap, bulaşık makinesi uyumu, ömür boyu garanti.<br/>
+                 <strong>Maliyetler:</strong> Fiyat (~2.900–3.350 TL), ~600 g ağırlık, sıcak içecekte kullanılamama, sahte ürün araştırma zahmeti.</p>
               <div style="background:rgba(255,255,255,0.09); padding:10px 12px; border-radius:10px; margin-top:4px;">
-                <strong style="color:#f3c485; font-size:12.5px;">Delight (Sevinç) Örneği — Kasım 2023:</strong>
-                <p style="margin-top:2px;">Aracı yanan müşterinin buzları erimeyen Stanley videosuna CEO’nun bizzat yanıt verip yeni araç + yeni termos hediye etmesi beklentiyi fersah fersah aşarak <strong>marka savunuculuğu</strong> yarattı.</p>
+                <strong style="color:#f3c485; font-size:12.5px;">Marka Delight’ı &amp; IceFlow Beklentisi:</strong>
+                <p style="margin-top:2px;">2023 yanan araba olayındaki CEO yanıtı çatı marka güvenini zirveye taşırken; IceFlow’da tatminin belirleyicisi <strong>çantada sıfır damlama + yazın 48 saat buz</strong> performansının tutmasıdır.</p>
               </div>
             </div>
 
@@ -731,12 +736,12 @@
             </div>
 
             <div class="card card-copper">
-              <div class="card-kicker">KRİZDE CRM &amp; TÜRKİYE ERİŞİLEBİLİRLİĞİ</div>
-              <div class="card-title">Aralık 2024: 2,6 Milyon Kapak Geri Çağırma Süreci</div>
-              <p>Switchback ve Trigger Action termoslarında sıcaklıkla kapak gevşemesi riski çıkınca Stanley, gönüllü geri çağırma başlatıp <strong>tüm kullanıcılara ücretsiz yeni kapak</strong> gönderdi.</p>
+              <div class="card-kicker">ICEFLOW TR GERÇEK ŞİKÂYETLERİ &amp; KRİZ CRM’İ</div>
+              <div class="card-title">Şikayetvar Bulguları &amp; Garanti Kapsamı Netliği</div>
+              <p>Aralık 2024’teki 2,6M Switchback/Trigger Action kapak geri çağırması <strong>IceFlow’u kapsamasa da</strong> çatı marka güvenini etkiledi; ücretsiz yedek kapak hamlesi kriz CRM’i örneğidir.</p>
               <ul class="clean-list mt-4">
-                <li><strong>Türkiye CRM Kanalı:</strong> Yetkili distribütör <em>Kutupayısı</em> web portalı üzerinden QR/fatura kaydı, garanti incelemesi ve orijinallik doğrulaması.</li>
-                <li><strong>Gelişim Alanı (TR):</strong> Şikayetvar’daki sahte satıcı &amp; garanti reddi şikâyetlerine karşı yetkili satıcı doğrulamasını hızlandırmak ve <em>Stanley Club</em>’ı Türkiye’ye taşımak.</li>
+                <li><strong>IceFlow TR Şikâyetleri:</strong> İlk kullanımda <em>pipet açma sertliği, kapak vakum yapması</em>, pazaryerinde sahte IceFlow ve düşme/ezilmenin garanti dışı kalması.</li>
+                <li><strong>Türkiye CRM Kanalı:</strong> <em>Kutupayısı</em> QR/fatura kaydı + garanti portalı; gelişim alanı: QR kayıtlı IceFlow sahibine yedek pipet &amp; bakım rehberi sunmak.</li>
               </ul>
             </div>
           </div>
@@ -784,7 +789,7 @@
                   <div class="card-title">🦋 Kelebekler</div>
                   <span class="badge badge-slate">Yüksek Kâr · Kısa Sadakat</span>
                 </div>
-                <p><strong>Kim?</strong> Target/Starbucks sınırlı Quencher drop’larını veya büyük kampanyaları kovalayıp ertesi sezon <strong>Owala / Hydro Flask’a</strong> geçen trend takipçileri.</p>
+                <p><strong>Kim?</strong> İndirim/kampanya döneminde renkli <strong>IceFlow Flip Straw</strong> alıp ertesi sezon <strong>Owala FreeSip / Hydro Flask’a</strong> geçen trend takipçileri.</p>
                 <p><strong>Strateji:</strong> Sadık müşteriye dönüştürmek nadiren başarılı olur; <strong>kaldıkları kısa sürede tam kârla sat</strong>, uzun vadeli sadakat yatırımı yapma.</p>
               </div>
 
@@ -793,8 +798,8 @@
                   <div class="card-title">🤝 Gerçek Dostlar (Gerçek Arkadaşlar)</div>
                   <span class="badge badge-pine">Yüksek Kâr · Uzun Sadakat</span>
                 </div>
-                <p><strong>Kim?</strong> Birden fazla Stanley serisine (Classic + Quencher + Cooler) sahip, aksesuar alan, çevresine tavsiye eden marka savunucuları ve düzenli kurumsal B2B müşteriler.</p>
-                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> Stanley Club (küresel) / Kutupayısı QR ayrıcalıkları, yeni ProTour serilerine erken erişim ve kişiselleştirme ile gerçek hayrana dönüştür.</p>
+                <p><strong>Kim?</strong> <strong>IceFlow</strong> ile markaya girip Kutupayısı QR kaydı yapan, kışın Classic/AeroLight ve aksesuar ekleyen marka savunucuları ile düzenli kurumsal B2B alıcılar.</p>
+                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> QR kayıtlı müşteriye kışlık sıcak termos çapraz satışı, IceFlow 2.0 erken erişimi ve kişiselleştirme sun.</p>
               </div>
 
               <div class="m-cell q-dog">
@@ -811,7 +816,7 @@
                   <div class="card-title">🐚 Midyeler (Kitapta: Salyangozlar)</div>
                   <span class="badge badge-copper">Düşük Kâr · Uzun Sadakat</span>
                 </div>
-                <p><strong>Kim?</strong> Yıllar önce tek bir indirimli termos alıp başka ürün almadan <strong>sürekli ücretsiz kapak/conta/garanti servisi</strong> talep eden sadık ama düşük kârlı kullanıcılar.</p>
+                <p><strong>Kim?</strong> Tek bir indirimli IceFlow alıp başka ürün almadan <strong>sürekli ücretsiz pipet/silikon conta/garanti servisi</strong> talep eden sadık ama düşük kârlı kullanıcılar.</p>
                 <p><strong>Strateji:</strong> Aksesuar ve yeni seriyle <strong>çapraz satış yap veya garanti dışı parçalarda ücret al</strong>; kârlı hâle gelmiyorsa hizmet maliyetini sınırla / ilişkiyi kes.</p>
               </div>
             </div>
@@ -869,7 +874,7 @@
             <div class="card">
               <div class="card-kicker">İYİ MİSYONUN 4 TEMEL SORUSU</div>
               <ul class="clean-list mt-4">
-                <li><strong>İşimiz nedir?</strong> Kalıcı ve yeniden kullanılabilir içecek/yiyecek ekipmanlarıyla tek kullanımlık tüketimi azaltmak.</li>
+                <li><strong>İşimiz nedir?</strong> Kalıcı ve yeniden kullanılabilir ekipmanlarla (<em>ör. spor salonu ve şehirde tek kullanımlık pet şişeyi bitiren IceFlow</em>) tek kullanımlık tüketimi azaltmak.</li>
                 <li><strong>Müşterimiz kimdir?</strong> Şantiyeden şehir ofisine, doğadan spor salonuna günlük hareket hâlindeki bireyler ve kurumlar.</li>
                 <li><strong>Müşterilerimiz neye değer verir?</strong> Ömür boyu dayanıklılık, üstün ısı yalıtımı, estetik tarz ve çevre duyarlılığı.</li>
                 <li><strong>İşimiz ne olmalıdır?</strong> Yalnızca çelik şişe değil, sürdürülebilir mobil yaşam ve hidrasyon deneyimi ekosistemi.</li>
@@ -898,7 +903,7 @@
             <div class="card card-pine">
               <div class="card-kicker">✅ PAZAR ODAKLI MİSYON (STANLEY &amp; ÖNERİ)</div>
               <div class="card-title" style="color:#fff;">“İnsanların her anında içecek ve yiyeceklerini güvenle taşımasını sağlayan, tek kullanımlık kültürü azaltan ömür boyu yol arkadaşları sunarız.”</div>
-              <p><strong>Neden doğru?</strong> Ürün değişse de temel müşteri faydası (sıcak/soğuk koruma, dayanıklılık, sürdürülebilir yaşam) kalıcıdır; yeni kategorilere (ProTour, AeroLight, Cooler, B2B) doğal büyüme alanı açar.</p>
+              <p><strong>Neden doğru?</strong> Ürün değişse de temel müşteri faydası (ısı koruma, dayanıklılık, sıfır plastik) kalıcıdır; sıcak kamp termosundan <strong>sızdırmaz soğuk spor matarası IceFlow’a</strong> doğal büyüme alanı açar.</p>
             </div>
           </div>
 
@@ -960,8 +965,8 @@
             <p class="slide-subtitle">Her iş birimi (SİB) <strong>en büyük rakibe (pazar liderine) göre göreceli pazar payı</strong> ve <strong>pazar büyüme oranıyla</strong> konumlanır. Kabarcıklara tıklayın.</p>
           </div>
           <div class="head-badges">
-            <span class="badge badge-pine">Pazar Liderine Göre Göreceli Pay</span>
-            <span class="badge badge-copper">Nakit İneği: KORU · Köpek: Hasat / Çıkış</span>
+            <span class="badge badge-copper">● ICEFLOW: SORU İŞARETİ → YILDIZ</span>
+            <span class="badge badge-pine">Nakit İneği: KORU · Köpek: Hasat / Çıkış</span>
           </div>
         </div>
 
@@ -1016,11 +1021,11 @@
                 <text x="256" y="241" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a8611a">Olgunlaşma</text>
 
                 <!-- Classic Legendary: steady leader cash funding flow cleanly below Quencher to Question Mark -->
-                <path d="M 174 294 C 282 292, 344 222, 418 136" fill="none" stroke="#1b3b2b" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.52" marker-end="url(#arrCow)" />
-                <text x="366" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#1b3b2b" opacity="0.78">Nakit fonu ↗</text>
+                <path d="M 174 294 C 282 292, 344 222, 408 132" fill="none" stroke="#1b3b2b" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.52" marker-end="url(#arrCow)" />
+                <text x="360" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#1b3b2b" opacity="0.78">Nakit fonu ↗</text>
 
                 <!-- Soğutucu & AeroLight: moving left toward Stars with 2025-26 investment -->
-                <path d="M 410 92 L 330 88" fill="none" stroke="#2a4d69" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrQm)" />
+                <path d="M 404 92 L 330 88" fill="none" stroke="#2a4d69" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrQm)" />
                 <text x="364" y="74" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.2" font-weight="700" fill="#2a4d69">Yıldıza yatırım</text>
 
                 <!-- Switchback & Barware: shrinking down-right toward divestment -->
@@ -1028,13 +1033,13 @@
                 <text x="518" y="348" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a93f37">Çıkış / Daralma</text>
 
                 <!-- Clickable Share-Scaled Bubbles -->
-                <!-- 1. Quencher: LARGEST (~65% portfolio weight), high share (~1.8x), cooling toward mid-growth -->
-                <g class="map-node active" data-inspect-group="bcg" data-inspect-key="star" transform="translate(202, 112)">
-                  <circle class="ring" r="57" fill="none" stroke="#c77b2c" stroke-width="2.5" opacity="0.92" />
-                  <circle r="50" fill="#c77b2c" />
-                  <text y="-10" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="800" fill="#fff">Quencher</text>
-                  <text y="6" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" fill="#fff3e0">H2.0 &amp; ProTour</text>
-                  <text y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="#ffe4bc">~%65 pay</text>
+                <!-- 1. Quencher: LARGEST (~62% portfolio weight), high share (~1.8x), cooling toward mid-growth -->
+                <g class="map-node" data-inspect-group="bcg" data-inspect-key="star" transform="translate(202, 112)">
+                  <circle class="ring" r="55" fill="none" stroke="#c77b2c" stroke-width="2" opacity="0.38" />
+                  <circle r="48" fill="#c77b2c" />
+                  <text y="-10" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="800" fill="#fff">Quencher</text>
+                  <text y="6" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.8" fill="#fff3e0">H2.0 &amp; ProTour</text>
+                  <text y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#ffe4bc">~%62 pay</text>
                 </g>
 
                 <!-- 2. Classic Legendary: SECOND LARGEST (~22% portfolio weight), highest relative share (~2.5x, far left), mature low growth -->
@@ -1046,13 +1051,14 @@
                   <text y="20" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#a7d7bc">~%22 pay</text>
                 </g>
 
-                <!-- 3. Soğutucu & AeroLight: MEDIUM-SMALL (~9% portfolio weight), high growth, low relative share vs YETI -->
-                <g class="map-node" data-inspect-group="bcg" data-inspect-key="qm" transform="translate(446, 94)">
-                  <circle class="ring" r="34" fill="none" stroke="#2a4d69" stroke-width="2" opacity="0.35" />
-                  <circle r="29" fill="#2a4d69" />
-                  <text y="-4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.2" font-weight="800" fill="#fff">Soğutucu</text>
-                  <text y="8" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="8.5" fill="#d9eaf7">&amp; AeroLight</text>
-                  <text y="45" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700" fill="#2a4d69">~%9 pay</text>
+                <!-- 3. IceFlow Flip Straw & AeroLight/Cooler: HERO SELECTED PRODUCT (~12% portfolio weight), high growth, building share vs Owala/Hydro Flask -->
+                <g class="map-node active" data-inspect-group="bcg" data-inspect-key="qm" transform="translate(450, 94)">
+                  <circle class="ring" r="41" fill="none" stroke="#c77b2c" stroke-width="3" opacity="0.95" />
+                  <circle r="34" fill="#2a4d69" />
+                  <text y="-6" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.2" font-weight="800" fill="#fff">IceFlow ★</text>
+                  <text y="7" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="8.2" fill="#d9eaf7">&amp; AeroLight</text>
+                  <text y="20" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.2" font-weight="700" fill="#f3c485">~%12 pay</text>
+                  <text x="6" y="55" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="800" fill="#a8611a">● ICEFLOW BURADA</text>
                 </g>
 
                 <!-- 4. Switchback & Barware: SMALLEST (~4% portfolio weight), low/declining growth, very low share -->
@@ -1071,7 +1077,7 @@
             <!-- Right Inspector Panel -->
             <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
               <div class="card flex-1" data-inspect-output="bcg">
-                <div class="tab-panel active" data-inspect-pane="star">
+                <div class="tab-panel" data-inspect-pane="star">
                   <span class="badge badge-copper">★ YILDIZ · STRATEJİ: GELİŞTİR / KORU</span>
                   <div class="card-title mt-8">Quencher H2.0 &amp; Quencher ProTour</div>
                   <div class="bcg-prod-strip is-star">
@@ -1085,8 +1091,8 @@
                     </div>
                   </div>
                   <ul class="clean-list mt-8">
-                    <li><strong>Boyut (~%65 ağırlık) &amp; Konum:</strong> Portföyün en büyük ciro motoru; yaşam tarzı tumbler kategorisinde lider göreceli paya (~1,8x) sahip.</li>
-                    <li><strong>Gidişat (↓ Olgunlaşma):</strong> ABD pazarında büyüme yavaşladığı için orta çizgiye yaklaşıyor; <strong>ProTour sızdırmaz kapak ve Avrupa/Türkiye açılımıyla</strong> pay korunup gelecekteki güçlü Nakit İneğine dönüşmesi hedeflenir.</li>
+                    <li><strong>Boyut (~%62 ağırlık) &amp; Konum:</strong> Portföyün en büyük ciro motoru; yaşam tarzı tumbler kategorisinde lider göreceli paya (~1,8x) sahip.</li>
+                    <li><strong>Gidişat (↓ Olgunlaşma):</strong> ABD pazarında büyüme yavaşladığı için orta çizgiye yaklaşıyor; gelecekte Nakit İneğine dönüşerek <strong>IceFlow</strong> gibi yeni yıldız adaylarını fonlaması hedeflenir.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="cow">
@@ -1110,22 +1116,22 @@
                     <li><strong>Gidişat (Sabit Lider → Nakit Fonu):</strong> Konumu <strong>KORU</strong> stratejisiyle korunur; ürettiği düzenli nakit Yıldız (ProTour) ve Soru İşareti (Soğutucu/AeroLight) yatırımlarını fonlar.</li>
                   </ul>
                 </div>
-                <div class="tab-panel" data-inspect-pane="qm">
-                  <span class="badge badge-slate">? SORU İŞARETİ · STRATEJİ: GELİŞTİR veya SAT-KURTUL</span>
-                  <div class="card-title mt-8">Soğutucular, AeroLight &amp; IceFlow Spor</div>
+                <div class="tab-panel active" data-inspect-pane="qm">
+                  <span class="badge badge-copper">● ICEFLOW BURADA · ? SORU İŞARETİ · STRATEJİ: GELİŞTİR (YATIRIM YAP)</span>
+                  <div class="card-title mt-8">IceFlow™ Flip Straw (0,89 L) &amp; Aktif Seri</div>
                   <div class="bcg-prod-strip is-qm">
                     <div class="bcg-prod-item">
-                      <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 16 QT" />
-                      <div class="bcg-prod-cap">Easy Carry Outdoor Cooler</div>
+                      <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw 0,89 L" />
+                      <div class="bcg-prod-cap">IceFlow Flip Straw ★</div>
                     </div>
                     <div class="bcg-prod-item">
-                      <img src="assets/products/aerolight.png" alt="Stanley AeroLight Transit Bottle 16 oz" />
-                      <div class="bcg-prod-cap">AeroLight Transit (%33 Hafif)</div>
+                      <img src="assets/products/aerolight.png" alt="Stanley AeroLight Transit" />
+                      <div class="bcg-prod-cap">AeroLight / Cooler</div>
                     </div>
                   </div>
                   <ul class="clean-list mt-8">
-                    <li><strong>Boyut (~%9 ağırlık) &amp; Konum:</strong> Hızlı büyüyen hafif matara ve soğutucu pazarında yüksek dikey konumda; ancak lider <strong>YETI’ye göre</strong> göreceli pay henüz düşük (&lt;1,0x).</li>
-                    <li><strong>IceFlow &amp; Gidişat (← Yıldıza Doğru):</strong> Spor/aktif hidrasyonda <strong>IceFlow Flip Straw</strong> ve hafif AeroLight ile 1,0x eşiğinin üzerine taşınma hedefleniyor; hedefe ulaşmayan alt serilerden çıkılmalıdır.</li>
+                    <li><strong>Neden Soru İşareti? (~%12 pay):</strong> Sızdırmaz spor/aktif hidrasyon pazarı hızla büyüyor; ancak bu alt kategoride <strong>Owala FreeSip ve Hydro Flask</strong> karşısında göreceli pay henüz 1,0x’in altında.</li>
+                    <li><strong>Strateji &amp; Gidişat (← Yıldıza Yatırım):</strong> Classic’ten gelen nakit fonuyla <strong>IceFlow 2.0 AeroLight</strong>, mağaza/spor salonu denemesi ve QR güveniyle 1,0x üstüne (Yıldız’a) taşınmalıdır.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="dog">
@@ -1153,7 +1159,7 @@
 
               <div class="card card-stone p-12">
                 <div class="card-kicker">YAŞAM DÖNGÜSÜ &amp; VERİ ŞEFFAFLIĞI</div>
-                <p style="font-size:11.6px;"><strong>BCG Akışı:</strong> <em>? Soru İşareti → ★ Yıldız → $ Nakit İneği → ✕ Köpek</em>. PMI Worldwide halka kapalı olduğundan daire boyutları (~%65 / %22 / %9 / %4) sektör göstergelerine dayalı <strong>nitel varsayımlardır</strong>.</p>
+                <p style="font-size:11.6px;"><strong>BCG Akışı:</strong> <em>? Soru İşareti → ★ Yıldız → $ Nakit İneği → ✕ Köpek</em>. PMI halka kapalı olduğundan boyutlar (~%62 / %22 / %12 / %4) sektör göstergelerine dayalı <strong>nitel varsayımlardır</strong>.</p>
               </div>
             </div>
           </div>
@@ -1183,7 +1189,7 @@
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">← Düşük Risk · Risk Artar →</span>
-            <span class="badge badge-copper">Ansoff + Bütünleştirici</span>
+            <span class="badge badge-copper">● ICEFLOW: ÜRÜN GELİŞTİRME (bac)</span>
           </div>
         </div>
 
@@ -1199,24 +1205,24 @@
                 <div class="ansoff-row-h">MEVCUT PAZAR</div>
 
                 <!-- 1. Pazara Nüfuz (baa) -->
-                <button class="ansoff-cell q-pen active" data-inspect-group="ansoff" data-inspect-key="baa">
+                <button class="ansoff-cell q-pen" data-inspect-group="ansoff" data-inspect-key="baa">
                   <div class="ansoff-cell-top">
                     <span class="card-kicker" style="margin:0;">01 · baa</span>
                     <span class="ansoff-risk">En Düşük Risk</span>
                   </div>
                   <div class="ansoff-cell-title">Pazara Nüfuz</div>
-                  <p>64 oz büyük boy &amp; setler, 14–20 oz giriş boyu + taksit, Boyner/Target renk duvarları, ömür boyu garantiyle rakip müşteriyi çekme.</p>
+                  <p>IceFlow’da taksit &amp; renk duvarları, spor salonu buz testi, ömür boyu garantiyle <strong>Owala / Hydro Flask</strong> müşterisini çekme.</p>
                   <div class="ansoff-cell-cta">3 alt yolu gör (baaa/baab/baac) →</div>
                 </button>
 
-                <!-- 2. Ürün Geliştirme (bac) -->
-                <button class="ansoff-cell q-prod" data-inspect-group="ansoff" data-inspect-key="bac">
+                <!-- 2. Ürün Geliştirme (bac) — ICEFLOW BURADA! -->
+                <button class="ansoff-cell q-prod active" data-inspect-group="ansoff" data-inspect-key="bac">
                   <div class="ansoff-cell-top">
                     <span class="card-kicker" style="margin:0;">02 · bac</span>
-                    <span class="ansoff-risk">Orta Risk</span>
+                    <span class="badge badge-copper" style="font-size:9px; padding:2px 6px;">● ICEFLOW BURADA</span>
                   </div>
                   <div class="ansoff-cell-title">Ürün Geliştirme</div>
-                  <p>Sızdırmaz <strong>Quencher ProTour</strong> kapak, %33 hafif <strong>AeroLight</strong>, 14–64 oz yeni boyutlar, Master Series ve Messi GOAT serisi.</p>
+                  <p>Mevcut Stanley kitlesine <strong>sızdırmaz flip-straw + katlanır saplı IceFlow (0,89 L)</strong> ve %33 hafif <strong>IceFlow 2.0 AeroLight</strong> inovasyonu.</p>
                   <div class="ansoff-cell-cta">5 alt yolu gör (s. 87–88) →</div>
                 </button>
 
@@ -1256,29 +1262,29 @@
             <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
               <div class="card flex-1" data-inspect-output="ansoff">
                 <!-- baa: Pazara Nüfuz -->
-                <div class="tab-panel active" data-inspect-pane="baa">
+                <div class="tab-panel" data-inspect-pane="baa">
                   <span class="badge badge-pine">01 · MEVCUT ÜRÜN × MEVCUT PAZAR · PAZARA NÜFUZ (baa)</span>
                   <div class="card-title mt-8">3 Alt Yol: Kullanım, Rakip &amp; Kullanmayanlar</div>
                   <ul class="clean-list mt-4" style="gap:6px;">
-                    <li><strong>baaa · Kullanım hızını artırma (5 yol):</strong> 64 oz büyük boy/setler; sezonluk renk &amp; Take Back <em>(ABD/küresel)</em>; buzlu kahve/smoothie kullanımı; çoklu alım indirimi; Boyner/Target renk duvarları.</li>
-                    <li><strong>baab · Rakibin müşterisini çekme (3 yol):</strong> <em>Built for Life®</em> ömür boyu garanti avantajı; 1913 mirası + sızdırmaz ProTour farkı; Messi/Starbucks lansmanları. <em>(⚠ Risk: agresif fiyat Owala/YETI misillemesi doğurur.)</em></li>
-                    <li><strong>baac · Hiç kullanmayanları çekme (3 yol):</strong> Festival/mağaza buz testi ve hediye pipet; 14–20 oz giriş boyu &amp; taksit; pet şişe yerine “günde 2L su rutini” reklamı.</li>
+                    <li><strong>baaa · Kullanım hızını artırma (5 yol):</strong> 0,89 L + yedek pipet/kılıf seti; sezonluk renkler &amp; Take Back <em>(ABD/küresel)</em>; buzlu kahve/elektrolit kullanımı; çoklu alım indirimi; Boyner renk duvarları.</li>
+                    <li><strong>baab · Rakibin müşterisini çekme (3 yol):</strong> Owala/Hydro Flask’a karşı <em>Built for Life®</em> ömür boyu garanti, 48 sa buz ve katlanır sap farkı; spor salonu deneyim standları. <em>(⚠ Risk: fiyat indirimi misilleme doğurur.)</em></li>
+                    <li><strong>baac · Hiç kullanmayanları çekme (3 yol):</strong> Spor/festival buz testi &amp; ters çevirme denemesi; 0,65 L giriş boyu + 6 taksit; pet şişe yerine “günde 2L su rutini” iletişimi.</li>
                   </ul>
                 </div>
 
-                <!-- bac: Ürün Geliştirme -->
-                <div class="tab-panel" data-inspect-pane="bac">
-                  <span class="badge badge-copper">02 · YENİ ÜRÜN × MEVCUT PAZAR · ÜRÜN GELİŞTİRME (bac)</span>
-                  <div class="card-title mt-8">Mevcut Müşteriye Yeni / Geliştirilmiş 5 Yol</div>
+                <!-- bac: Ürün Geliştirme — DEFAULT ACTIVE FOR ICEFLOW -->
+                <div class="tab-panel active" data-inspect-pane="bac">
+                  <span class="badge badge-copper">● ICEFLOW BURADA · 02 · YENİ ÜRÜN × MEVCUT PAZAR (bac)</span>
+                  <div class="card-title mt-8">IceFlow = Ürün Geliştirme’nin 5 Yolu (s. 87–88)</div>
                   <ul class="clean-list mt-4" style="gap:5px;">
-                    <li><strong>1. Yeni özellik &amp; adaptasyon:</strong> Sızdırma şikâyetine yanıt olarak <strong>Quencher ProTour Flip Straw</strong> sızdırmaz kapak.</li>
-                    <li><strong>2. Değiştirme (renk/yüzey):</strong> Pastel, metalik ve iş birliği (Barbie, Olivia Rodrigo) yüzeyleri.</li>
-                    <li><strong>3. Büyütme / Küçültme:</strong> Aynı Quencher formunu 14, 20, 30, 40 ve 64 oz boyutlara yayma.</li>
-                    <li><strong>4. İkame / Birleştirme:</strong> <em>AeroLight</em> ile %33 hafifleştirme; French Press + termos birleştirmesi.</li>
-                    <li><strong>5. Kalite farkı / Ek model:</strong> <em>Master Series</em> ve <em>Messi GOAT</em> özel serisi.</li>
+                    <li><strong>1. Yeni özellik &amp; adaptasyon:</strong> Quencher’daki sızdırma sorununu çözen entegre <strong>sızdırmaz flip-straw</strong> ve üstten katlanır taşıma sapı.</li>
+                    <li><strong>2. Değiştirme (renk/yüzey):</strong> Klasik yeşil yerine pastel, pembe, mürdüm ve mat spor renk paleti.</li>
+                    <li><strong>3. Büyütme / Küçültme:</strong> IceFlow ailesini 0,65 L (20 oz), <strong>0,89 L (30 oz)</strong> ve 1,18 L (40 oz) sürahi/matara boyutlarına yayma.</li>
+                    <li><strong>4. İkame / Birleştirme:</strong> <em>IceFlow 2.0 AeroLight</em> bükülmüş çelik ile ~%33 hafifleştirme; kolay açılır yeni kapak.</li>
+                    <li><strong>5. Kalite farkı / Ek model:</strong> Spor/koşu odaklı Fast Flow ve Messi GOAT özel IceFlow serisi.</li>
                   </ul>
-                  <div class="card card-copper p-12 mt-8" style="font-size:11.3px;">
-                    <strong>Stratejik Ayrım:</strong> ProTour ve AeroLight mevcut içecek müşterisine sunulduğu için <strong>Ürün Geliştirme</strong>dir; Çeşitlendirme için hem ürün hem pazar yeni olmalıdır.
+                  <div class="card card-copper p-12 mt-8">
+                    <p style="font-size:11.3px;"><strong>Neden Ürün Geliştirme (Çeşitlendirme Değil)?</strong> IceFlow, Stanley’nin mevcut hidrasyon pazarına geliştirilmiş sızdırmaz bir ürün sunduğu için <strong>Ürün Geliştirme</strong>dir; Çeşitlendirme için hem ürün hem pazar yeni olmalıdır.</p>
                   </div>
                 </div>
 
@@ -1303,8 +1309,8 @@
                     <li><strong>2. Yatay Çeşitlendirme:</strong> Vakum çeliğiyle ilgisiz ama mevcut müşteriye çekici <em>All Day çanta, kılıf ve çapraz askılar</em>.</li>
                     <li><strong>3. Konglomeratif:</strong> İlgisiz sektör (ör. giyim/elektronik) → <strong>Stanley uygulamamalıdır!</strong></li>
                   </ul>
-                  <div class="card card-rose p-12 mt-8" style="font-size:11.3px;">
-                    <strong>⚠ “Her Çorbaya Maydanoz Olma” Riski (s. 89):</strong> Çeşitlendirme vakum/yalıtım ve mobil hidrasyon çekirdek yetkinliğine yakın <em>konsantrik</em> sınırda tutulmalıdır.
+                  <div class="card card-rose p-12 mt-8">
+                    <p style="font-size:11.3px;"><strong>⚠ “Her Çorbaya Maydanoz Olma” Riski (s. 89):</strong> Çeşitlendirme vakum/yalıtım ve mobil hidrasyon çekirdek yetkinliğine yakın <em>konsantrik</em> sınırda tutulmalıdır.</p>
                   </div>
                 </div>
 
@@ -1348,7 +1354,7 @@
           <div>
             <div class="slide-kicker">07 · PAZARLAMA ÇEVRESİ · BÖLÜM 3</div>
             <h2 class="slide-title">Mikro Çevre: Altı Yakın Aktör</h2>
-            <p class="slide-subtitle">Firmanın müşterilerine hizmet etme yeteneğini doğrudan etkileyen yakın çevre. Özellikle <strong>“Müşteriler ve Rakipler nasıl etkiler?”</strong> sorusu yanıtlandı.</p>
+            <p class="slide-subtitle"><strong>IceFlow Flip Straw (0,89 L)</strong> ürününe hizmet etme yeteneğini doğrudan etkileyen 6 yakın aktör. Özellikle <strong>“Müşteriler ve Rakipler nasıl etkiler?”</strong> yanıtlandı.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">Kitap s. 72–75</span>
@@ -1361,13 +1367,13 @@
             <div class="card">
               <div class="card-kicker">1 · ŞİRKET İÇİ (PMI WORLDWIDE)</div>
               <div class="card-title">Departmanlar Arası Uyum</div>
-              <p>Seattle merkezli üst yönetim, Ar-Ge (sızdırmaz ProTour kapağı), tasarım, tedarik ve pazarlama ekiplerinin uyumu; HAVI Group finansal desteğiyle hızlı ölçeklenme.</p>
+              <p>Seattle merkezli üst yönetim ve Ar-Ge (<strong>flip-straw sızdırmazlık &amp; IceFlow 2.0 AeroLight</strong> hafiflik mühendisliği), tasarım ve tedarik uyumu; HAVI Group finansal gücü.</p>
             </div>
 
             <div class="card">
               <div class="card-kicker">2 · TEDARİKÇİLER</div>
               <div class="card-title">Çelik, Kapak &amp; Asya Bağımlılığı</div>
-              <p>%90 geri dönüştürülmüş 18/8 paslanmaz çelik, BPA-free reçine ve silikon conta tedarikçileri. Üretimin ağırlıkla Çin’de yoğunlaşması <strong>tedarik kesintisi ve gümrük vergisi</strong> riski yaratır.</p>
+              <p>%90 geri dönüştürülmüş 18/8 çelik, <strong>BPA-free flip pipet mekanizması ve sızdırmaz silikon conta</strong> tedarikçileri. Çin/Asya yoğunlaşması tedarik kesintisi ve gümrük vergisi riski doğurur.</p>
             </div>
 
             <div class="card">
@@ -1379,13 +1385,13 @@
             <div class="card card-pine">
               <div class="card-kicker">4 · MÜŞTERİLER ★ NASIL ETKİLER?</div>
               <div class="card-title" style="color:#fff;">Hem Satış Motoru Hem Kriz Tetikleyicisi</div>
-              <p>B2C, bayi (B2B) ve uluslararası pazarlar. <strong>Nasıl etkiler?</strong> TikTok #WaterTok ve yanan araba videosuyla ciroyu 10’a katlarken; evde yapılan XRF kurşun testi videoları ve Şikayetvar yorumlarıyla <strong>anında itibar baskısı ve ürün değişikliği</strong> zorunlu kılar.</p>
+              <p>Spor/pilates, ofis ve öğrenci alıcıları. <strong>Nasıl etkiler?</strong> 48 sa buz ve sızdırmazlık övgüleriyle organik satış büyütürken; Şikayetvar/Trendyol’daki <em>pipet sertliği, vakum yapma, ağırlık</em> ve XRF kurşun yorumlarıyla <strong>IceFlow 2.0 gibi hızlı ürün revizyonlarını</strong> zorunlu kılar.</p>
             </div>
 
             <div class="card card-copper">
               <div class="card-kicker">5 · RAKİPLER ★ NASIL ETKİLER?</div>
               <div class="card-title">İnovasyon, Fiyat &amp; Güven Baskısı</div>
-              <p><strong>Owala</strong> (“kurşunsuz ve tamamen sızdırmaz” FreeSip atağıyla Z kuşağını çekti), <strong>YETI</strong> (dayanıklılık lideri), <strong>Hydro Flask</strong>, <strong>Thermos</strong> ve sahte üreticiler. <strong>Nasıl etkiler?</strong> Stanley’yi sızdırmaz ProTour çıkarmaya ve fiyat/orijinallik savunmasına zorlar.</p>
+              <p>IceFlow’un birebir rakibi <strong>Owala FreeSip</strong> (~2.900–3.600 TL, sızdırmaz + kurşunsuz), <strong>Hydro Flask</strong>, <strong>Decathlon Quechua</strong> ve sahte IceFlow satıcıları. <strong>Nasıl etkiler?</strong> IceFlow’u aynı fiyat bandında <em>daha hafif tasarım, kolay pipet ve QR orijinallik</em> savunmasına zorlar.</p>
             </div>
 
             <div class="card">
@@ -1441,7 +1447,7 @@
                 <span class="badge badge-rose">TEHDİT</span>
               </div>
               <div class="card-title">Enflasyon, Döviz Kuru &amp; Alım Gücü</div>
-              <p><strong>TÜİK yıllık enflasyonu %30,08 (Kasım 2026)</strong> ve kur baskısı ithal Stanley fiyatlarını <strong>2.900–4.700 TL</strong> bandına taşıyor; alım gücü daralan tüketici taksit bekliyor veya sahte ürüne kayıyor.</p>
+              <p><strong>TÜİK yıllık enflasyonu %30,08 (Kasım 2026)</strong> ve kur baskısı IceFlow’u <strong>~2.900–3.350 TL</strong> bandında tutuyor; Quencher’dan uygun olsa da alım gücü daralan tüketici 6 taksit bekliyor veya sahte ürüne kayıyor.</p>
             </div>
 
             <div class="card">
@@ -1459,7 +1465,7 @@
                 <span class="badge badge-pine">FIRSAT</span>
               </div>
               <div class="card-title">Malzeme Ar-Ge’si &amp; Sosyal Ticaret</div>
-              <p>AeroLight ince duvarlı bükülmüş çelik teknolojisi, sızdırmaz kapak mekaniği, TikTok algoritması ve NFC/QR orijinallik doğrulama teknolojileri.</p>
+              <p>Entegre <strong>flip-straw sızdırmazlık</strong>, <em>IceFlow 2.0 AeroLight</em> ince duvarlı bükülmüş çelik (%33 hafiflik), TikTok/Instagram video kanıtı ve NFC/QR orijinallik doğrulama.</p>
             </div>
 
             <div class="card">
@@ -1477,7 +1483,7 @@
                 <span class="badge badge-copper">BELİRLEYİCİ</span>
               </div>
               <div class="card-title" style="color:#fff;">İnançlar, Alışkanlıklar &amp; Statü</div>
-              <p><strong>Temel değerlerin devamlılığı:</strong> Türkiye’de köklü çay, piknik/kamp ve <em>“bir kez al ömürlük olsun”</em> geleneği Classic’i korur. <strong>İkincil değerlerde değişim:</strong> Küresel <em>hidrasyon/wellness</em> ve statü aksesuarı trendi Quencher’ı büyütürken, aşırı tüketim/kurşun hassasiyeti direnç doğurur.</p>
+              <p><strong>Temel değerlerin devamlılığı:</strong> Türkiye’de köklü <em>sıcak çay/kahve geleneği</em> yalnızca soğuk içecek tutan <strong>IceFlow’u sınırlar</strong> (kış mevsimselliği). <strong>İkincil değerlerde değişim:</strong> Kentte yükselen <em>pilates/fitness, günde 2L su ve buzlu kahve</em> kültürü IceFlow talebini hızla büyütür.</p>
             </div>
           </div>
         </div>
@@ -1501,8 +1507,8 @@
         <div class="slide-head anim d1">
           <div>
             <div class="slide-kicker">08 · DURUM DEĞERLENDİRMESİ · BÖLÜM 2 &amp; 3</div>
-            <h2 class="slide-title">SWOT Analizi ve Stratejik Eşleştirme</h2>
-            <p class="slide-subtitle"><strong>İç çevre (S, W)</strong> firmanın kontrolündedir; <strong>Dış çevre (O, T)</strong> pazardan gelir. Alttaki butonlarla stratejik eşleştirmeleri inceleyin.</p>
+            <h2 class="slide-title">SWOT Analizi: IceFlow™ Flip Straw (0,89 L)</h2>
+            <p class="slide-subtitle"><strong>İç çevre (S, W)</strong> Stanley/IceFlow kontrolündedir; <strong>Dış çevre (O, T)</strong> pazardan gelir. Altta 4’lü TOWS stratejilerini inceleyin.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-redline">Enflasyon/Rakip = W değil, T’dir!</span>
@@ -1512,49 +1518,49 @@
         <div class="slide-body">
           <div class="grid-2 flex-1 anim d2">
             <div class="card" style="border-top:4px solid var(--pine-700);">
-              <div class="card-kicker" style="color:var(--pine-700);">S · GÜÇLÜ YÖNLER (İÇSEL · OLUMLU)</div>
+              <div class="card-kicker" style="color:var(--pine-700);">S · GÜÇLÜ YÖNLER (İÇSEL · ICEFLOW)</div>
               <ul class="clean-list mt-4">
-                <li><strong>113 yıllık marka mirası</strong> ve “kırılmaz/yanmaz” üstün dayanıklılık algısı.</li>
-                <li><strong>Built for Life®</strong> ömür boyu garanti ve %90 geri dönüştürülmüş çelik standardı.</li>
-                <li>Güçlü topluluk etkileşimi (#WaterTok), ikonik tasarım ve Messi/Starbucks iş birlikleri.</li>
-                <li>PMI Worldwide / HAVI küresel tedarik gücü ve Türkiye’de güvenilir Kutupayısı distribütörlüğü.</li>
+                <li><strong>Entegre sızdırmaz flip-straw</strong>, katlanır sap, bardaklık uyumu ve bulaşık makinesi kolaylığı.</li>
+                <li><strong>12 sa soğuk / 48 sa buz</strong> performansı, %90 geri dönüştürülmüş çelik ve <em>Built for Life®</em> garanti.</li>
+                <li>Quencher’a göre daha erişilebilir yetkili TR giriş fiyatı (<strong>~2.900–3.350 TL</strong>).</li>
+                <li>113 yıllık Stanley marka prestiji ve Türkiye’de güvenilir <strong>Kutupayısı</strong> yetkili distribütörlüğü.</li>
               </ul>
             </div>
 
             <div class="card" style="border-top:4px solid var(--copper-500);">
-              <div class="card-kicker">W · ZAYIF YÖNLER (İÇSEL · OLUMSUZ)</div>
+              <div class="card-kicker">W · ZAYIF YÖNLER (İÇSEL · ICEFLOW)</div>
               <ul class="clean-list mt-4">
-                <li><strong>Yüksek fiyat</strong> ve klasik Quencher H2.0 modelinde tam sızdırmazlık eksikliği.</li>
-                <li>Cironun büyük bölümünde <strong>tek ürün ailesine (Quencher)</strong> yüksek bağımlılık.</li>
-                <li>Üretimin Çin/Asya tedarikçilerine yoğunlaşması ve kurşun lehim geçmişinin algı maliyeti.</li>
-                <li>Aralık 2024’teki 2,6M kapak geri çağırma ve aşırı renk drop’u nedeniyle sürdürülebilirlik çelişkisi.</li>
+                <li><strong>Yalnızca soğuk içecek kısıtı</strong> (sıcak çay/kahve için kullanılamaz — kış talebi zayıflar).</li>
+                <li>~600 g boş ağırlık ve ilk kullanımda <strong>pipet sertliği / kapak vakum yapma</strong> şikâyetleri.</li>
+                <li>Quencher’ın viral gölgesinde daha düşük ürün bilinirliği; düşme/ezilmenin garanti dışı kalması.</li>
+                <li>Çin/Asya üretim yoğunlaşması ve çatı markadaki 2024 kurşun lehim algı maliyeti.</li>
               </ul>
             </div>
 
             <div class="card" style="border-top:4px solid var(--slate-700);">
               <div class="card-kicker" style="color:var(--slate-700);">O · FIRSATLAR (DIŞSAL · OLUMLU)</div>
               <ul class="clean-list mt-4">
-                <li>Avrupa, Asya, Latin Amerika ve Türkiye’de büyüyen yeniden kullanılabilir içecek pazarı.</li>
-                <li>Tek kullanımlık plastik yasakları ve küresel sağlıklı yaşam / outdoor kamp trendi.</li>
-                <li><strong>Kurumsal B2B hediye</strong> ve kişiselleştirme (Stanley Create) talebinin yükselmesi.</li>
-                <li>Sızdırmaz ProTour ve hafif AeroLight ile spor/ulaşım (commuter) kullanımının büyümesi.</li>
+                <li>Türkiye’de hızla büyüyen <strong>pilates/fitness, soğuk kahve ve şehir içi hidrasyon</strong> kültürü.</li>
+                <li>Quencher H2.0’ın sızdırma şikâyetinden kaçan tüketicilerin <em>çantada akıtmayan</em> alternatif arayışı.</li>
+                <li>Tek kullanımlık plastik kısıtlamaları ve spor salonu / kurumsal <strong>wellness B2B hediye</strong> pazarı.</li>
+                <li>Hafifletilmiş <em>IceFlow 2.0 AeroLight</em> ile kadın ve öğrenci segmentinde pay büyütme imkânı.</li>
               </ul>
             </div>
 
             <div class="card" style="border-top:4px solid var(--rose-600);">
               <div class="card-kicker" style="color:var(--rose-600);">T · TEHDİTLER (DIŞSAL · OLUMSUZ)</div>
               <ul class="clean-list mt-4">
-                <li><strong>Owala</strong> (sızdırmaz &amp; kurşunsuz), <strong>YETI</strong> ve <strong>Hydro Flask</strong>’ın sert rekabeti.</li>
-                <li>Türkiye’de yüksek enflasyon, kur artışı ve pazaryerlerinde yaygın <strong>sahte/imitasyon ürünler</strong>.</li>
-                <li>ABD pazarında “tumbler yorgunluğu” ve sosyal medyada hızlı trend değişimi.</li>
-                <li>ABD–Çin ticaret tarifeleri ve sıkılaşan ürün güvenliği / çevre mevzuatları.</li>
+                <li>Aynı fiyat bandındaki <strong>Owala FreeSip (~2.900–3.600 TL, kurşunsuz &amp; sızdırmaz)</strong> ve Hydro Flask rekabeti.</li>
+                <li>Enflasyon (%30,08), <strong>%48’e varan ek gümrük vergisi</strong> ve pazaryerlerinde sahte IceFlow ilanları.</li>
+                <li>Türkiye’nin kış aylarında sıcak çay/kahve ağırlıklı içecek alışkanlığı (mevsimsellik).</li>
+                <li>Sosyal medyada hızlı trend değişimi ve agresif fiyatlı yerli/ekonomik spor mataraları.</li>
               </ul>
             </div>
           </div>
 
           <div class="card card-pine anim d3" data-tab-group style="padding:12px 16px;">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
-              <span class="card-kicker" style="margin:0;">STRATEJİK EŞLEŞTİRME (SWOT → AKSİYON)</span>
+              <span class="card-kicker" style="margin:0;">STRATEJİK EŞLEŞTİRME (ICEFLOW TOWS → AKSİYON)</span>
               <div class="tab-bar">
                 <button class="tab-btn active" data-tab-target="sw-so" style="padding:4px 10px; font-size:11px;">S + O (Saldırı)</button>
                 <button class="tab-btn" data-tab-target="sw-wo" style="padding:4px 10px; font-size:11px;">W + O (Dönüşüm)</button>
@@ -1563,16 +1569,16 @@
               </div>
             </div>
             <div class="tab-panel active mt-4" data-tab-panel="sw-so">
-              <p><strong>S + O Stratejisi:</strong> 113 yıllık marka güveni ve Messi/global iş birlikleri (S) kullanılarak, hızla büyüyen Avrupa/Türkiye pazarı ve kurumsal B2B hediye segmenti (O) sızdırmaz ProTour serisiyle fethedilmelidir.</p>
+              <p><strong>S + O Stratejisi:</strong> IceFlow’un tam sızdırmazlık + 48 sa buz + erişilebilir giriş fiyatı (S) öne çıkarılarak büyüyen spor/pilates, kurumsal wellness B2B ve Quencher’dan kaçan sızdırmazlık arayan kitle (O) hedeflenmelidir.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-wo">
-              <p><strong>W + O Stratejisi:</strong> Yüksek fiyat ve tek ürün (Quencher) bağımlılığını (W) aşmak için büyüyen spor/ulaşım ve kurumsal B2B fırsatlarında (O) 14–20 oz giriş boyları, hafif AeroLight ve taksitli paket teklifleri öne çıkarılmalıdır.</p>
+              <p><strong>W + O Stratejisi:</strong> ~600 g ağırlık ve düşük bilinirlik zayıflığını (W) aşmak için spor salonları ve Boyner’de <em>IceFlow 2.0 AeroLight</em> (%33 hafif) deneme standları ve 6 taksitli paketler (O) devreye alınmalıdır.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-st">
-              <p><strong>S + T Stratejisi:</strong> Enflasyon ve taklit tehdidine (T) karşı ömür boyu garanti ve Kutupayısı yetkili servis güvencesi (S) <em>“10 yıllık toplam sahip olma maliyeti”</em> hesabıyla iletişime taşınmalıdır.</p>
+              <p><strong>S + T Stratejisi:</strong> Owala FreeSip ve sahte ürün tehdidine (T) karşı 113 yıllık marka güvencesi, 48 sa buz kanıtı ve Kutupayısı QR yetkili garanti (S) <em>“tek seferlik değil ömürlük yatırım”</em> mesajıyla savunulmalıdır.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-wt">
-              <p><strong>W + T Stratejisi:</strong> Tek ürün bağımlılığı ile kurşun/sızdırma zayıflığını (W) ve Owala/sahte ürün tehdidini (T) kırmak için tam kurşunsuz vakum sertifikası, ProTour standartlaşması ve dinamik QR doğrulama devreye alınmalıdır.</p>
+              <p><strong>W + T Stratejisi:</strong> Soğuk-only mevsimselliği, pipet sertliği ve kurşun algısı (W) + Owala/kış daralması tehdidine (T) karşı: kolay açılır kapak, bağımsız kurşunsuz sertifika ve kışın sıcak termos (AeroLight/Classic) çapraz satışı uygulanmalıdır.</p>
             </div>
           </div>
         </div>
@@ -1612,7 +1618,7 @@
               <ul class="clean-list mt-4">
                 <li><strong>Aralık 2024 Kapak Geri Çağırma:</strong> Yanık vakaları ve CPSC süreci sonrası 2,6M Switchback/Trigger Action kapağının ücretsiz değiştirilmesi.</li>
                 <li><strong>2024 Kurşun Tartışması:</strong> TikTok XRF videoları patladıktan sonra taban mührünün çelik kapak altında güvenli olduğuna dair savunma açıklaması yapılması.</li>
-                <li><strong>Owala Rekabeti Sonrası ProTour:</strong> Tüketicilerin “Quencher çantada sızdırıyor” şikâyetleri ve Owala’nın pay kapması üzerine sızdırmaz flip-straw versiyonun geliştirilmesi.</li>
+                <li><strong>Owala &amp; Ağırlık Baskısı Sonrası IceFlow 2.0:</strong> Spor kullanıcılarının ~600 g ağırlık ve Owala FreeSip rekabetine yanıt olarak <strong>%33 hafif IceFlow 2.0 AeroLight</strong> güncellemesinin çıkarılması.</li>
                 <li><strong>Türkiye Fiyat Uyarlamaları:</strong> Döviz kuru arttıktan sonra liste fiyatlarının güncellenmesi.</li>
               </ul>
             </div>
@@ -1622,8 +1628,8 @@
               <div class="card-title" style="color:#fff;">Kural veya Trend Zorunlu Olmadan Öncülük</div>
               <ul class="clean-list mt-4">
                 <li><strong>%90+ Geri Dönüştürülmüş Çelik &amp; Take Back (ABD/Küresel):</strong> Yasal zorunluluk gelmeden hurda kaynaklı çelik standardına geçerek döngüsel ekonomi çıtasını yükseltmek.</li>
-                <li><strong>Kültürel Dönüşüm Yaratmak (2020):</strong> Hidrasyonu sıradan bir ihtiyaçtan moda ve yaşam tarzı trendine (#WaterTok) dönüştürerek pazarı bizzat büyütmek.</li>
-                <li><strong>Önerilen Proaktif Hamle (Türkiye &amp; Güven):</strong> Şikâyet beklemeden tüm ürünlerde <strong>bağımsız laboratuvar kurşunsuz sertifikası</strong> yayımlamak ve kutu/taban <strong>dinamik NFC-QR orijinallik</strong> sistemiyle sahte pazarını kaynağında daraltmak.</li>
+                <li><strong>Sızdırmaz Spor Kategorisini Erken İnşa:</strong> Quencher sızdırma şikâyetleri büyümeden entegre flip-straw + katlanır saplı <strong>IceFlow</strong> mimarisini pazara sunmak ve #WaterTok hidrasyon kültürünü büyütmek.</li>
+                <li><strong>Önerilen Proaktif Hamle (IceFlow TR):</strong> Şikâyet beklemeden <strong>bağımsız kurşunsuz sertifika</strong>, kutu/taban <strong>dinamik QR doğrulama</strong> ve Boyner/spor salonlarında <strong>ters çevirme + pipet deneme standları</strong> kurmak.</li>
               </ul>
             </div>
           </div>
