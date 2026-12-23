@@ -1,5 +1,5 @@
 /* ============================================================================
-   STANLEY 1913 · Interactive Slides Part 1 (Slides 01–17)
+   STANLEY 1913 · Interactive Slides Part 1 (Slides 01–16)
    ============================================================================ */
 
 (function () {
@@ -19,7 +19,7 @@
         <div class="cover-layout">
           <div>
             <div class="cover-kicker anim d1">
-              <span>●</span> ${M.course || 'MBA · PAZARLAMA İLKELERİ'}
+              <span>●</span> ${M.course || 'MBA 668 – PAZARLAMA İLKELERİ · PROF. DR. LEYLA ÖZER'}
             </div>
             <h1 class="cover-title anim d2">
               STANLEY <span>1913</span>
@@ -48,6 +48,8 @@
               </div>
             </div>
             <div class="cover-meta anim d5">
+              <span>${M.university || 'Hacettepe Üniversitesi'}</span>
+              <span>·</span>
               <span>${M.date || 'Aralık 2026'}</span>
               <span>·</span>
               <button class="badge badge-glass" data-jump="2">Yol Haritasına Geç →</button>
@@ -109,33 +111,33 @@
           </button>
           <button class="roadmap-card" data-jump="10">
             <div class="roadmap-num">05</div>
-            <div><div class="roadmap-title">Misyon, Vizyon &amp; 4P</div><div class="roadmap-desc">4 soru, 5 ölçüt, rakip misyonları (YETI/Hydro Flask/Thermos) ve 4P</div></div>
-            <div class="roadmap-meta"><span>Slayt 10–11</span><span>→</span></div>
+            <div><div class="roadmap-title">Misyon ve Vizyon</div><div class="roadmap-desc">Resmi Stanley misyonu, 4 soru, 5 ölçüt ve rakip misyonları (YETI/Hydro Flask/Thermos)</div></div>
+            <div class="roadmap-meta"><span>Slayt 10</span><span>→</span></div>
           </button>
-          <button class="roadmap-card" data-jump="12">
+          <button class="roadmap-card" data-jump="11">
             <div class="roadmap-num">06</div>
             <div><div class="roadmap-title">BCG &amp; Büyüme Stratejileri</div><div class="roadmap-desc">Pazar liderine göre BCG portföyü, Yoğun, Bütünleştirici &amp; Çeşitlendirme</div></div>
-            <div class="roadmap-meta"><span>Slayt 12–13</span><span>→</span></div>
+            <div class="roadmap-meta"><span>Slayt 11–12</span><span>→</span></div>
           </button>
-          <button class="roadmap-card" data-jump="14">
+          <button class="roadmap-card" data-jump="13">
             <div class="roadmap-num">07</div>
             <div><div class="roadmap-title">Mikro &amp; Makro Çevre</div><div class="roadmap-desc">6 yakın aktör ve 6 makro gücün stratejik etkileri</div></div>
-            <div class="roadmap-meta"><span>Slayt 14–15</span><span>→</span></div>
+            <div class="roadmap-meta"><span>Slayt 13–14</span><span>→</span></div>
           </button>
-          <button class="roadmap-card" data-jump="16">
+          <button class="roadmap-card" data-jump="15">
             <div class="roadmap-num">08</div>
             <div><div class="roadmap-title">SWOT &amp; Stratejik Yanıt</div><div class="roadmap-desc">İç/Dış ayrımı, S+O eşleştirme ve Reaktif vs Proaktif yanıt</div></div>
-            <div class="roadmap-meta"><span>Slayt 16–17</span><span>→</span></div>
+            <div class="roadmap-meta"><span>Slayt 15–16</span><span>→</span></div>
           </button>
-          <button class="roadmap-card" data-jump="18">
+          <button class="roadmap-card" data-jump="17">
             <div class="roadmap-num">09</div>
             <div><div class="roadmap-title">PBS &amp; Araştırma Tasarımı</div><div class="roadmap-desc">PBS bilgi akışı, 4 veri yöntemi, Keşifsel→Tanımlayıcı→Nedensel + KVKK</div></div>
-            <div class="roadmap-meta"><span>Slayt 18–19</span><span>→</span></div>
+            <div class="roadmap-meta"><span>Slayt 17–18</span><span>→</span></div>
           </button>
-          <button class="roadmap-card" data-jump="20">
+          <button class="roadmap-card" data-jump="19">
             <div class="roadmap-num">10</div>
-            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">Kara kutu, 4 faktör, yüksek ilgilenim, karar süreci ve Rogers eğrisi</div></div>
-            <div class="roadmap-meta"><span>Slayt 20–25</span><span>→</span></div>
+            <div><div class="roadmap-title">Tüketici Davranışı &amp; Benimseme</div><div class="roadmap-desc">Kara kutu, 4 faktör + persona &amp; inançlar, karar süreci ve Rogers eğrisi</div></div>
+            <div class="roadmap-meta"><span>Slayt 19–25</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="26">
             <div class="roadmap-num">11</div>
@@ -144,7 +146,7 @@
           </button>
           <button class="roadmap-card" data-jump="29">
             <div class="roadmap-num">12</div>
-            <div><div class="roadmap-title">STP, Algı Haritası &amp; Aksiyonlar</div><div class="roadmap-desc">Bölümleme, hedefleme, algı haritası, farklılaştırma ve KPI/ROMI</div></div>
+            <div><div class="roadmap-title">STP, Algı Haritası &amp; Aksiyonlar</div><div class="roadmap-desc">Bölümleme, hedefleme, algı haritası, 3×3 değer önerisi ve KPI/ROMI</div></div>
             <div class="roadmap-meta"><span>Slayt 29–34</span><span>→</span></div>
           </button>
         </div>
@@ -244,36 +246,40 @@
 
             <div class="prod-gallery-card">
               <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                <div class="card-kicker" style="margin:0;">4 TEMEL ÜRÜN AİLESİ · GERÇEK PORTFÖY</div>
-                <span class="badge badge-pine" style="font-size:10px;">Stanley 1913</span>
+                <div class="card-kicker" style="margin:0;">4 TEMEL ÜRÜN AİLESİ · TR FİYAT MERDİVENİ</div>
+                <span class="badge badge-copper" style="font-size:9.8px;">Aralık 2026 · Yetkili Satıcı</span>
               </div>
               <div class="prod-gallery-grid">
                 <div class="prod-gallery-tile">
-                  <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary 1.5 QT Vakumlu Termos" />
+                  <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw Spor Matarası" />
                   <div class="prod-gallery-info">
-                    <div class="prod-gallery-name">Classic Legendary</div>
-                    <div class="prod-gallery-role">1913 Mirası · Outdoor</div>
+                    <div class="prod-gallery-name">IceFlow Flip Straw</div>
+                    <div class="prod-gallery-role">0,89 L · Spor &amp; Sızdırmaz</div>
+                    <div class="prod-price-pill">~2.900–3.350 TL</div>
                   </div>
                 </div>
                 <div class="prod-gallery-tile">
                   <img src="assets/products/quencher-h20.png" alt="Stanley Quencher H2.0 FlowState Tumbler" />
                   <div class="prod-gallery-info">
-                    <div class="prod-gallery-name">Quencher H2.0</div>
-                    <div class="prod-gallery-role">Yaşam Tarzı · Viral Motor</div>
+                    <div class="prod-gallery-name">Quencher H2.0 / ProTour</div>
+                    <div class="prod-gallery-role">1,18 L · 48 sa Buz · Viral</div>
+                    <div class="prod-price-pill">~3.500–4.100 TL</div>
                   </div>
                 </div>
                 <div class="prod-gallery-tile">
-                  <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw Spor Matarası" />
+                  <img src="assets/products/classic-legendary.png" alt="Stanley Classic Legendary Vakumlu Termos" />
                   <div class="prod-gallery-info">
-                    <div class="prod-gallery-name">IceFlow Flip Straw</div>
-                    <div class="prod-gallery-role">Spor &amp; Aktif Hareket</div>
+                    <div class="prod-gallery-name">Classic Legendary</div>
+                    <div class="prod-gallery-role">1,0–1,4 L · 24–40 sa Isı</div>
+                    <div class="prod-price-pill">~3.800–5.500 TL</div>
                   </div>
                 </div>
                 <div class="prod-gallery-tile">
-                  <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 16 QT" />
+                  <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 15.1 L" />
                   <div class="prod-gallery-info">
                     <div class="prod-gallery-name">Outdoor Cooler</div>
-                    <div class="prod-gallery-role">Kamp &amp; Soğutucu Büyüme</div>
+                    <div class="prod-gallery-role">15,1 L · 36 sa Soğutucu</div>
+                    <div class="prod-price-pill">~5.800–9.600 TL</div>
                   </div>
                 </div>
               </div>
@@ -282,7 +288,7 @@
         </div>
 
         <div class="slide-foot">
-          <span>Not: PMI Worldwide (HAVI) halka açık olmadığından ciro rakamları Fast Company, Fortune ve Modern Retail sektör tahminleridir.</span>
+          <span>Not: Ciro verileri Fast Company, Fortune &amp; Modern Retail tahminleri; TR fiyatları Kutupayısı, Boyner &amp; Akakçe (Aralık 2026) taramasıdır.</span>
           <span>Bölüm 01 · Tarihçe</span>
         </div>
       `
@@ -337,7 +343,7 @@
               <p>Satın alma gücü ve ödeme istekliliği birleştiğinde istek <strong>talebe</strong> dönüşür.</p>
               <div class="card card-copper p-12 mt-4">
                 <div class="card-kicker">STANLEY &amp; ENFLASYON YORUMU</div>
-                <p>Türkiye’de 1.800–3.500 TL bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Enflasyonda istek sürse de ödeme gücü azaldığı için orijinal talep daralır</strong> ve imitasyona kayar.</p>
+                <p>Türkiye’de ana içecek serisinde <strong>2.900–4.700 TL</strong> bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Enflasyonda istek sürse de ödeme gücü daraldığı için orijinal talep azalır</strong> ve imitasyona kayar.</p>
               </div>
             </div>
           </div>
@@ -464,7 +470,7 @@
                 <div class="card-title">“Söylemde Toplumsal, Uygulamada Modern” Çelişkisi</div>
                 <p>Toplumsal pazarlama; <strong>tüketici isteği + şirket kârı + toplumun uzun dönem refahını</strong> çelişkisiz dengelemelidir. Tek bir zarar/çelişki varsa tam toplumsal sayılmaz:</p>
                 <ul class="clean-list mt-4">
-                  <li><strong>Toplumsal unsurlar:</strong> %90 geri dönüştürülmüş çelik, ömür boyu garanti ile tek kullanımlık plastiği azaltma, Take Back geri dönüşüm programı.</li>
+                  <li><strong>Toplumsal unsurlar:</strong> %90 geri dönüştürülmüş çelik, ömür boyu garanti ile tek kullanımlık plastiği azaltma, Take Back geri dönüşüm programı <em>(ABD/küresel)</em>.</li>
                   <li><strong>Yapısal çelişkiler:</strong> Sınırlı renk drop’larıyla (Target/Starbucks) bir tüketicinin 15–30 termos biriktirmesi (<strong>aşırı tüketim paradoksu</strong>) + 2024 kurşun lehim şeffaflık krizi.</li>
                 </ul>
               </div>
@@ -541,12 +547,29 @@
           <div class="grid-3 flex-1 anim d3">
             <div class="card interactive">
               <div class="card-kicker">1 · YAŞAM BOYU DEĞER (CLV)</div>
-              <div class="card-title">Bir Müşterinin İlişki Boyunca Toplam Değeri</div>
-              <p>Dayanıklı bir termos tek seferlik görünse de Stanley CLV’yi yüksek tutar:</p>
+              <div class="card-title">5 Yıllık Örnek TR Müşteri Değeri (≈ 4×)</div>
+              <div class="clv-mini-track">
+                <div class="clv-step">
+                  <span class="clv-yr">1. YIL</span>
+                  <strong>4.300 TL</strong>
+                  <span>Quencher + aksesuar</span>
+                </div>
+                <div class="clv-arrow">→</div>
+                <div class="clv-step">
+                  <span class="clv-yr">2. YIL</span>
+                  <strong>7.400 TL</strong>
+                  <span>+ IceFlow (+3.100)</span>
+                </div>
+                <div class="clv-arrow">→</div>
+                <div class="clv-step is-total">
+                  <span class="clv-yr">4–5. YIL</span>
+                  <strong>14.700 TL</strong>
+                  <span>+ Classic &amp; hediye</span>
+                </div>
+              </div>
               <ul class="clean-list mt-4">
-                <li><strong>Tekrar alım &amp; farklı boylar:</strong> Ofis için 40 oz Quencher + spor için IceFlow + seyahat için AeroLight.</li>
-                <li><strong>Aksesuar &amp; hediyeleşme:</strong> Yedek pipet, silikon taban koruyucu, taşıma askısı ve aile/arkadaşa hediye alımları.</li>
-                <li><strong>Tavsiye değeri:</strong> Memnun kullanıcının çevresine yarattığı organik ağızdan ağıza etki.</li>
+                <li><strong>Çarpan etkisi:</strong> Tekil ~3.700 TL’lik ilk satış, farklı boy + aksesuar + hediyeyle 5 yılda <strong>≈ 4 katına</strong> çıkar <em>(Cooler hariç)</em>.</li>
+                <li><strong>Tavsiye değeri:</strong> Memnun kullanıcının çevresine yarattığı organik ağızdan ağıza etki ek değer üretir.</li>
               </ul>
             </div>
 
@@ -596,7 +619,7 @@
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">%90 Geri Dönüştürülmüş Çelik</span>
-            <span class="badge badge-copper">Take Back Programı</span>
+            <span class="badge badge-copper">Take Back (ABD/Küresel)</span>
           </div>
         </div>
 
@@ -617,7 +640,7 @@
                 <div class="card card-pine p-12">
                   <div class="card-kicker">3 · GELECEK NESİLLER</div>
                   <div class="fw-700" style="font-size:14px; color:#fff;">Çevresel &amp; Sosyal Koruma</div>
-                  <p>Quencher serisinde <strong>%90+ hurda kaynaklı geri dönüştürülmüş 18/8 çelik</strong>, tek kullanımlık plastik şişe ikamesi ve <em>Stanley 1913 Take Back</em> geri dönüşüm döngüsü.</p>
+                  <p>Quencher serisinde <strong>%90+ hurda kaynaklı geri dönüştürülmüş 18/8 çelik</strong>, tek kullanımlık plastik şişe ikamesi ve ABD/küresel <em>Take Back</em> döngüsü <em>(TR’de henüz yaygın değil — gelişim alanı)</em>.</p>
                 </div>
               </div>
 
@@ -675,7 +698,7 @@
               <div class="card-kicker">ALGILANAN MÜŞTERİ DEĞERİ &amp; TATMİN</div>
               <div class="card-title" style="color:#fff;">Algılanan Değer = Algılanan Faydalar − Algılanan Maliyetler</div>
               <p><strong>Faydalar:</strong> 24–48 saat ısı/buz koruma, kırılmaz çelik, ömür boyu garanti, estetik statü.<br/>
-                 <strong>Maliyetler:</strong> Yüksek fiyat (1.800–3.500 TL), ağırlık, sahte ürün araştırma zahmeti.</p>
+                 <strong>Maliyetler:</strong> Yüksek fiyat (2.900–4.700 TL), ağırlık, sahte ürün araştırma zahmeti.</p>
               <div style="background:rgba(255,255,255,0.09); padding:10px 12px; border-radius:10px; margin-top:4px;">
                 <strong style="color:#f3c485; font-size:12.5px;">Delight (Sevinç) Örneği — Kasım 2023:</strong>
                 <p style="margin-top:2px;">Aracı yanan müşterinin buzları erimeyen Stanley videosuna CEO’nun bizzat yanıt verip yeni araç + yeni termos hediye etmesi beklentiyi fersah fersah aşarak <strong>marka savunuculuğu</strong> yarattı.</p>
@@ -685,7 +708,7 @@
             <div class="card">
               <div class="card-kicker">BAĞLILIK KURMA ARAÇLARI (3 BOYUT)</div>
               <ul class="clean-list mt-4">
-                <li><strong>Finansal Faydalar:</strong> <em>Stanley Club</em> sadakat programı, puan biriktirme, yeni drop’lara erken erişim ve dönemsel set indirimleri.</li>
+                <li><strong>Finansal Faydalar:</strong> <em>Stanley Club</em> sadakat puanı ve erken drop erişimi <strong>(ABD/küresel D2C)</strong>; Türkiye’de resmî sadakat kulübü henüz yok — dönemsel bayi/taksit kampanyaları öne çıkar.</li>
                 <li><strong>Sosyal Faydalar:</strong> <em>#WaterTok</em> topluluğu, tüketici kaynaklı pazarlama (UGC) videoları ve Messi / Olivia Rodrigo ortak kültür bağı.</li>
                 <li><strong>Yapısal Bağlar:</strong> <em>Built for Life®</em> ömür boyu garanti, ücretsiz yedek parça desteği ve Türkiye’de <strong>Kutupayısı barkod/QR garanti kayıt sistemi</strong>.</li>
               </ul>
@@ -713,7 +736,7 @@
               <p>Switchback ve Trigger Action termoslarında sıcaklıkla kapak gevşemesi riski çıkınca Stanley, gönüllü geri çağırma başlatıp <strong>tüm kullanıcılara ücretsiz yeni kapak</strong> gönderdi.</p>
               <ul class="clean-list mt-4">
                 <li><strong>Türkiye CRM Kanalı:</strong> Yetkili distribütör <em>Kutupayısı</em> web portalı üzerinden QR/fatura kaydı, garanti incelemesi ve orijinallik doğrulaması.</li>
-                <li><strong>Gelişim Alanı:</strong> Türkiye’de sahte ürün mağdurlarının şikâyetlerinin (Şikayetvar) hızla yetkili satıcı yönlendirmesi ve eğitim içeriğiyle yönetilmesi.</li>
+                <li><strong>Gelişim Alanı (TR):</strong> Şikayetvar’daki sahte satıcı &amp; garanti reddi şikâyetlerine karşı yetkili satıcı doğrulamasını hızlandırmak ve <em>Stanley Club</em>’ı Türkiye’ye taşımak.</li>
               </ul>
             </div>
           </div>
@@ -771,7 +794,7 @@
                   <span class="badge badge-pine">Yüksek Kâr · Uzun Sadakat</span>
                 </div>
                 <p><strong>Kim?</strong> Birden fazla Stanley serisine (Classic + Quencher + Cooler) sahip, aksesuar alan, çevresine tavsiye eden marka savunucuları ve düzenli kurumsal B2B müşteriler.</p>
-                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> Stanley Club ayrıcalıkları, yeni ProTour serilerine erken erişim ve kişiselleştirme ile gerçek hayrana dönüştür.</p>
+                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> Stanley Club (küresel) / Kutupayısı QR ayrıcalıkları, yeni ProTour serilerine erken erişim ve kişiselleştirme ile gerçek hayrana dönüştür.</p>
               </div>
 
               <div class="m-cell q-dog">
@@ -922,102 +945,7 @@
     },
 
     /* ======================================================================
-       SLIDE 11 · PAZARLAMA KARMASI (4P)
-       ====================================================================== */
-    {
-      chapterCode: '05',
-      chapter: '4P Karması',
-      title: 'Stanley’de Bütünleşik Pazarlama Karması (4P)',
-      summary: 'Ürün · Fiyat · Dağıtım · Tutundurma uyumu',
-      html: `
-        <div class="slide-head anim d1">
-          <div>
-            <div class="slide-kicker">05 · STRATEJİK PLANLAMA · BÖLÜM 2</div>
-            <h2 class="slide-title">Stanley’de Bütünleşik Pazarlama Karması (4P)</h2>
-            <p class="slide-subtitle">Stratejinin kâğıt üstünde kalmaması için 4P’nin birbiriyle tam tutarlı çalışması şarttır.</p>
-          </div>
-          <div class="head-badges">
-            <span class="badge badge-pine">Kitap s. 54–55</span>
-          </div>
-        </div>
-
-        <div class="slide-body">
-          <div class="grid-4 flex-1 anim d2">
-            <div class="card interactive">
-              <div class="card-kicker">PRODUCT · ÜRÜN</div>
-              <div class="card-title">Geniş &amp; Katmanlı Portföy</div>
-              <ul class="clean-list mt-4">
-                <li><strong>Quencher H2.0 &amp; ProTour:</strong> 14–64 oz yaşam tarzı &amp; yeni sızdırmaz flip-straw kapak.</li>
-                <li><strong>Classic Legendary:</strong> 1913 mirası vakumlu termoslar.</li>
-                <li><strong>IceFlow &amp; AeroLight:</strong> Spor ve %33 daha hafif şehir serisi.</li>
-                <li><strong>Adventure:</strong> Soğutucu, yemek termosu, kamp pişirme + <strong>Built for Life</strong> garanti.</li>
-              </ul>
-              <div class="prod-mini-row">
-                <div class="prod-mini-cell">
-                  <img src="assets/products/quencher-h20.png" alt="Quencher H2.0" />
-                  <span>Quencher</span>
-                </div>
-                <div class="prod-mini-cell">
-                  <img src="assets/products/classic-legendary.png" alt="Classic Legendary" />
-                  <span>Classic</span>
-                </div>
-                <div class="prod-mini-cell">
-                  <img src="assets/products/iceflow.png" alt="IceFlow" />
-                  <span>IceFlow</span>
-                </div>
-                <div class="prod-mini-cell">
-                  <img src="assets/products/cooler.png" alt="Adventure Cooler" />
-                  <span>Cooler</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="card interactive">
-              <div class="card-kicker">PRICE · FİYAT</div>
-              <div class="card-title">Değere Dayalı Premium</div>
-              <ul class="clean-list mt-4">
-                <li><strong>Küresel aralık:</strong> $30–$65+ (özel iş birliklerinde daha yüksek).</li>
-                <li><strong>Türkiye pazarı:</strong> ~1.600–3.800 TL bandı; döviz kuru ve ithalat vergilerine duyarlı.</li>
-                <li><strong>Fiyat psikolojisi:</strong> Yüksek fiyat, <em>“ömür boyu dayanıklılık ve prestij”</em> kalite sinyali taşır; agresif indirim marka imajını aşındırır.</li>
-              </ul>
-            </div>
-
-            <div class="card interactive">
-              <div class="card-kicker">PLACE · DAĞITIM</div>
-              <div class="card-title">Seçici Çok Kanallı Ağ</div>
-              <ul class="clean-list mt-4">
-                <li><strong>Küresel:</strong> stanley1913.com (D2C), Target, REI, Dick’s Sporting Goods, Starbucks co-branded mağazalar.</li>
-                <li><strong>Türkiye:</strong> Yetkili distribütör <strong>Kutupayısı</strong>, Boyner, Beymen, D&amp;R, yetkili outdoor mağazaları ve resmi e-ticaret mağazaları.</li>
-                <li><strong>Kanal riski:</strong> Yetkisiz pazaryeri satıcılarındaki sahte ürünler 4P bütünlüğünü bozar.</li>
-              </ul>
-            </div>
-
-            <div class="card interactive card-pine">
-              <div class="card-kicker">PROMOTION · TUTUNDURMA</div>
-              <div class="card-title" style="color:#fff;">Kültürel &amp; Viral İletişim</div>
-              <ul class="clean-list mt-4">
-                <li><strong>Influencer &amp; #WaterTok:</strong> Organik kullanıcı içerikleri ve mikro-kanaat önderleri.</li>
-                <li><strong>Küresel iş birlikleri:</strong> Lionel Messi (2024+), Olivia Rodrigo, Barbie, LoveShackFancy, Starbucks.</li>
-                <li><strong>Halkla İlişkiler (PR):</strong> 2023 yanan araba videosuna anında CEO yanıtı ile rekor kazanılmış medya (earned media).</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="verdict-bar copper anim d3">
-            <div class="verdict-icon">⚖</div>
-            <p><strong>4P TUTARLILIK KURALI:</strong> Premium ürün (Ürün) ve yüksek fiyat (Fiyat), ancak orijinalliği garanti eden seçkin kanallarla (Dağıtım) ve güven veren iletişimle (Tutundurma) birleştiğinde sürdürülebilir değer yaratır.</p>
-          </div>
-        </div>
-
-        <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 2, s. 54–55 · Türkiye dağıtım verileri: Kutupayısı, Boyner, Beymen</span>
-          <span>Bölüm 05 · 4P Karması</span>
-        </div>
-      `
-    },
-
-    /* ======================================================================
-       SLIDE 12 · BCG (BDG) MATRİSİ
+       SLIDE 11 · BCG (BDG) MATRİSİ
        ====================================================================== */
     {
       chapterCode: '06',
@@ -1184,7 +1112,7 @@
                 </div>
                 <div class="tab-panel" data-inspect-pane="qm">
                   <span class="badge badge-slate">? SORU İŞARETİ · STRATEJİ: GELİŞTİR veya SAT-KURTUL</span>
-                  <div class="card-title mt-8">Soft Coolers / Soğutucular &amp; AeroLight Transit</div>
+                  <div class="card-title mt-8">Soğutucular, AeroLight &amp; IceFlow Spor</div>
                   <div class="bcg-prod-strip is-qm">
                     <div class="bcg-prod-item">
                       <img src="assets/products/cooler.png" alt="Stanley Easy Carry Outdoor Cooler 16 QT" />
@@ -1197,7 +1125,7 @@
                   </div>
                   <ul class="clean-list mt-8">
                     <li><strong>Boyut (~%9 ağırlık) &amp; Konum:</strong> Hızlı büyüyen hafif matara ve soğutucu pazarında yüksek dikey konumda; ancak lider <strong>YETI’ye göre</strong> göreceli pay henüz düşük (&lt;1,0x).</li>
-                    <li><strong>Gidişat (← Yıldıza Doğru):</strong> 2025–26 çeşitlendirme yatırımlarıyla sola (1,0x eşiğinin üzerine) taşınmaya çalışılıyor; hedefe ulaşmayan alt serilerden çıkılmalıdır.</li>
+                    <li><strong>IceFlow &amp; Gidişat (← Yıldıza Doğru):</strong> Spor/aktif hidrasyonda <strong>IceFlow Flip Straw</strong> ve hafif AeroLight ile 1,0x eşiğinin üzerine taşınma hedefleniyor; hedefe ulaşmayan alt serilerden çıkılmalıdır.</li>
                   </ul>
                 </div>
                 <div class="tab-panel" data-inspect-pane="dog">
@@ -1224,8 +1152,8 @@
               </div>
 
               <div class="card card-stone p-12">
-                <div class="card-kicker">VERİ ŞEFFAFLIĞI &amp; YÖNTEM NOTU</div>
-                <p style="font-size:11.8px;">PMI Worldwide halka kapalı olduğundan ürün bazlı kesin ciro payı açıklanmamaktadır; daire boyutları (~%65 / %22 / %9 / %4) ve gidişat yönleri sektör göstergelerine dayalı <strong>nitel varsayımlardır</strong>.</p>
+                <div class="card-kicker">YAŞAM DÖNGÜSÜ &amp; VERİ ŞEFFAFLIĞI</div>
+                <p style="font-size:11.6px;"><strong>BCG Akışı:</strong> <em>? Soru İşareti → ★ Yıldız → $ Nakit İneği → ✕ Köpek</em>. PMI Worldwide halka kapalı olduğundan daire boyutları (~%65 / %22 / %9 / %4) sektör göstergelerine dayalı <strong>nitel varsayımlardır</strong>.</p>
               </div>
             </div>
           </div>
@@ -1239,7 +1167,7 @@
     },
 
     /* ======================================================================
-       SLIDE 13 · ANSOFF & BÜYÜME STRATEJİLERİ (s. 85–89)
+       SLIDE 12 · ANSOFF & BÜYÜME STRATEJİLERİ (s. 85–89)
        ====================================================================== */
     {
       chapterCode: '06',
@@ -1273,7 +1201,7 @@
               <div class="card-kicker">baaa · KULLANIM MİKTARINI / HIZINI ARTIRMA (5 YOL)</div>
               <ul class="clean-list mt-4">
                 <li><strong>1. Satın alma birimini büyütme:</strong> 64 oz büyük boy, çiftli aile/kamp setleri ve aksesuar paketleri.</li>
-                <li><strong>2. Modası geçmeyi hızlandırma:</strong> Sezonluk trend renkler ve eski termosu getirip yenide indirim (Take Back).</li>
+                <li><strong>2. Modası geçmeyi hızlandırma:</strong> Sezonluk trend renkler ve eski termosu getirip yenide indirim <em>(Take Back · ABD/küresel)</em>.</li>
                 <li><strong>3. Yeni kullanım alanları duyurma:</strong> Sadece su değil; buzlu kahve, smoothie, protein shake, kamp çayı.</li>
                 <li><strong>4. Fazla kullanım indirimi:</strong> 2+ ürün veya kurumsal çoklu alımda kademeli fiyat avantajı.</li>
                 <li><strong>5. Dağıtım &amp; sergilemeyi artırma:</strong> Boyner/Target/Starbucks içinde özel Stanley renk duvarları.</li>
@@ -1386,7 +1314,7 @@
     },
 
     /* ======================================================================
-       SLIDE 14 · MİKRO ÇEVRE
+       SLIDE 13 · MİKRO ÇEVRE
        ====================================================================== */
     {
       chapterCode: '07',
@@ -1454,7 +1382,7 @@
     },
 
     /* ======================================================================
-       SLIDE 15 · MAKRO ÇEVRE
+       SLIDE 14 · MAKRO ÇEVRE
        ====================================================================== */
     {
       chapterCode: '07',
@@ -1491,7 +1419,7 @@
                 <span class="badge badge-rose">TEHDİT</span>
               </div>
               <div class="card-title">Enflasyon, Döviz Kuru &amp; Alım Gücü</div>
-              <p>Türkiye’de yüksek enflasyon ve kur artışı ithal Stanley fiyatlarını 2.000–3.500 TL bandına taşıyor; alım gücü daralan tüketicinin bir kısmı ucuz taklit ürünlere yöneliyor.</p>
+              <p><strong>TÜİK yıllık enflasyonu %30,08 (Kasım 2026)</strong> ve kur baskısı ithal Stanley fiyatlarını <strong>2.900–4.700 TL</strong> bandına taşıyor; alım gücü daralan tüketici taksit bekliyor veya sahte ürüne kayıyor.</p>
             </div>
 
             <div class="card">
@@ -1518,7 +1446,7 @@
                 <span class="badge badge-copper">KARMA</span>
               </div>
               <div class="card-title">Plastik Yasakları, Gümrük &amp; CPSC</div>
-              <p><strong>Fırsat:</strong> AB/ABD tek kullanımlık plastik kısıtlamaları. <strong>Tehdit:</strong> ABD–Çin gümrük tarifeleri, CPSC güvenlik geri çağırma yükümlülükleri ve Türkiye’de fikri mülkiyet/sahte ürün denetim zorluğu.</p>
+              <p><strong>Fırsat:</strong> AB/ABD plastik kısıtlamaları. <strong>Tehdit:</strong> <strong>31 Aralık 2025 tarihli AB dışı ithalatta %48’e varan ek gümrük vergisi</strong> (Asya üretim maliyeti), ABD–Çin tarifeleri, CPSC geri çağırma ve sahte ürün denetim zorluğu.</p>
             </div>
 
             <div class="card card-pine">
@@ -1527,7 +1455,7 @@
                 <span class="badge badge-copper">BELİRLEYİCİ</span>
               </div>
               <div class="card-title" style="color:#fff;">İnançlar, Alışkanlıklar &amp; Statü</div>
-              <p><strong>Talep yaratan kültür:</strong> Küresel <em>hidrasyon/wellness</em> kültürü, estetik statü aksesuarı algısı ve Türkiye’de köklü <em>piknik/kamp ve çay</em> geleneği. <strong>Direnç yaratan kültür:</strong> <em>“Aşırı tüketim”</em> eleştirisi ve <em>“kurşun/sağlık”</em> hassasiyeti tüketiciyi hızla rakibe çevirebilir.</p>
+              <p><strong>Temel değerlerin devamlılığı:</strong> Türkiye’de köklü çay, piknik/kamp ve <em>“bir kez al ömürlük olsun”</em> geleneği Classic’i korur. <strong>İkincil değerlerde değişim:</strong> Küresel <em>hidrasyon/wellness</em> ve statü aksesuarı trendi Quencher’ı büyütürken, aşırı tüketim/kurşun hassasiyeti direnç doğurur.</p>
             </div>
           </div>
         </div>
@@ -1540,7 +1468,7 @@
     },
 
     /* ======================================================================
-       SLIDE 16 · SWOT ANALİZİ
+       SLIDE 15 · SWOT ANALİZİ
        ====================================================================== */
     {
       chapterCode: '08',
@@ -1607,18 +1535,22 @@
               <span class="card-kicker" style="margin:0;">STRATEJİK EŞLEŞTİRME (SWOT → AKSİYON)</span>
               <div class="tab-bar">
                 <button class="tab-btn active" data-tab-target="sw-so" style="padding:4px 10px; font-size:11px;">S + O (Saldırı)</button>
-                <button class="tab-btn" data-tab-target="sw-wt" style="padding:4px 10px; font-size:11px;">W + T (Savunma)</button>
+                <button class="tab-btn" data-tab-target="sw-wo" style="padding:4px 10px; font-size:11px;">W + O (Dönüşüm)</button>
                 <button class="tab-btn" data-tab-target="sw-st" style="padding:4px 10px; font-size:11px;">S + T (Koruma)</button>
+                <button class="tab-btn" data-tab-target="sw-wt" style="padding:4px 10px; font-size:11px;">W + T (Savunma)</button>
               </div>
             </div>
             <div class="tab-panel active mt-4" data-tab-panel="sw-so">
               <p><strong>S + O Stratejisi:</strong> 113 yıllık marka güveni ve Messi/global iş birlikleri (S) kullanılarak, hızla büyüyen Avrupa/Türkiye pazarı ve kurumsal B2B hediye segmenti (O) sızdırmaz ProTour serisiyle fethedilmelidir.</p>
             </div>
-            <div class="tab-panel mt-4" data-tab-panel="sw-wt">
-              <p><strong>W + T Stratejisi:</strong> Tek ürün bağımlılığı ile kurşun/sızdırma zayıflığını (W) ve Owala/sahte ürün tehdidini (T) kırmak için tam kurşunsuz vakum sertifikası, ProTour standartlaşması ve dinamik QR doğrulama devreye alınmalıdır.</p>
+            <div class="tab-panel mt-4" data-tab-panel="sw-wo">
+              <p><strong>W + O Stratejisi:</strong> Yüksek fiyat ve tek ürün (Quencher) bağımlılığını (W) aşmak için büyüyen spor/ulaşım ve kurumsal B2B fırsatlarında (O) 14–20 oz giriş boyları, hafif AeroLight ve taksitli paket teklifleri öne çıkarılmalıdır.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-st">
               <p><strong>S + T Stratejisi:</strong> Enflasyon ve taklit tehdidine (T) karşı ömür boyu garanti ve Kutupayısı yetkili servis güvencesi (S) <em>“10 yıllık toplam sahip olma maliyeti”</em> hesabıyla iletişime taşınmalıdır.</p>
+            </div>
+            <div class="tab-panel mt-4" data-tab-panel="sw-wt">
+              <p><strong>W + T Stratejisi:</strong> Tek ürün bağımlılığı ile kurşun/sızdırma zayıflığını (W) ve Owala/sahte ürün tehdidini (T) kırmak için tam kurşunsuz vakum sertifikası, ProTour standartlaşması ve dinamik QR doğrulama devreye alınmalıdır.</p>
             </div>
           </div>
         </div>
@@ -1631,7 +1563,7 @@
     },
 
     /* ======================================================================
-       SLIDE 17 · ÇEVRESEL DEĞİŞİMLERE STRATEJİK YANIT
+       SLIDE 16 · ÇEVRESEL DEĞİŞİMLERE STRATEJİK YANIT
        ====================================================================== */
     {
       chapterCode: '08',
@@ -1667,7 +1599,7 @@
               <div class="card-kicker">PROAKTİF YANITLAR (ÇEVREYİ ÖNCEDEN ŞEKİLLENDİRME)</div>
               <div class="card-title" style="color:#fff;">Kural veya Trend Zorunlu Olmadan Öncülük</div>
               <ul class="clean-list mt-4">
-                <li><strong>%90+ Geri Dönüştürülmüş Çelik &amp; Take Back:</strong> Yasal zorunluluk gelmeden hurda kaynaklı çelik standardına geçerek döngüsel ekonomi çıtasını yükseltmek.</li>
+                <li><strong>%90+ Geri Dönüştürülmüş Çelik &amp; Take Back (ABD/Küresel):</strong> Yasal zorunluluk gelmeden hurda kaynaklı çelik standardına geçerek döngüsel ekonomi çıtasını yükseltmek.</li>
                 <li><strong>Kültürel Dönüşüm Yaratmak (2020):</strong> Hidrasyonu sıradan bir ihtiyaçtan moda ve yaşam tarzı trendine (#WaterTok) dönüştürerek pazarı bizzat büyütmek.</li>
                 <li><strong>Önerilen Proaktif Hamle (Türkiye &amp; Güven):</strong> Şikâyet beklemeden tüm ürünlerde <strong>bağımsız laboratuvar kurşunsuz sertifikası</strong> yayımlamak ve kutu/taban <strong>dinamik NFC-QR orijinallik</strong> sistemiyle sahte pazarını kaynağında daraltmak.</li>
               </ul>

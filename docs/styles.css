@@ -1464,7 +1464,7 @@ button {
   box-shadow: var(--shadow-sm);
 }
 .prod-gallery-tile img {
-  height: 108px;
+  height: 92px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -1480,19 +1480,31 @@ button {
 }
 .prod-gallery-name {
   font-family: var(--font-display);
-  font-size: 12.5px;
+  font-size: 12.2px;
   font-weight: 700;
   color: var(--ink-900);
 }
 .prod-gallery-role {
   font-family: var(--font-mono);
-  font-size: 9.8px;
+  font-size: 9.5px;
   font-weight: 600;
   color: var(--pine-700);
   margin-top: 2px;
 }
+.prod-price-pill {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 9.6px;
+  font-weight: 700;
+  color: var(--copper-600);
+  background: rgba(199, 123, 44, 0.13);
+  border: 1px solid rgba(199, 123, 44, 0.28);
+}
 
-/* BCG Inspector Product Strip (Slide 12) */
+/* BCG Inspector Product Strip (Slide 11) */
 .bcg-prod-strip {
   display: flex;
   align-items: center;
@@ -1592,42 +1604,6 @@ button {
   color: var(--ink-700);
 }
 
-/* 4P Mini Product Row (Slide 11) */
-.prod-mini-row {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 6px;
-  padding: 8px 6px 6px;
-  border-radius: 12px;
-  background: linear-gradient(155deg, #f6f4ed 0%, #e5ede8 100%);
-  border: 1px solid var(--stone-200);
-  margin-top: auto;
-}
-.prod-mini-cell {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-}
-.prod-mini-cell img {
-  height: 54px;
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 5px 7px rgba(12, 23, 17, 0.18));
-  transition: transform 0.22s var(--ease-out);
-}
-.prod-mini-cell:hover img {
-  transform: translateY(-2px) scale(1.06);
-}
-.prod-mini-cell span {
-  font-family: var(--font-mono);
-  font-size: 9.2px;
-  font-weight: 700;
-  color: var(--pine-800);
-  white-space: nowrap;
-}
-
 /* ProTour Adoption Hero Banner (Slide 25) */
 .protour-hero-banner {
   display: flex;
@@ -1717,6 +1693,240 @@ button {
   width: auto;
   object-fit: contain;
   filter: drop-shadow(0 4px 6px rgba(12, 23, 17, 0.2));
+}
+.pmap-meta-note {
+  width: 100%;
+  font-size: 10.6px;
+  line-height: 1.35;
+  color: var(--ink-700);
+  background: var(--stone-100);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 6px 10px;
+}
+
+/* Numeric 5-Year CLV Mini Track (Slide 06) */
+.clv-mini-track {
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 4px;
+}
+.clv-step {
+  flex: 1;
+  min-width: 0;
+  background: var(--stone-100);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  text-align: center;
+}
+.clv-step.is-total {
+  background: linear-gradient(155deg, var(--pine-800) 0%, var(--pine-900) 100%);
+  border-color: var(--copper-500);
+  color: #fff;
+}
+.clv-yr {
+  font-family: var(--font-mono);
+  font-size: 8.8px;
+  font-weight: 700;
+  color: var(--ink-500);
+}
+.clv-step.is-total .clv-yr {
+  color: #f3c485;
+}
+.clv-step strong {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  color: var(--pine-900);
+  line-height: 1.15;
+}
+.clv-step.is-total strong {
+  color: #fff;
+}
+.clv-step span:last-child {
+  font-size: 9.4px;
+  color: var(--ink-500);
+  line-height: 1.2;
+}
+.clv-step.is-total span:last-child {
+  color: rgba(255, 255, 255, 0.84);
+}
+.clv-arrow {
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+  color: var(--copper-500);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+/* Customer Persona Card (Slide 21) */
+.persona-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.persona-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--copper-400), var(--copper-600));
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.persona-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.persona-tags span {
+  font-family: var(--font-mono);
+  font-size: 9.8px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f6ead6;
+}
+
+/* Horizontal Process / Demand Chain (Slides 22 & 26) */
+.chain-strip {
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+}
+.chain-node {
+  flex: 1;
+  min-width: 0;
+  background: var(--stone-100);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: center;
+}
+.chain-node strong {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--pine-900);
+  line-height: 1.15;
+}
+.chain-node span {
+  font-size: 10px;
+  color: var(--ink-700);
+  line-height: 1.2;
+}
+.chain-node.is-accent {
+  background: var(--pine-800);
+  border-color: var(--copper-500);
+}
+.chain-node.is-accent strong {
+  color: #f3c485;
+}
+.chain-node.is-accent span {
+  color: rgba(255, 255, 255, 0.88);
+}
+.chain-sep {
+  display: flex;
+  align-items: center;
+  color: var(--copper-500);
+  font-weight: 800;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+/* Blocking Beliefs Table (Slide 22) */
+.belief-table td,
+.belief-table th {
+  padding: 5px 7px;
+  font-size: 11px;
+}
+
+/* Rogers Current Position Verdict (Slide 25) */
+.rogers-verdict {
+  width: 100%;
+  font-size: 10.6px;
+  line-height: 1.32;
+  padding: 5px 9px;
+  border-radius: 9px;
+  background: rgba(199, 123, 44, 0.12);
+  border: 1px solid rgba(199, 123, 44, 0.34);
+  color: var(--ink-900);
+}
+
+/* 3x3 Kotler Value Proposition Matrix (Slide 32) */
+.vp-matrix {
+  display: grid;
+  grid-template-columns: 64px repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  font-size: 10.2px;
+}
+.vp-corner,
+.vp-col-h,
+.vp-row-h {
+  font-family: var(--font-mono);
+  font-size: 8.8px;
+  font-weight: 700;
+  color: var(--pine-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3px 4px;
+  background: rgba(27, 59, 43, 0.08);
+  border-radius: 6px;
+}
+.vp-cell {
+  border-radius: 7px;
+  padding: 5px 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  line-height: 1.18;
+  border: 1px solid rgba(20, 31, 25, 0.1);
+}
+.vp-cell strong {
+  font-size: 10.2px;
+  font-weight: 800;
+}
+.vp-cell span {
+  font-size: 9px;
+  margin-top: 1px;
+}
+.vp-stanley {
+  background: var(--pine-800);
+  border-color: var(--copper-400);
+  color: #fff;
+}
+.vp-stanley strong { color: #f3c485; }
+.vp-stanley span { color: rgba(255, 255, 255, 0.86); }
+.vp-win {
+  background: rgba(37, 80, 59, 0.12);
+  color: var(--pine-900);
+}
+.vp-mid {
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--ink-700);
+}
+.vp-lose {
+  background: rgba(169, 63, 55, 0.09);
+  color: var(--rose-600);
+  font-weight: 600;
 }
 
 /* ---------- Helper Utilities ---------- */

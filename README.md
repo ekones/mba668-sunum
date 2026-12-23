@@ -16,8 +16,8 @@ mba668-sunum/
     ├── styles.css
     ├── deck-engine.js
     ├── presentation-data.js    # Sunum meta verileri (ekip/tarih) ve konuşmacı notları
-    ├── slides-part1.js         # Slayt 01–17
-    ├── slides-part2.js         # Slayt 18–34
+    ├── slides-part1.js         # Slayt 01–16
+    ├── slides-part2.js         # Slayt 17–34
     └── assets/                 # Stüdyo ürün ve marka görselleri
 ```
 

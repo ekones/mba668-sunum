@@ -1,5 +1,5 @@
 /* ============================================================================
-   STANLEY 1913 · Interactive Slides Part 2 (Slides 18–34)
+   STANLEY 1913 · Interactive Slides Part 2 (Slides 17–34)
    ============================================================================ */
 
 (function () {
@@ -7,7 +7,7 @@
 
   window.SLIDES_PART2 = [
     /* ======================================================================
-       SLIDE 18 · PAZARLAMA BİLGİ SİSTEMİ (PBS / MIS)
+       SLIDE 17 · PAZARLAMA BİLGİ SİSTEMİ (PBS / MIS)
        ====================================================================== */
     {
       chapterCode: '09',
@@ -62,7 +62,7 @@
               <ul class="clean-list mt-4">
                 <li><strong>Satış &amp; Stok:</strong> Renk/boyut bazlı tükenme hızı (40 oz vs 30 oz vs 20 oz).</li>
                 <li><strong>Garanti &amp; Servis:</strong> Kutupayısı QR aktivasyonları, iade nedenleri ve 2,6M kapak değişim verisi.</li>
-                <li><strong>Sadakat:</strong> Stanley Club tekrar alım sıklığı.</li>
+                <li><strong>Sadakat:</strong> <em>Stanley Club (ABD/küresel D2C)</em> tekrar alım sıklığı; Türkiye’de resmî sadakat kulübü henüz yok.</li>
               </ul>
             </div>
 
@@ -77,10 +77,10 @@
             </div>
 
             <div class="card card-copper">
-              <div class="card-kicker">YÖNTEM &amp; METODOLOJİ UYARISI</div>
-              <div class="card-title">İletişim Formu ≠ Anket!</div>
-              <p>Web sitesindeki <em>“Bize Ulaşın”</em> veya garanti kayıt formu yalnızca <strong>geri bildirim ve içsel veri kanalıdır</strong>; yapılandırılmış pazarlama araştırması yerine geçmez.</p>
-              <p class="mt-4"><strong>Yöntem İlkesi:</strong> Bilgi ihtiyacı tanımlanmadan toplanan veri yığını değil; <em>doğru karar alıcıya doğru zamanda ulaşan eyleme dönük içgörü</em> PBS’yi oluşturur.</p>
+              <div class="card-kicker">YÖNTEM UYARISI &amp; TR VERİ KÖR NOKTASI</div>
+              <div class="card-title">İletişim Formu ≠ Anket · Pazaryeri Kör Noktası</div>
+              <p><strong>1. Metodoloji:</strong> Web sitesindeki <em>“Bize Ulaşın”</em> veya garanti formu yalnızca <strong>içsel veri kanalıdır</strong>; yapılandırılmış araştırma yerine geçmez.</p>
+              <p class="mt-4"><strong>2. Türkiye Kör Noktası:</strong> Trendyol/Hepsiburada’dan alan tüketici <em>Kutupayısı QR kaydı</em> yapmazsa içsel veri tabanına girmez; bu durum Türkiye CRM’i için kör nokta yaratır.</p>
             </div>
           </div>
         </div>
@@ -93,7 +93,7 @@
     },
 
     /* ======================================================================
-       SLIDE 19 · PAZARLAMA ARAŞTIRMASI & TASARIM
+       SLIDE 18 · PAZARLAMA ARAŞTIRMASI & TASARIM
        ====================================================================== */
     {
       chapterCode: '09',
@@ -146,22 +146,27 @@
 
             <!-- 4 Primary Data Methods + Ethics -->
             <div style="display:flex; flex-direction:column; gap:10px;">
-              <div class="card">
+              <div class="card p-12">
+                <div class="card-kicker">STANLEY GERÇEKTE NE ARAŞTIRIYOR? (MEVCUT BULGULAR &amp; İKİNCİL VERİ)</div>
+                <ul class="clean-list mt-4" style="gap:4px;">
+                  <li><strong>Gerçek marka içgörüleri:</strong> <em>The Buy Guide</em> kullanıcı geri bildirimi (kadın/araç bardaklığı), sosyal dinlemede sızdırma şikâyeti → <strong>ProTour kapağı</strong>, CPSC/garanti verisi → 2,6M kapak revizyonu.</li>
+                  <li><strong>İkincil veri (Circana, TÜİK, Akakçe):</strong> Hızlı ve ucuzdur; ancak Türkiye’ye özel fiyat/güven sorusunu tek başına yanıtlamaz → birincil tasarım şarttır.</li>
+                </ul>
+              </div>
+
+              <div class="card p-12">
                 <div class="card-kicker">4 BİRİNCİL VERİ TOPLAMA YÖNTEMİ</div>
-                <div class="grid-2 mt-4" style="gap:8px;">
-                  <div class="card card-stone p-12"><strong>Gözlem:</strong> Boyner/D&amp;R rafında müşterinin kapağı çevirip ağırlığını test etme davranışı.</div>
-                  <div class="card card-stone p-12"><strong>Etnografik Gözlem:</strong> Kullanıcının araba bardaklığında, ofiste ve çantada gerçek taşıma rutini.</div>
-                  <div class="card card-stone p-12"><strong>Anket:</strong> Tutum, fiyat esnekliği, marka güveni ve tekrar alım niyeti.</div>
-                  <div class="card card-stone p-12"><strong>Deney (A/B):</strong> İki farklı fiyat/paket veya garanti mesajının satışa etkisi.</div>
+                <div class="grid-2 mt-4" style="gap:6px;">
+                  <div class="card card-stone" style="padding:7px 9px; font-size:11.2px;"><strong>Gözlem:</strong> Boyner/D&amp;R rafında kapak ve ağırlık testi.</div>
+                  <div class="card card-stone" style="padding:7px 9px; font-size:11.2px;"><strong>Etnografi:</strong> Araç, ofis ve çantada gerçek taşıma rutini.</div>
+                  <div class="card card-stone" style="padding:7px 9px; font-size:11.2px;"><strong>Anket:</strong> Fiyat esnekliği, güven ve tekrar alım niyeti.</div>
+                  <div class="card card-stone" style="padding:7px 9px; font-size:11.2px;"><strong>Deney (A/B):</strong> Fiyat/paket veya QR standının satışa etkisi.</div>
                 </div>
               </div>
 
-              <div class="card card-rose flex-1">
-                <div class="card-kicker" style="color:var(--rose-600);">VERİ ETİĞİ &amp; METODOLOJİ KALKANI</div>
-                <ul class="clean-list mt-4">
-                  <li><strong>KVKK &amp; Açık Rıza:</strong> Kutupayısı QR kayıt ve D2C verileri ancak açık rıza ve veri minimizasyonuyla analiz edilebilir.</li>
-                  <li><strong>Örneklem Yanlılığı Uyarısı:</strong> Anketi yalnızca mevcut Stanley takipçilerine yapmak <em>seçim yanlılığı</em> yaratır; rakip kullanıcıları ve almayanlar mutlaka örnekleme katılmalıdır!</li>
-                </ul>
+              <div class="card card-rose p-12 flex-1">
+                <div class="card-kicker" style="color:var(--rose-600);">VERİ ETİĞİ (KVKK) &amp; ÖRNEKLEM YANLILIĞI</div>
+                <p style="font-size:11.4px;"><strong>KVKK:</strong> Kutupayısı QR &amp; D2C verileri açık rıza ve veri minimizasyonuyla işlenir. <strong>Yanlılık uyarısı:</strong> Anketi yalnızca Stanley takipçilerine yapmak seçim yanlılığı yaratır; rakip kullanıcıları ve almayanlar da katılmalıdır.</p>
               </div>
             </div>
           </div>
@@ -175,7 +180,7 @@
     },
 
     /* ======================================================================
-       SLIDE 20 · TÜKETİCİNİN KARA KUTUSU (s. 142)
+       SLIDE 19 · TÜKETİCİNİN KARA KUTUSU (s. 142)
        ====================================================================== */
     {
       chapterCode: '10',
@@ -201,7 +206,7 @@
                 <strong>Pazarlama Uyaranları (4P)</strong>
                 <ul class="clean-list mt-4">
                   <li><strong>Ürün:</strong> 40 oz Quencher ProTour sızdırmaz kapak, pastel renkler.</li>
-                  <li><strong>Fiyat:</strong> 2.400 TL + 6 taksit imkânı.</li>
+                  <li><strong>Fiyat:</strong> ~3.700 TL + 6 taksit imkânı.</li>
                   <li><strong>Dağıtım:</strong> Boyner vitrini / Kutupayısı yetkili mağaza.</li>
                   <li><strong>Tutundurma:</strong> Messi reklamı, #WaterTok videoları, yanan araba hikâyesi.</li>
                 </ul>
@@ -248,7 +253,7 @@
     },
 
     /* ======================================================================
-       SLIDE 21 · KÜLTÜREL VE SOSYAL FAKTÖRLER
+       SLIDE 20 · KÜLTÜREL VE SOSYAL FAKTÖRLER
        ====================================================================== */
     {
       chapterCode: '10',
@@ -283,7 +288,7 @@
                 </div>
                 <div class="card card-stone p-12">
                   <div class="fw-700" style="font-size:13.5px;">3. Sosyal Sınıf (Üst · Orta · Alt Ayrımı)</div>
-                  <p>Türkiye’de 1.800–3.500 TL fiyat bandıyla Stanley ağırlıklı olarak <strong>Orta-Üst ve Üst sosyal sınıfa</strong> (yüksek gelir, eğitimli kentli profesyoneller) hitap eder.</p>
+                  <p>Türkiye’de <strong>2.900–4.700 TL</strong> fiyat bandıyla Stanley ağırlıklı olarak <strong>Orta-Üst ve Üst sosyal sınıfa</strong> (yüksek gelir, eğitimli kentli profesyoneller) hitap eder.</p>
                 </div>
               </div>
             </div>
@@ -317,69 +322,188 @@
     },
 
     /* ======================================================================
-       SLIDE 22 · KİŞİSEL VE PSİKOLOJİK FAKTÖRLER (İNTERAKTİF MASLOW)
+       SLIDE 21 · KİŞİSEL FAKTÖRLER & MÜŞTERİ PERSONASI
        ====================================================================== */
     {
       chapterCode: '10',
-      chapter: 'Kişisel & Psikolojik',
-      title: 'Kişisel ve Psikolojik Faktörler (s. 151, 153)',
-      summary: 'Yaş/Yaşam Döngüsü · Meslek · Eko · AIO · İnteraktif Maslow · Algı · Öğrenme · İnanç',
+      chapter: 'Kişisel Faktörler',
+      title: 'Kişisel Faktörler ve Müşteri Personası (s. 151)',
+      summary: 'Yaş/Yaşam Döngüsü · Meslek · Ekonomik Durum · AIO · Kişilik + Kurgusal TR Personası',
       html: `
         <div class="slide-head anim d1">
           <div>
-            <div class="slide-kicker">10 · TÜKETİCİ DAVRANIŞINI ETKİLEYEN FAKTÖRLER · BÖLÜM 5</div>
-            <h2 class="slide-title">Kişisel ve Psikolojik Faktörler</h2>
-            <p class="slide-subtitle">Hem <strong>Yaş &amp; Aile Yaşam Döngüsü</strong> hem <strong>AIO Yaşam Tarzı</strong>; sağda tıklanabilir <strong>Maslow Piramidi</strong>, Algı, Öğrenme ve İnançlar.</p>
+            <div class="slide-kicker">10 · TÜKETİCİ DAVRANIŞINI ETKİLEYEN FAKTÖRLER · BÖLÜM 5 (s. 151)</div>
+            <h2 class="slide-title">Kişisel Faktörler: Tipik Stanley Alıcısı Kim?</h2>
+            <p class="slide-subtitle">Yaş &amp; aile yaşam döngüsü, meslek, ekonomik durum, <strong>AIO yaşam tarzı</strong> ve benlik imajının somut Türkiye müşteri personası üzerindeki karşılığı.</p>
           </div>
-          <div class="head-badges"><span class="badge badge-pine">AIO · Maslow · Algı · Öğrenme</span></div>
+          <div class="head-badges"><span class="badge badge-pine">5 Kişisel Boyut · Yaşam Evresi &amp; Persona</span></div>
         </div>
 
         <div class="slide-body">
-          <div class="grid-2 flex-1 anim d2">
-            <!-- Kişisel -->
-            <div class="card">
-              <div class="card-kicker">KİŞİSEL FAKTÖRLER (5 BAŞLIK)</div>
+          <div class="split-55-45 flex-1">
+            <!-- Left: 5 Personal Factors -->
+            <div class="card anim d2">
+              <div class="card-kicker">KİŞİSEL FAKTÖRLER (5 BAŞLIK · KİTAP s. 151–153)</div>
               <ul class="clean-list mt-4">
-                <li><strong>1. Yaş &amp; Aile Yaşam Döngüsü:</strong> 18–25 bekâr/öğrenci → <em>Quencher / IceFlow</em>; 25–40 çocuklu genç aile → <em>Adventure soğutucu &amp; piknik termosu</em>; 45+ olgun/emekli → <em>Classic Legendary</em>.</li>
-                <li><strong>2. Meslek:</strong> Saha mühendisi, inşaat/asker/kamp rehberi (kırılmazlık odaklı Classic) vs masa başı beyaz yaka, doktor/hemşire ve üniversite öğrencisi (gün boyu masa üstü hidrasyon: Quencher).</li>
-                <li><strong>3. Ekonomik Durum:</strong> Harcanabilir gelir ve kredi kartı taksit olanağı talebi belirler; enflasyonda fiyat hassasiyeti artınca tüketiciler 20 oz küçük boya veya sahte ürüne kayabilir.</li>
-                <li><strong>4. Yaşam Tarzı (AIO):</strong> <em>Aktiviteler</em> (pilates, kamp, uzun yol, ofis), <em>İlgiler</em> (wellness, tasarım, moda), <em>Fikirler</em> (“tek kullanımlık plastiği azaltmalıyım, bir kez iyisini almalıyım”).</li>
-                <li><strong>5. Kişilik ve Benlik İmajı:</strong> Ürün benliğin uzantısıdır: “dayanıklı/maceracı” veya “estetik/bilinçli” kimlik.</li>
+                <li><strong>1. Yaş &amp; Aile Yaşam Döngüsü:</strong> Hayat evresi değiştikçe tercih edilen seri değişir; öğrencide taşınabilir matara, çocuklu ailede piknik soğutucusu ve büyük termos öne çıkar.</li>
+                <li><strong>2. Meslek:</strong> Saha mühendisi, inşaat/asker/kamp rehberi (<em>kırılmazlık odaklı Classic</em>) vs masa başı beyaz yaka, doktor/hemşire ve öğrenci (<em>gün boyu masa üstü hidrasyon: Quencher</em>).</li>
+                <li><strong>3. Ekonomik Durum:</strong> Harcanabilir gelir ve kredi kartı taksit olanağı talebi belirler; enflasyonda fiyat hassasiyeti artınca tüketiciler 20 oz küçük boya veya taksitli alıma yönelir.</li>
+                <li><strong>4. Yaşam Tarzı (AIO):</strong> <em>Aktiviteler</em> (pilates, ofis, kamp, uzun yol), <em>İlgiler</em> (wellness, estetik tasarım), <em>Fikirler</em> (“tek kullanımlık plastiği azaltmalıyım, bir kez iyisini almalıyım”).</li>
+                <li><strong>5. Kişilik ve Benlik İmajı:</strong> Ürün benliğin uzantısıdır: <em>“dayanıklı/maceracı”</em> (Classic) veya <em>“estetik/kendine özen gösteren”</em> (Quencher) kimlik.</li>
               </ul>
             </div>
 
-            <!-- Psikolojik -->
-            <div class="card card-stone">
-              <div class="card-kicker">PSİKOLOJİK FAKTÖRLER (4 BAŞLIK · MASLOW’A TIKLAYIN)</div>
-              <div class="split-45-55 mt-4" style="gap:10px; align-items:center;">
-                <div class="maslow-stack">
-                  <button class="maslow-tier" style="width:58%;" data-inspect-group="maslow" data-inspect-key="m5">5. Kendini Gerçekleştirme</button>
-                  <button class="maslow-tier active" style="width:70%;" data-inspect-group="maslow" data-inspect-key="m4">4. Saygınlık (Statü)</button>
-                  <button class="maslow-tier" style="width:80%;" data-inspect-group="maslow" data-inspect-key="m3">3. Sosyal (Aidiyet)</button>
-                  <button class="maslow-tier" style="width:90%;" data-inspect-group="maslow" data-inspect-key="m2">2. Güvenlik</button>
-                  <button class="maslow-tier" style="width:100%;" data-inspect-group="maslow" data-inspect-key="m1">1. Fizyolojik</button>
+            <!-- Right: Fictional TR Persona + Lifecycle Table -->
+            <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
+              <div class="card card-pine">
+                <div class="persona-head">
+                  <div class="persona-avatar">S</div>
+                  <div>
+                    <div class="card-kicker" style="margin:0;">KURGUSAL TÜRKİYE MÜŞTERİ PERSONASI</div>
+                    <div class="card-title" style="color:#fff; margin-top:2px;">Selin, 29 · Hibrit Çalışan Ürün Yöneticisi</div>
+                  </div>
                 </div>
-                <div class="card p-12" data-inspect-output="maslow">
-                  <div class="tab-panel" data-inspect-pane="m1"><strong class="text-pine">1. Fizyolojik:</strong> Susuzluk ve sıcak/soğuk içecek ihtiyacı.</div>
-                  <div class="tab-panel" data-inspect-pane="m2"><strong class="text-pine">2. Güvenlik:</strong> BPA-free gıda çeliği, dökülmeme (ProTour) ve kırılmama güvencesi.</div>
-                  <div class="tab-panel" data-inspect-pane="m3"><strong class="text-pine">3. Sosyal (Aidiyet):</strong> #WaterTok, spor ve kamp topluluklarına ait hissetme.</div>
-                  <div class="tab-panel active" data-inspect-pane="m4"><strong class="text-copper">4. Saygınlık (Statü):</strong> Ofiste/kampüste ikonik premium Stanley taşımak prestij ve beğeni sağlar.</div>
-                  <div class="tab-panel" data-inspect-pane="m5"><strong class="text-pine">5. Kendini Gerçekleştirme:</strong> Doğa/macera tutkusu ve çevreye duyarlı bilinçli tüketim.</div>
+                <div class="persona-tags mt-4">
+                  <span>İstanbul · Bekâr</span>
+                  <span>Haftada 3 gün pilates</span>
+                  <span>Orta-üst gelir · 6 taksit</span>
+                  <span>Quencher ProTour 40 oz</span>
                 </div>
+                <p style="margin-top:6px;">Ofiste ve arabada gün boyu soğuk su içmek istiyor; çantada dökülme korkusu nedeniyle <strong>sızdırmaz ProTour</strong> seçiyor. <em>“Hem şık hem ömürlük, bir kez iyisini alayım”</em> benlik imajıyla 3.700 TL’yi 6 taksitle ödüyor.</p>
               </div>
 
-              <ul class="clean-list mt-8">
-                <li><strong>Algı (3 Seçici Süreç):</strong> <em>Seçici dikkat</em> (ikonik kulp &amp; pastel renk), <em>Seçici çarpıtma</em> (“tabanda kurşun var = zehirli” önyargısı), <em>Seçici hatırlama</em> (yanan arabadan buzlu çıkan Stanley!).</li>
-                <li><strong>Öğrenme Zinciri:</strong> <em>Dürtü</em> (soğuk su isteği) → <em>Uyarıcı/İpucu</em> (arkadaş tavsiyesi/vitrin) → <em>Tepki</em> (satın alma) → <em>Pekiştirme</em> (48 saat buz performansı → 2. ürün alımı!).</li>
-                <li><strong>İnanç ve Tutumlar:</strong> “Stanley ömür boyu bozulmaz” ve “tek kullanımlık plastik zararlıdır” inançları olumlu tutumu güçlendirir.</li>
-              </ul>
+              <div class="card card-stone flex-1 p-12">
+                <div class="card-kicker">YAŞAM EVRESİ DEĞİŞİNCE STANLEY MODELİ DE DEĞİŞİR</div>
+                <table class="mini-table mt-4">
+                  <thead>
+                    <tr><th>Yaşam Evresi</th><th>Öncelikli İhtiyaç</th><th>Stanley Yanıtı</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>18–25 · Öğrenci / Bekâr</strong></td><td>Taşınabilirlik, spor, trend</td><td>IceFlow / Quencher 30 oz</td></tr>
+                    <tr><td><strong>26–38 · Genç Profesyonel</strong></td><td>Ofis, araç uyumu, sızdırmazlık</td><td>Quencher ProTour / AeroLight</td></tr>
+                    <tr><td><strong>30–45 · Çocuklu Aile</strong></td><td>Piknik, uzun yol, çoklu içecek</td><td>Adventure Cooler + Classic</td></tr>
+                    <tr><td><strong>45+ · Olgun / Doğa Sever</strong></td><td>Kırılmazlık, 24–40 sa sıcak çay</td><td>Classic Legendary 1,4 L</td></tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 5, s. 151–157 · Tatmin olan Maslow basamağı artık güdülemez, bir üst basamak öne çıkar.</span>
-          <span>Bölüm 10 · Kişisel &amp; Psikolojik Faktörler</span>
+          <span>Kotler &amp; Armstrong, Bölüm 5, s. 151–153 · Kişisel faktörler ürün ailesi seçimini doğrudan belirler.</span>
+          <span>Bölüm 10 · Kişisel Faktörler</span>
+        </div>
+      `
+    },
+
+    /* ======================================================================
+       SLIDE 22 · PSİKOLOJİK FAKTÖRLER (MASLOW, ALGI, ÖĞRENME & ENGELLEYİCİ İNANÇLAR)
+       ====================================================================== */
+    {
+      chapterCode: '10',
+      chapter: 'Psikolojik Faktörler',
+      title: 'Psikolojik Faktörler: Maslow, Algı, Öğrenme & İnançlar (s. 153)',
+      summary: 'İnteraktif Maslow · 3 Seçici Algı · 5 Adımlı Öğrenme · Destekleyici & Engelleyici İnançlar',
+      html: `
+        <div class="slide-head anim d1">
+          <div>
+            <div class="slide-kicker">10 · TÜKETİCİ DAVRANIŞINI ETKİLEYEN FAKTÖRLER · BÖLÜM 5 (s. 153–157)</div>
+            <h2 class="slide-title">Psikolojik Faktörler: Motivasyon, Algı, Öğrenme &amp; İnançlar</h2>
+            <p class="slide-subtitle">Solda tıklanabilir <strong>Maslow Piramidi</strong> ve 3 seçici algı süreci; sağda <strong>5 adımlı öğrenme zinciri</strong> ile <strong>engelleyici inançlara Stanley’nin yanıtları</strong>.</p>
+          </div>
+          <div class="head-badges"><span class="badge badge-pine">Maslow · 3 Algı · Öğrenme · İnanç/Tutum</span></div>
+        </div>
+
+        <div class="slide-body">
+          <div class="split-45-55 flex-1">
+            <!-- Left: Interactive Maslow + Perception -->
+            <div style="display:flex; flex-direction:column; gap:10px;" class="anim d2">
+              <div class="card card-stone">
+                <div class="card-kicker">1 · MOTİVASYON · MASLOW PİRAMİDİ (TIKLAYIN)</div>
+                <div class="split-45-55 mt-4" style="gap:10px; align-items:center;">
+                  <div class="maslow-stack">
+                    <button class="maslow-tier" style="width:58%;" data-inspect-group="maslow" data-inspect-key="m5">5. Kendini Gerçek.</button>
+                    <button class="maslow-tier active" style="width:70%;" data-inspect-group="maslow" data-inspect-key="m4">4. Saygınlık (Statü)</button>
+                    <button class="maslow-tier" style="width:80%;" data-inspect-group="maslow" data-inspect-key="m3">3. Sosyal (Aidiyet)</button>
+                    <button class="maslow-tier" style="width:90%;" data-inspect-group="maslow" data-inspect-key="m2">2. Güvenlik</button>
+                    <button class="maslow-tier" style="width:100%;" data-inspect-group="maslow" data-inspect-key="m1">1. Fizyolojik</button>
+                  </div>
+                  <div class="card p-12" data-inspect-output="maslow">
+                    <div class="tab-panel" data-inspect-pane="m1"><strong class="text-pine">1. Fizyolojik:</strong> Gün boyu susuzluk ve sıcak/soğuk içecek ihtiyacı.</div>
+                    <div class="tab-panel" data-inspect-pane="m2"><strong class="text-pine">2. Güvenlik:</strong> BPA-free çelik, dökülmeme (ProTour) ve kırılmama güvencesi.</div>
+                    <div class="tab-panel" data-inspect-pane="m3"><strong class="text-pine">3. Sosyal (Aidiyet):</strong> #WaterTok, spor ve kamp topluluklarına ait hissetme.</div>
+                    <div class="tab-panel active" data-inspect-pane="m4"><strong class="text-copper">4. Saygınlık (Statü):</strong> Ofiste/kampüste ikonik premium Stanley taşımak prestij sağlar.</div>
+                    <div class="tab-panel" data-inspect-pane="m5"><strong class="text-pine">5. Kendini Gerçekleştirme:</strong> Doğa/macera tutkusu ve tek kullanımlık karşıtı bilinçli yaşam.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card flex-1 p-12">
+                <div class="card-kicker">2 · ALGI (3 SEÇİCİ SÜREÇ)</div>
+                <ul class="clean-list mt-4" style="gap:5px;">
+                  <li><strong>Seçici Dikkat:</strong> Binlerce ürün arasında ikonik büyük kulp ve pastel renk anında fark edilir.</li>
+                  <li><strong>Seçici Çarpıtma:</strong> Seven <em>“ömürlük kalite”</em>, kuşkucu <em>“marka parası / kurşun riski”</em> diye yorumlar.</li>
+                  <li><strong>Seçici Hatırlama:</strong> Teknik çelik kodu değil, <em>yanan arabadan buzları erimeden çıkan Stanley</em> akılda kalır!</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right: Learning Chain + Beliefs & Attitudes Table -->
+            <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
+              <div class="card p-12">
+                <div class="card-kicker">3 · ÖĞRENME ZİNCİRİ (5 ADIM)</div>
+                <div class="chain-strip mt-4">
+                  <div class="chain-node"><strong>Dürtü</strong><span>Soğuk su isteği</span></div>
+                  <div class="chain-sep">→</div>
+                  <div class="chain-node"><strong>Uyaran</strong><span>Stanley ProTour</span></div>
+                  <div class="chain-sep">→</div>
+                  <div class="chain-node"><strong>İpucu</strong><span>Vitrin / #WaterTok</span></div>
+                  <div class="chain-sep">→</div>
+                  <div class="chain-node"><strong>Tepki</strong><span>Satın alma</span></div>
+                  <div class="chain-sep">→</div>
+                  <div class="chain-node is-accent"><strong>Pekiştirme</strong><span>48 sa buz → 2. alım</span></div>
+                </div>
+              </div>
+
+              <div class="card flex-1 p-12">
+                <div class="card-kicker">4 · İNANÇ VE TUTUMLAR (DESTEKLEYİCİ &amp; ENGELLEYİCİ İNANÇLAR)</div>
+                <table class="mini-table belief-table mt-4">
+                  <thead>
+                    <tr><th>Tüketici İnancı</th><th>Etki</th><th>Stanley’nin Vermesi Gereken Yanıt</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><em>“Stanley ömür boyu bozulmaz.”</em></td>
+                      <td><span class="badge badge-pine" style="font-size:9.5px; padding:2px 6px;">Destekliyor ✓</span></td>
+                      <td>Yanan araba kanıtı ve <em>Built for Life®</em> garantisiyle besle.</td>
+                    </tr>
+                    <tr>
+                      <td><em>“Tabanında kurşun var, zararlı.”</em></td>
+                      <td><span class="badge badge-rose" style="font-size:9.5px; padding:2px 6px;">Engelliyor ✕</span></td>
+                      <td>Bağımsız laboratuvar <strong>kurşunsuz vakum sertifikası</strong> yayımla.</td>
+                    </tr>
+                    <tr>
+                      <td><em>“Quencher çantada su sızdırıyor.”</em></td>
+                      <td><span class="badge badge-rose" style="font-size:9.5px; padding:2px 6px;">Engelliyor ✕</span></td>
+                      <td>Mağazada <strong>ProTour Flip Straw</strong> ters çevirme testi yaptır.</td>
+                    </tr>
+                    <tr>
+                      <td><em>“Pazaryerindeki ucuzlar sahte.”</em></td>
+                      <td><span class="badge badge-rose" style="font-size:9.5px; padding:2px 6px;">Engelliyor ✕</span></td>
+                      <td>Kutu/taban <strong>Kutupayısı anlık QR</strong> orijinallik doğrulaması sun.</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p style="font-size:11.3px; margin-top:6px; color:var(--pine-800);"><strong>Kitap İlkesi:</strong> <em>Tutumların değiştirilmesi zordur;</em> marka, tüketicinin mevcut sağlık ve uzun ömür tutumlarına somut kanıtla uyum sağlamalıdır.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-foot">
+          <span>Kotler &amp; Armstrong, Bölüm 5, s. 153–157 · Tatmin olan Maslow basamağı artık güdülemez; olumsuz inançlar somut kanıtla kırılır.</span>
+          <span>Bölüm 10 · Psikolojik Faktörler</span>
         </div>
       `
     },
@@ -418,7 +542,7 @@
                   <div class="card-title">★ Karmaşık Satın Alma</div>
                   <span class="badge badge-dark">STANLEY ANA TÜR ✓</span>
                 </div>
-                <p><strong>Yüksek İlgilenim + Markalar Arası Belirgin Fark:</strong> İlk Stanley alımı pahalı (2.000–3.500 TL), seyrek alınır, sağlık/ısı performansı ve benliği yansıtma riski yüksektir. Tüketici Stanley, YETI, Owala ve ucuz termosları <strong>ısı tutma süresi, sızdırmazlık, garanti ve orijinallik</strong> açısından araştırır.</p>
+                <p><strong>Yüksek İlgilenim + Markalar Arası Belirgin Fark:</strong> İlk Stanley alımı pahalı (2.900–4.700 TL), seyrek alınır, sağlık/ısı performansı ve benliği yansıtma riski yüksektir. Tüketici Stanley, YETI, Owala ve ucuz termosları <strong>ısı tutma süresi, sızdırmazlık, garanti ve orijinallik</strong> açısından araştırır.</p>
                 <p><strong>Stanley’nin Rolü:</strong> Teknik performans kanıtları, Kutupayısı QR doğrulama ve karşılaştırmalı içerik sunmak.</p>
               </div>
 
@@ -584,7 +708,7 @@
             <h2 class="slide-title">Yeni Ürün Benimseme: Quencher ProTour Flip Straw</h2>
             <p class="slide-subtitle">Sızdırmaz kapaklı yeni nesil Quencher ProTour’un pazarda yayılımı: <strong>5 aşama</strong>, yüzdeleriyle <strong>Rogers benimseyicileri</strong> ve <strong>5 yayılım özelliği</strong>.</p>
           </div>
-          <div class="head-badges"><span class="badge badge-pine">Benimseyici Yüzdeleri Dahil</span></div>
+          <div class="head-badges"><span class="badge badge-copper">ProTour: Erken Benim. → Erken Çoğ.</span><span class="badge badge-pine">H2.0: TR Erken / ABD Geç Çoğ.</span></div>
         </div>
 
         <div class="slide-body">
@@ -598,55 +722,58 @@
 
           <div class="split-55-45 flex-1 anim d3">
             <!-- Interactive SVG Rogers Bell Curve -->
-            <div class="svg-stage" style="flex-direction:column; gap:8px;">
-              <div class="card-kicker" style="align-self:flex-start;">BENİMSEYİCİ KATEGORİLERİ (SEGMENTLERE TIKLAYIN)</div>
-              <svg viewBox="0 0 540 218" aria-label="Rogers Yeni Ürün Benimseme Eğrisi">
+            <div class="svg-stage" style="flex-direction:column; gap:5px; padding:10px 14px;">
+              <div class="card-kicker" style="align-self:flex-start; margin:0;">BENİMSEYİCİ KATEGORİLERİ (SEGMENTLERE TIKLAYIN)</div>
+              <svg viewBox="0 0 540 198" style="max-height:178px;" aria-label="Rogers Yeni Ürün Benimseme Eğrisi">
                 <!-- Clickable Bell curve groups (path + labels together so clicking anywhere selects!) -->
                 <g class="rogers-wedge" data-inspect-group="rogers" data-inspect-key="r1">
                   <path d="M 16 158 L 16 146 Q 44 140 68 124 L 68 158 Z" fill="#a8611a" opacity="0.92" />
-                  <rect x="16" y="160" width="52" height="44" fill="transparent" />
-                  <text x="42" y="176" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="800" fill="#a8611a">%2,5</text>
-                  <text x="42" y="191" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Yenilikçi</text>
+                  <rect x="16" y="160" width="52" height="38" fill="transparent" />
+                  <text x="42" y="175" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="800" fill="#a8611a">%2,5</text>
+                  <text x="42" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Yenilikçi</text>
                 </g>
 
                 <g class="rogers-wedge active" data-inspect-group="rogers" data-inspect-key="r2">
                   <path d="M 70 158 L 70 122 Q 112 88 156 42 L 156 158 Z" fill="#c77b2c" opacity="0.94" />
-                  <rect x="70" y="160" width="86" height="44" fill="transparent" />
-                  <text x="113" y="176" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#c77b2c">%13,5</text>
-                  <text x="113" y="191" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Erken Benim.</text>
+                  <rect x="70" y="160" width="86" height="38" fill="transparent" />
+                  <text x="113" y="175" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#c77b2c">%13,5</text>
+                  <text x="113" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Erken Benim.</text>
                 </g>
 
                 <g class="rogers-wedge" data-inspect-group="rogers" data-inspect-key="r3">
                   <path d="M 158 158 L 158 41 Q 214 10 272 14 L 272 158 Z" fill="#1b3b2b" opacity="0.94" />
-                  <rect x="158" y="160" width="114" height="44" fill="transparent" />
+                  <rect x="158" y="160" width="114" height="38" fill="transparent" />
                   <text x="215" y="102" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">Erken</text>
                   <text x="215" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">Çoğunluk</text>
-                  <text x="215" y="176" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#1b3b2b">%34</text>
-                  <text x="215" y="191" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Erken Çoğ.</text>
+                  <text x="215" y="175" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#1b3b2b">%34</text>
+                  <text x="215" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Erken Çoğ.</text>
                 </g>
 
                 <g class="rogers-wedge" data-inspect-group="rogers" data-inspect-key="r4">
                   <path d="M 274 158 L 274 14 Q 332 18 386 64 L 386 158 Z" fill="#31694d" opacity="0.88" />
-                  <rect x="274" y="160" width="112" height="44" fill="transparent" />
+                  <rect x="274" y="160" width="112" height="38" fill="transparent" />
                   <text x="330" y="102" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">Geç</text>
                   <text x="330" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">Çoğunluk</text>
-                  <text x="330" y="176" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#31694d">%34</text>
-                  <text x="330" y="191" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Geç Çoğ.</text>
+                  <text x="330" y="175" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#31694d">%34</text>
+                  <text x="330" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Geç Çoğ.</text>
                 </g>
 
                 <g class="rogers-wedge" data-inspect-group="rogers" data-inspect-key="r5">
                   <path d="M 388 158 L 388 66 Q 446 128 524 148 L 524 158 Z" fill="#6e7d74" opacity="0.88" />
-                  <rect x="388" y="160" width="136" height="44" fill="transparent" />
-                  <text x="456" y="176" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#5a6c62">%16</text>
-                  <text x="456" y="191" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Geride Kalanlar</text>
+                  <rect x="388" y="160" width="136" height="38" fill="transparent" />
+                  <text x="456" y="175" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="800" fill="#5a6c62">%16</text>
+                  <text x="456" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#33433a">Geride Kalanlar</text>
                 </g>
               </svg>
-              <div class="card card-stone p-12" style="width:100%;" data-inspect-output="rogers">
+              <div class="card card-stone" style="width:100%; padding:8px 11px; font-size:12px;" data-inspect-output="rogers">
                 <div class="tab-panel" data-inspect-pane="r1"><strong>Yenilikçiler (%2,5):</strong> Lansman dakikasında online kuyruğa giren, risk alan ilk alıcılar ve sıkı Stanley koleksiyonerleri.</div>
                 <div class="tab-panel active" data-inspect-pane="r2"><strong>Erken Benimseyenler (%13,5 · Kanaat Önderleri):</strong> #WaterTok, fitness ve outdoor içerik üreticileri; ters çevirme testleriyle %34’lük çoğunluğu ikna ederler.</div>
                 <div class="tab-panel" data-inspect-pane="r3"><strong>Erken Çoğunluk (%34):</strong> Yorumları okuyup sızdırmazlık kanıtlandıktan sonra alan bilinçli beyaz yaka ve öğrenciler.</div>
                 <div class="tab-panel" data-inspect-pane="r4"><strong>Geç Çoğunluk (%34):</strong> Şüpheci alıcılar; ancak indirim, taksit veya çevrede herkes aldıktan sonra geçer.</div>
                 <div class="tab-panel" data-inspect-pane="r5"><strong>Geride Kalanlar (%16):</strong> Gelenekçi kitle; yıllardır kullandığı eski klasik termos veya pet şişeden en son vazgeçenler.</div>
+              </div>
+              <div class="rogers-verdict">
+                <strong>● BUGÜN NEREDE?</strong> <strong>ProTour</strong> <em>Erken Benimseyenler → Erken Çoğunluk</em> geçişinde; klasik <strong>Quencher H2.0</strong> Türkiye’de <em>Erken Çoğunluk</em>, ABD’de <em>Geç Çoğunluk</em> aşamasında (taksit, yorum ve garanti ikna edici).
               </div>
             </div>
 
@@ -742,6 +869,21 @@
               <div class="card card-copper">
                 <div class="card-kicker">SATICI OLARAK STANLEY’NİN B2B PAZARLARI</div>
                 <p><strong>Yeniden Satıcılar (Bayiler):</strong> Target, REI, Starbucks, Kutupayısı, Boyner, Beymen. <strong>Kurumsal &amp; Kurum Alıcıları:</strong> Çalışan hoş geldin kiti / özel logolu toplu hediye alan teknoloji şirketleri, bankalar, üniversiteler ve glamping/oteller.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-stone p-12 anim d4">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+              <span class="card-kicker" style="margin:0;">TÜRETİLMİŞ TALEP ZİNCİRİ</span>
+              <div class="chain-strip" style="flex:1; min-width:520px;">
+                <div class="chain-node"><strong>1. Nihai Tüketici</strong><span>Quencher / Classic alır</span></div>
+                <div class="chain-sep">→</div>
+                <div class="chain-node"><strong>2. Bayi &amp; Kurum</strong><span>Boyner / Banka siparişi</span></div>
+                <div class="chain-sep">→</div>
+                <div class="chain-node"><strong>3. Üretici (PMI)</strong><span>Kapasite &amp; kalıp planlar</span></div>
+                <div class="chain-sep">→</div>
+                <div class="chain-node is-accent"><strong>4. Hammadde</strong><span>18/8 çelik &amp; silikon conta talebi</span></div>
               </div>
             </div>
           </div>
@@ -853,30 +995,30 @@
         <div class="slide-body" style="gap:11px;">
           <!-- 5 Buying Center Roles -->
           <div class="grid-5 anim d2" style="gap:9px;">
-            <div class="card" style="padding:10px 12px; gap:4px;">
+            <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 1</div>
-              <div class="fw-700" style="font-size:13px;">Kullanıcılar</div>
-              <p style="font-size:11.3px; line-height:1.35;">Ürünü fiilen kullananlar: Fabrika üretim hattı çalışanları / Kurumsal hediyeyi kullanacak personel.</p>
+              <div class="fw-700" style="font-size:12.8px;">Kullanıcılar</div>
+              <p style="font-size:11px; line-height:1.32;">Fabrika hattı / kurumsal hediye personeli. <em class="text-pine">“Gün boyu işimi kolaylaştırır mı?”</em></p>
             </div>
-            <div class="card" style="padding:10px 12px; gap:4px;">
+            <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 2</div>
-              <div class="fw-700" style="font-size:13px;">Etkileyiciler</div>
-              <p style="font-size:11.3px; line-height:1.35;">Teknik şartnameyi çizenler: Malzeme/kalite mühendisleri (FDA/CPSC) / İK ve Kurumsal İletişim.</p>
+              <div class="fw-700" style="font-size:12.8px;">Etkileyiciler</div>
+              <p style="font-size:11px; line-height:1.32;">Kalite/Ar-Ge mühendisi (FDA/CPSC) / İK. <em class="text-pine">“Kurşunsuz ve teknik standart tam mı?”</em></p>
             </div>
-            <div class="card" style="padding:10px 12px; gap:4px;">
+            <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 3</div>
-              <div class="fw-700" style="font-size:13px;">Satın Almacılar</div>
-              <p style="font-size:11.3px; line-height:1.35;">Teklif toplayıp sözleşme ve fiyat pazarlığı yürüten Satın Alma Departmanı.</p>
+              <div class="fw-700" style="font-size:12.8px;">Satın Almacılar</div>
+              <p style="font-size:11px; line-height:1.32;">Satın Alma Departmanı. <em class="text-pine">“Birim fiyat, vade ve teslimat eşdeğer mi?”</em></p>
             </div>
-            <div class="card" style="padding:10px 12px; gap:4px;">
+            <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 4</div>
-              <div class="fw-700" style="font-size:13px;">Karar Vericiler</div>
-              <p style="font-size:11.3px; line-height:1.35;">Nihai bütçe ve tedarikçi onayını veren Tedarik Direktörü, CFO veya Genel Müdür.</p>
+              <div class="fw-700" style="font-size:12.8px;">Karar Vericiler</div>
+              <p style="font-size:11px; line-height:1.32;">Tedarik Direktörü, CFO veya Genel Müdür. <em class="text-pine">“Bütçeye ve marka prestijimize değer mi?”</em></p>
             </div>
-            <div class="card card-pine" style="padding:10px 12px; gap:4px; border:2px solid var(--copper-400);">
+            <div class="card card-pine" style="padding:9px 11px; gap:3px; border:2px solid var(--copper-400);">
               <div class="card-kicker">ROL 5 ★ KRİTİK</div>
-              <div class="fw-700" style="font-size:13px; color:#fff;">Kapı Bekçileri</div>
-              <p style="font-size:11.3px; line-height:1.35;">Satıcı temsilcisinin bilgi ve randevu akışını süzen <strong>yönetici asistanı, sekreter ve şartname ön eleme sorumlusu</strong>.</p>
+              <div class="fw-700" style="font-size:12.8px; color:#fff;">Kapı Bekçileri</div>
+              <p style="font-size:11px; line-height:1.32;">Yönetici asistanı, sekreter, ön eleme. <em style="color:#f3c485;">“Bu teklifi üst yönetime iletmeli miyim?”</em></p>
             </div>
           </div>
 
@@ -902,7 +1044,7 @@
         </div>
 
         <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 6, s. 178–182 · E-tedarik (e-procurement) portallarıyla kurumsal teklif süreci hızlandırılmalıdır.</span>
+          <span>Kotler &amp; Armstrong, Bölüm 6, s. 178–182 · Yeni görevde 8 adımın tamamı yaşanır; düz yeniden alımda çoğu atlanır, değiştirilmişte yalnızca değişen koşullar tekrarlanır.</span>
           <span>Bölüm 11 · Merkez &amp; Süreç</span>
         </div>
       `
@@ -977,19 +1119,22 @@
               </div>
               <div style="background:rgba(255,255,255,0.08); padding:10px; border-radius:10px;">
                 <strong style="color:#f3c485; font-size:12px;">⑤ Sadakat Durumu</strong>
-                <p style="font-size:11.3px; margin-top:3px;"><em>Güçlü sadıklar</em> (Stanley Club / koleksiyoner), <em>değişken sadıklar</em> (renk/Owala geçişkenleri), <em>sadık olmayanlar</em>.</p>
+                <p style="font-size:11.3px; margin-top:3px;"><em>Güçlü sadıklar</em> (Stanley Club [küresel] / koleksiyoner), <em>değişken sadıklar</em> (Owala geçişkenleri), <em>sadık olmayanlar</em>.</p>
               </div>
             </div>
           </div>
 
-          <div class="card card-stone p-12 anim d4" style="flex-direction:row; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
-            <span class="card-kicker" style="margin:0;">ETKİLİ BÖLÜMÜN 5 KRİTERİ (s. 208):</span>
+          <div class="card card-stone p-12 anim d4" style="gap:6px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+              <span class="card-kicker" style="margin:0;">ETKİLİ BÖLÜMÜN 5 KRİTERİ (s. 208) · STANLEY KANITI</span>
+              <span class="badge badge-copper" style="font-size:10px;">En Belirleyici Değişken: Davranışsal (Fayda &amp; Vesile)</span>
+            </div>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
-              <span class="badge badge-pine">1. Ölçülebilir</span>
-              <span class="badge badge-pine">2. Ulaşılabilir</span>
-              <span class="badge badge-pine">3. Yeterli Büyüklükte</span>
-              <span class="badge badge-pine">4. Farklılaştırılabilir</span>
-              <span class="badge badge-pine">5. Uygulanabilir</span>
+              <span class="badge badge-pine">✓ 1. Ölçülebilir (gelir/yaş verisi)</span>
+              <span class="badge badge-pine">✓ 2. Ulaşılabilir (Boyner/dijital)</span>
+              <span class="badge badge-pine">✓ 3. Yeterli Büyüklükte (kentli/B2B)</span>
+              <span class="badge badge-pine">✓ 4. Farklılaştırılabilir (ayrı mesaj)</span>
+              <span class="badge badge-pine">✓ 5. Uygulanabilir (her bölüme seri)</span>
             </div>
           </div>
         </div>
@@ -1122,7 +1267,7 @@
                 <div class="card-kicker">ALGIYI NELER ETKİLER? (KİTAP s. 218 · 6 UNSUR)</div>
                 <ul class="clean-list mt-4">
                   <li><strong>1. Marka İmajı &amp; Miras:</strong> 1913 kuruluş yılı, kanatlı ayı logosu ve <em>Built for Life®</em> ömür boyu garanti vaadi.</li>
-                  <li><strong>2. Fiyat Sinyali:</strong> 1.800–3.500 TL bandı yüksek kalite ve statü beklentisi oluşturur.</li>
+                  <li><strong>2. Fiyat Sinyali:</strong> <strong>2.900–4.700 TL</strong> bandı yüksek kalite ve statü beklentisi oluşturur.</li>
                   <li><strong>3. Ürün Tasarımı &amp; Ambalaj:</strong> İkonik büyük kulp, Hammertone yeşil doku ve sınırlı pastel renkler.</li>
                   <li><strong>4. Mağaza / Kanal Deneyimi:</strong> Target, Beymen, Boyner ve Kutupayısı rafları (vs sahte pazaryerinin algı aşındırması).</li>
                   <li><strong>5. Reklam &amp; Ünlü Yüzler:</strong> Messi, Olivia Rodrigo, Starbucks ve Barbie iş birlikleri.</li>
@@ -1177,8 +1322,8 @@
             </div>
 
             <!-- Right: Interactive SVG Perceptual Map -->
-            <div class="svg-stage anim d3">
-              <svg viewBox="0 0 560 410" aria-label="Stanley ve Rakipleri Algı Haritası">
+            <div class="svg-stage anim d3" style="flex-direction:column; gap:5px; padding:10px 14px;">
+              <svg viewBox="0 0 560 406" style="max-height:380px;" aria-label="Stanley ve Rakipleri Algı Haritası">
                 <!-- Background Quadrants -->
                 <rect x="48" y="34" width="232" height="168" fill="#f2f7f4" />
                 <rect x="280" y="34" width="232" height="168" fill="#fef6e6" />
@@ -1196,9 +1341,16 @@
 
                 <!-- Axis Titles -->
                 <text x="280" y="13" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="12" font-weight="800" fill="#1b3b2b">YÜKSEK PERFORMANS · DAYANIKLILIK &amp; PRESTİJ</text>
-                <text x="280" y="403" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="700" fill="#5a6c62">TEMEL İŞLEV · DÜŞÜK PRESTİJ</text>
-                <text x="52" y="192" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#5a6c62">UYGUN FİYAT</text>
-                <text x="510" y="192" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#a8611a">PREMİUM FİYAT</text>
+                <text x="280" y="401" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="11.5" font-weight="700" fill="#5a6c62">TEMEL İŞLEV · DÜŞÜK PRESTİJ</text>
+                <text x="52" y="192" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#5a6c62">UYGUN FİYAT</text>
+                <text x="510" y="192" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#a8611a">PREMİUM FİYAT</text>
+                <!-- Real TR TL Scale Ticks along X Axis -->
+                <text x="84" y="217" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#5a6c62">500 TL</text>
+                <text x="190" y="217" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#5a6c62">1.500 TL</text>
+                <rect x="252" y="206" width="56" height="14" rx="4" fill="#ffffff" opacity="0.92" />
+                <text x="280" y="217" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#141f19">2.500 TL</text>
+                <text x="386" y="217" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#a8611a">3.500 TL</text>
+                <text x="486" y="217" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.8" font-weight="700" fill="#a8611a">5.000 TL+</text>
 
                 <!-- Brand Nodes -->
                 <g class="map-node active" data-inspect-group="pmap" data-inspect-key="stanley-q" transform="translate(415, 80)">
@@ -1241,26 +1393,29 @@
                   <text y="9" text-anchor="middle" font-size="7.5" fill="#e6efe9">/ Contigo</text>
                 </g>
 
-                <g class="map-node" data-inspect-group="pmap" data-inspect-key="quechua" transform="translate(142, 232)">
+                <g class="map-node" data-inspect-group="pmap" data-inspect-key="quechua" transform="translate(142, 258)">
                   <circle class="ring" r="30" fill="none" stroke="#6e7d74" stroke-width="2" opacity="0.35" />
                   <circle r="25" fill="#6e7d74" />
                   <text y="-2" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Decathlon</text>
                   <text y="9" text-anchor="middle" font-size="7.5" fill="#eef3f0">Quechua</text>
                 </g>
 
-                <g class="map-node" data-inspect-group="pmap" data-inspect-key="fake" transform="translate(114, 326)">
+                <g class="map-node" data-inspect-group="pmap" data-inspect-key="fake" transform="translate(114, 336)">
                   <circle class="ring" r="29" fill="none" stroke="#a93f37" stroke-width="2" opacity="0.35" />
                   <circle r="24" fill="#b86b65" />
                   <text y="-2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">İsimsiz /</text>
                   <text y="9" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">Sahte</text>
                 </g>
               </svg>
+              <div class="pmap-meta-note">
+                <strong>Pazar Boşluğu / Savunma:</strong> Tam sızdırmaz + bağımsız kurşunsuz sertifikalı + ömür boyu garantili alan. · <em>Yatay eksen Aralık 2026 TR piyasa taramasıdır; dikey eksen nitel grup değerlendirmesidir, anket verisi değildir.</em>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 7, s. 218 · Algıyı etkileyen 6 unsur ve 2 eksenli konumlandırma haritası</span>
+          <span>Kotler &amp; Armstrong, Bölüm 7, s. 218 · Algıyı etkileyen 6 unsur, TR fiyat eksenli konumlandırma haritası ve pazar boşluğu</span>
           <span>Bölüm 12 · Algı Haritası</span>
         </div>
       `
@@ -1304,12 +1459,34 @@
               </ul>
             </div>
 
-            <!-- Value Proposition + When "More for More" Fails -->
-            <div class="card card-copper">
-              <div class="card-kicker">5 DEĞER ÖNERİSİ &amp; RİSK KOŞULLARI</div>
-              <div class="fw-700" style="font-size:14.5px; color:var(--pine-900);">Stanley = “Daha Fazlasına Daha Fazla” (More for More)</div>
-              <p><strong>Neden uygun?</strong> 113 yıllık prestij, üstün yalıtım, ömür boyu garanti ve ikonik tasarım karşılığında premium fiyat.</p>
-              <p class="mt-4"><strong>⚠ Ne zaman uygulanamaz / riskli olur?</strong> (1) Türkiye enflasyonunda fiyat hassasiyeti arttığında, (2) Kurumsal B2B ihalelerde alıcı yalnızca en düşük birim fiyata baktığında, (3) <strong>Owala</strong> gibi rakipler <em>“Daha fazlasına aynı/daha az”</em> (sızdırmaz &amp; daha ucuz) saldırısı yaptığında ve sahte ürünler farkı bulanıklaştırdığında.</p>
+            <!-- Visual 3x3 Value Proposition Matrix (Kotler Fig. 7.4) -->
+            <div class="card card-copper" style="padding:11px 14px; gap:6px;">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                <span class="card-kicker" style="margin:0;">5 DEĞER ÖNERİSİ · 3×3 FİYAT × FAYDA MATRİSİ</span>
+                <span class="badge badge-pine" style="font-size:9.5px; padding:2px 7px;">Stanley: Daha Fazlasına Daha Fazla</span>
+              </div>
+              <div class="vp-matrix">
+                <div class="vp-corner">FAYDA ↓ / FİYAT →</div>
+                <div class="vp-col-h">Daha Pahalı</div>
+                <div class="vp-col-h">Aynı Fiyat</div>
+                <div class="vp-col-h">Daha Ucuz</div>
+
+                <div class="vp-row-h">Daha Çok</div>
+                <div class="vp-cell vp-stanley"><strong>★ Stanley / YETI</strong><span>Daha fazlasına daha fazla</span></div>
+                <div class="vp-cell vp-win"><strong>Owala iddiası</strong><span>Daha fazlasına aynı fiyat</span></div>
+                <div class="vp-cell vp-win"><strong>Zor sürdürülebilir</strong><span>Daha fazlasına daha az</span></div>
+
+                <div class="vp-row-h">Aynı</div>
+                <div class="vp-cell vp-lose">Değer kaybı</div>
+                <div class="vp-cell vp-mid">Eşdeğer teklif</div>
+                <div class="vp-cell vp-win"><strong>Thermos / Contigo</strong><span>Aynısına daha az</span></div>
+
+                <div class="vp-row-h">Daha Az</div>
+                <div class="vp-cell vp-lose">Değer kaybı</div>
+                <div class="vp-cell vp-lose">Değer kaybı</div>
+                <div class="vp-cell vp-win"><strong>Decathlon / Giriş</strong><span>Daha azına çok daha az</span></div>
+              </div>
+              <p style="font-size:11px; line-height:1.35;"><strong>⚠ Risk Koşulları:</strong> Enflasyonda fiyat hassasiyeti, B2B fiyat odaklı ihaleler ve Owala’nın <em>“daha fazlasına aynı fiyat”</em> baskısı + sahte ürünler bu konumu aşındırır.</p>
             </div>
           </div>
 
@@ -1457,7 +1634,7 @@
                   <li><strong>Fast Company, Fortune, Forbes &amp; Modern Retail (2024–2026):</strong> Stanley ciro büyümesi ($73M→$800M+), Terence Reilly → Matt Navarro liderlik geçişi, kurşun lehim davaları ve Owala/YETI rekabeti.</li>
                   <li><strong>PR Newswire (Kasım 2024):</strong> Lionel Messi × Stanley 1913 iş birliği ve Quencher ProTour Flip Straw lansmanı.</li>
                   <li><strong>Rakip Resmi Beyanları:</strong> YETI (SEC Filings), Hydro Flask &amp; Thermos resmi misyon belgeleri.</li>
-                  <li><strong>Türkiye Pazarı:</strong> Kutupayısı resmi distribütör garanti/QR sistemi (kutupayisi.com), Boyner, Beymen &amp; Şikayetvar kayıtları.</li>
+                  <li><strong>Türkiye Pazarı &amp; Makro Veriler (Aralık 2026):</strong> Kutupayısı garanti/QR sistemi, Boyner, Beymen, Akakçe, Cimri &amp; Şikayetvar fiyat/yorum taraması; TÜİK Kasım 2026 TÜFE (%30,08) ve 31 Aralık 2025 AB dışı ilave gümrük vergisi kararı.</li>
                 </ul>
               </div>
             </div>
@@ -1473,7 +1650,7 @@
               <div class="card card-glass" style="padding:14px 16px;">
                 <div class="card-kicker">SUNUM BİLGİSİ</div>
                 <div class="card-title" style="color:#fff; margin-top:2px;">STANLEY 1913 · Pazarlama Analizi</div>
-                <p style="margin-top:3px;">${M.course || 'MBA · Pazarlama İlkeleri'} · ${M.date || 'Aralık 2026'}</p>
+                <p style="margin-top:3px;">${M.course || 'MBA 668 – Pazarlama İlkeleri · Prof. Dr. Leyla Özer'}<br/>${M.university || 'Hacettepe Üniversitesi'} · ${M.date || 'Aralık 2026'}</p>
                 <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
                   <button class="badge badge-copper" data-jump="1">↺ Başa Dön</button>
                   <button class="badge badge-glass" onclick="document.getElementById('gridToggleBtn').click()">▤ Tüm Slaytlar (G)</button>
