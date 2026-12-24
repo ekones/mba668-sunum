@@ -13,18 +13,18 @@ window.DECK_META = {
 window.SPEAKER_NOTES = {
   1: {
     talk: 'Sunuma doğrudan seçili ürünümüzle girin: 113 yıllık Stanley 1913 mirasının sızdırmaz spor ve aktif şehir giriş kapısı olan IceFlow™ Flip Straw (0,89 L / 30 oz) — 12 saat soğuk, 48 saat buz, ~600 g, %90 geri dönüştürülmüş çelik.',
-    qa: 'Ürün seçim gerekçesi: Quencher H2.0’daki sızdırma sorununu baştan çözen, daha erişilebilir (~2.900–3.350 TL) ama yalnızca soğuk içecek kısıtı ve Owala FreeSip rekabeti nedeniyle stratejik gerilimleri çok net gösteren bir ürün.'
+    qa: 'Ürün seçim gerekçesi: Quencher H2.0’daki sızdırma sorununu baştan çözen, daha erişilebilir (~2.900–3.499 TL; tr.stanley1913.com: 3.329–3.499 TL) ama yalnızca soğuk içecek kısıtı ve Owala FreeSip rekabeti nedeniyle stratejik gerilimleri çok net gösteren bir ürün.'
   },
   2: {
     talk: '12 modüllük akış Kotler & Armstrong (Bölüm 1–7) ve stratejik büyüme literatürünün tamamını IceFlow Flip Straw (0,89 L) odağında izler. Herhangi bir modüle tıklayarak doğrudan geçilebilir.',
     qa: 'Gezinme ipucu: G tuşuyla 34 slaydın tamamını ızgara görünümünde açıp doğrudan ilgili başlığa dönebilirsiniz.'
   },
   3: {
-    talk: 'Solda 1913→2026 çatı marka hikâyesini kısaca özetleyin; sağda 4 ürün ailesi içindeki TR fiyat merdiveninde IceFlow Flip Straw’un (~2.900–3.350 TL) neden seçildiğini ve sıcak içecekte neden Classic’ten ayrıldığını vurgulayın.',
-    qa: 'Veri şeffaflığı: Ciro verileri sektör tahminlerine; TR fiyat aralıkları Aralık 2026 Kutupayısı, Boyner ve Akakçe taramasına dayanır.'
+    talk: 'Solda 1913→2026 çatı marka hikâyesini kısaca özetleyin; sağda 4 ürün ailesi içindeki TR fiyat merdiveninde IceFlow Flip Straw’un (~2.900–3.499 TL) neden seçildiğini ve sıcak içecekte neden Classic’ten ayrıldığını vurgulayın.',
+    qa: 'Veri şeffaflığı: Ciro verileri sektör tahminlerine; TR fiyat aralıkları Aralık 2026 tr.stanley1913.com (operasyon: Kutupayısı), Boyner ve Akakçe taramasına dayanır.'
   },
   4: {
-    talk: 'Pazarlamacının ihtiyaç yaratmadığını, sporda/yolda soğuk su ihtiyacını sızdırmaz IceFlow isteğine ve ~2.900–3.350 TL ödeme gücüyle talebe dönüştürdüğünü anlatın. Müşteri ile Tüketici ayrımını net vurgulayın.',
+    talk: 'Pazarlamacının ihtiyaç yaratmadığını, sporda/yolda soğuk su ihtiyacını sızdırmaz IceFlow isteğine ve ~2.900–3.499 TL ödeme gücüyle talebe dönüştürdüğünü anlatın. Müşteri ile Tüketici ayrımını net vurgulayın.',
     qa: 'Pazarlama miyopisi: Stanley yalnızca “sıcak kamp termosu” darlığında kalsaydı günlük spor ve soğuk hidrasyon pazarını kaçıracaktı.'
   },
   5: {
@@ -44,7 +44,7 @@ window.SPEAKER_NOTES = {
     qa: 'Kriz & TR ayrımı: 2,6M geri çağırma IceFlow’u kapsamasa da çatı marka güvenini etkiledi; ayrıca Stanley Club ABD/küresel D2C’de olup TR’de henüz yok.'
   },
   9: {
-    talk: '4 sadakat grubunu IceFlow profilleriyle eşleştirin: Gerçek Dost (IceFlow + QR kayıt + kışın Classic alan), Kelebek (indirimde IceFlow alıp ertesi sezon Owala’ya geçen), Midye/Salyangoz (tek indirimli IceFlow ile sürekli ücretsiz pipet/servis isteyen), Yabancı (sahte/en ucuz arayan).',
+    talk: '4 sadakat grubunu IceFlow profilleriyle eşleştirin: Gerçek Dost (tr.stanley1913.com’dan IceFlow alıp kışın Classic ekleyen), Kelebek (indirimde IceFlow alıp ertesi sezon Owala’ya geçen), Midye/Salyangoz (tek indirimli IceFlow ile sürekli ücretsiz pipet/servis isteyen), Yabancı (sahte/en ucuz arayan).',
     qa: 'Kelebekler stratejisi: Kitap s. 24’e göre kelebekleri sadık müşteriye dönüştürmek nadiren başarılı olur; kaldıkları kısa sürede tam kârla satıp uzun vadeli sadakat yatırımı yapılmamalıdır.'
   },
   10: {
@@ -76,7 +76,7 @@ window.SPEAKER_NOTES = {
     qa: 'Proaktif hamle: Şikâyet beklemeden bağımsız kurşunsuz sertifika, dinamik QR doğrulama ve Boyner/spor salonu ters çevirme deneme standları kurmak.'
   },
   17: {
-    talk: 'IceFlow PBS’sinde 3 bilgi kaynağını (Kutupayısı IceFlow QR & 0,89 L/0,65 L devir verisi, Owala fiyat/yorum istihbaratı, pazarlama araştırması) ve Trendyol/Hepsiburada QR kayıtsız pazaryeri veri kör noktasını anlatın.',
+    talk: 'IceFlow PBS’sinde 3 bilgi kaynağını (tr.stanley1913.com D2C satış & fatura bazlı servis verisi, Owala fiyat/yorum istihbaratı, pazarlama araştırması) ve ürün kaydı gerekmediği için oluşan Trendyol/Boyner pazaryeri veri kör noktasını anlatın.',
     qa: 'Metodoloji notu: Web sitesindeki iletişim veya garanti formu içsel veri kanalıdır; yapılandırılmış pazarlama araştırması yerine geçmez.'
   },
   18: {
@@ -88,7 +88,7 @@ window.SPEAKER_NOTES = {
     qa: 'Model mantığı: Aynı reklamı gören iki tüketiciden birinin IceFlow, diğerinin Classic veya Owala seçmesi orta sütundaki alıcı özelliklerinden kaynaklanır.'
   },
   20: {
-    talk: 'Kültür (sıcak çay sınırı vs pilates/soğuk su yükselişi), Alt Kültür (Ege/Akdeniz uzun yaz → 48 sa buzlu IceFlow), Sosyal Sınıf (~2.900–3.350 TL + 6 taksit) ve Sosyal faktörleri (spor salonu referans grubu, fitness fenomenleri) aktarın.',
+    talk: 'Kültür (sıcak çay sınırı vs pilates/soğuk su yükselişi), Alt Kültür (Ege/Akdeniz uzun yaz → 48 sa buzlu IceFlow), Sosyal Sınıf (~2.900–3.499 TL + 6 taksit) ve Sosyal faktörleri (spor salonu referans grubu, fitness fenomenleri) aktarın.',
     qa: 'Sınıflandırma titizliği: Yaş ve meslek temelli gruplar alt kültür değil kişisel faktörler kapsamında değerlendirilir.'
   },
   21: {
@@ -100,28 +100,28 @@ window.SPEAKER_NOTES = {
     qa: 'Tutum ilkesi: Tutumların değiştirilmesi zordur; IceFlow sıcak içecek vaadi vermek yerine soğuk/sızdırmaz spor uzmanlığını somut deneme ve QR kanıtıyla pekiştirmelidir.'
   },
   23: {
-    talk: 'İlk IceFlow 0,89 L alımının ~2.900–3.350 TL fiyat, sızdırmazlık/soğuk-only farkı ve Owala/Hydro Flask kıyası nedeniyle Karmaşık Satın Alma olduğunu; diğer 3 türün neden ana tür olmadığını açıklayın.',
+    talk: 'İlk IceFlow 0,89 L alımının ~2.900–3.499 TL fiyat, sızdırmazlık/soğuk-only farkı ve Owala/Hydro Flask kıyası nedeniyle Karmaşık Satın Alma olduğunu; diğer 3 türün neden ana tür olmadığını açıklayın.',
     qa: 'Dinamik geçiş: İlk alımda Karmaşık olan davranış, memnuniyet pekiştikten sonra 2. renk veya 0,65 L ek alımda Çeşit Arayan’a evrilebilir.'
   },
   24: {
-    talk: 'Selin’in IceFlow 0,89 L satın alma yolculuğunu 5 aşamada tıklayarak ilerleyin: 2. aşamada 4 bilgi kaynağı (mağazada pipet sertliği denemesi = deneyimsel), 4. aşamada arkadaş uyarısı (“sıcak konmuyor, yetkili satıcıdan al”), 5. aşamada QR & bakım rehberiyle uyumsuzluk azaltma.',
-    qa: 'Kritik an: 5. aşamada ilk gün pipet sertliği veya sahte kuşkusu yaşayan kullanıcıya QR onayı ve doğru kullanım rehberi ulaşmazsa olumsuz Şikayetvar yorumu doğar.'
+    talk: 'Selin’in IceFlow 0,89 L satın alma yolculuğunu 5 aşamada tıklayarak ilerleyin: 2. aşamada 4 bilgi kaynağı (mağazada pipet sertliği denemesi = deneyimsel), 4. aşamada arkadaş uyarısı (“sıcak konmuyor, tr.stanley1913.com veya Boyner’den al”), 5. aşamada teknik servis & bakım rehberiyle uyumsuzluk azaltma.',
+    qa: 'Kritik an: 5. aşamada ilk gün pipet sertliği veya sahte kuşkusu yaşayan kullanıcıya resmî servis/doğrulama ve doğru kullanım rehberi ulaşmazsa olumsuz Şikayetvar yorumu doğar.'
   },
   25: {
     talk: 'Seçili ürünümüz IceFlow Flip Straw (0,89 L) üzerinden 5 benimseme aşamasını, Rogers eğrisini (%2,5 · %13,5 · %34 · %34 · %16), bugünkü konumu (TR’de Erken Benim. → Erken Çoğ.; IceFlow 2.0: Yenilikçi/Erken Benim.) ve 5 yayılım özelliğini (özellikle Denenebilirlik açığını!) vurgulayın.',
     qa: 'Uyumluluk notu: Spor ve araç rutinine tam uyumlu olmasına karşın sıcak çay/kahve kültürüne uyumsuzluğu benimseme hızını kışın frenler.'
   },
   26: {
-    talk: 'Endüstriyel pazarın 5 temel farkını, alttaki IceFlow Türetilmiş Talep Zincirini (tüketici IceFlow alır → bayi/spor zinciri sipariş verir → PMI → 18/8 çelik & flip pipet/conta talebi) ve kurumsal wellness B2B pazarlarını özetleyin.',
-    qa: 'Dalgalı talep: Nihai tüketici talebindeki küçük bir mevsimsel yavaşlama, üst tedarik zincirindeki çelik ve pipet siparişlerini daha sert dalgalandırır.'
+    talk: 'İlk cümlede net kararı verin: Seçili ürünümüz IceFlow Flip Straw (0,89 L) öncelikle bir B2C (tüketici) ürünüdür. Ardından B2B karşılığını (satıcı olarak bayiler ve kurumsal wellness alıcıları; alıcı PMI olarak 18/8 çelik & flip pipet türetilmiş talebi) ve 5 temel farkı özetleyin.',
+    qa: 'Türetilmiş talep: Tıpkı kurabiye üreticisinin ceviz talebi gibi, nihai tüketicinin IceFlow talebi PMI’ın 18/8 çelik ve flip pipet talebini doğurur.'
   },
   27: {
-    talk: '4 endüstriyel satın alma durumunu IceFlow örnekleriyle karşılaştırın: Düz Yeniden (Kutupayısı sezonluk stok), Değiştirilmiş (kolay açılır pipet/conta revizyonu), Yeni Görev (spor zincirinin ilk 3.000 logolu IceFlow siparişi), Sistem Satın Alma (IceFlow + lazer logo + yedek pipet + kutu + kargo).',
-    qa: 'B2B fırsatı: Kurumsal wellness programlarına anahtar teslim Sistem Satın Alma sunmak Stanley’yi rakiplerinden ayırır ve müşteriyi Düz Yeniden Alım döngüsüne bağlar.'
+    talk: '4 endüstriyel satın alma durumunu tek tutarlı satıcı senaryosu (kurumsal şirketin çalışan wellness için toplu logolu IceFlow alımı) üzerinden anlatın: Düz Yeniden (yıllık 500 adet rutin), Değiştirilmiş (%33 hafif IceFlow 2.0 + fiyat/vade pazarlığı), Yeni Görev (ilk kez 3.000 adet), Sistem Satın Alma (IceFlow + lazer logo + yedek pipet + kutu + kargo).',
+    qa: 'B2B fırsatı: Yeni Görev alımında anahtar teslim Sistem Satın Alma sunmak Stanley’yi fiyat rekabetinden ayırır ve müşteriyi Düz Yeniden Alım döngüsüne bağlar.'
   },
   28: {
-    talk: 'Satın alma merkezindeki 5 rolü (her rolün kilit sorusuyla) ve yeni nesil kolay açılır IceFlow flip-straw kapak tedarikçisi seçimi üzerinden 8 aşamalı süreci aktarın. Yeni görevde 8 adımın tamamının yaşandığını, düz yeniden alımda çoğunun atlandığını belirtin.',
-    qa: 'Erken giriş avantajı: Stanley B2B ekibi kurumsal wellness teklifinde 1.–2. aşamada numune IceFlow ile masada olursa 3. aşamadaki şartnameyi belirler.'
+    talk: 'Aynı kurumsal senaryoda (3.000 adet logolu IceFlow wellness alımı — Yeni Görev) Satın Alma Merkezindeki 5 rolü (çalışanlar, İK/sürdürülebilirlik, satın alma, CFO/Genel Müdür ve Kapı Bekçisi asistan) ve 8 aşamalı süreci tutarlı biçimde aktarın.',
+    qa: 'Erken giriş avantajı: Stanley B2B ekibi 1.–2. aşamada ücretsiz numune IceFlow ve lazer tasarım danışmanlığıyla masada olursa 3. aşamadaki teknik şartnameyi kendi kalite üstünlüğüne göre şekillendirir.'
   },
   29: {
     talk: '4 ana bölümleme değişkenini, 5 davranışsal alt boyutu ve IceFlow’un hedef profilini (18–38 yaş, büyükşehir/sıcak yaz, spor/hareket, çantada tam sızdırmazlık faydası) 5 kriter kanıtıyla sunun; en belirleyici değişkenin Davranışsal olduğunu vurgulayın.',
@@ -137,10 +137,10 @@ window.SPEAKER_NOTES = {
   },
   32: {
     talk: 'IceFlow’a özel konumlandırma ifadesini, 3 konumlandırma düzeyini, 3×3 Fiyat × Fayda Değer Önerisi Matrisini (IceFlow = Daha fazlasına daha fazla vs Owala FreeSip’in daha fazlasına aynı fiyat baskısı) ve s. 218 tek ana farklılaştırma aracını (ÜRÜN) vurgulayın.',
-    qa: 'Odaklanma ilkesi: 5 araç arasından ana farklılaştırma aracı ÜRÜN’dür (entegre sızdırmaz flip-straw, katlanır sap, 48 sa buz, IceFlow 2.0 hafifliği); Hizmet (garanti/QR) ve İmaj (113 yıl miras) bunu destekler.'
+    qa: 'Odaklanma ilkesi: 5 araç arasından ana farklılaştırma aracı ÜRÜN’dür (entegre sızdırmaz flip-straw, katlanır sap, 48 sa buz, IceFlow 2.0 hafifliği); Hizmet (garanti/tr.stanley1913.com servis) ve İmaj (113 yıl miras) bunu destekler.'
   },
   33: {
-    talk: 'Analizden çıkan 4 somut IceFlow aksiyonunu [Bulgu → Aksiyon → Kavram → KPI/ROMI] zinciriyle özetleyin: (1) Kurşunsuz sertifika + QR kalkanı, (2) Boyner/spor salonu deneme standı + IceFlow 2.0, (3) Kış mevsimselliğine sıcak termos çapraz satışı + TR Take Back, (4) QR ile ücretsiz yedek pipet + Kurumsal Wellness B2B.',
+    talk: 'Analizden çıkan 4 somut IceFlow aksiyonunu [Bulgu → Aksiyon → Kavram → KPI/ROMI] zinciriyle özetleyin: (1) Kurşunsuz sertifika + yeni dinamik QR doğrulama, (2) Boyner/spor salonu deneme standı + IceFlow 2.0, (3) Kış mevsimselliğine sıcak termos çapraz satışı + TR Take Back, (4) İsteğe bağlı QR kaydına ücretsiz yedek pipet + Kurumsal Wellness B2B.',
     qa: 'Ölçüm yaklaşımı: Şirket içi finansal veri olmadan kesin yüzde hedefi uydurulmamış; her aksiyon için ölçülebilir KPI ve ROMI metrikleri tanımlanmıştır.'
   },
   34: {

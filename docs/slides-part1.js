@@ -61,7 +61,7 @@
             <img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw 0,89 L Sızdırmaz Pipetli Termos Bardak" />
             <div class="cover-visual-caption">
               <span><strong>IceFlow™ Flip Straw</strong> · Sızdırmaz Pipet · Katlanır Sap</span>
-              <span class="mono" style="color:#f3c485;">~2.900–3.350 TL</span>
+              <span class="mono" style="color:#f3c485;">~2.900–3.499 TL</span>
             </div>
           </div>
         </div>
@@ -107,7 +107,7 @@
           </button>
           <button class="roadmap-card" data-jump="8">
             <div class="roadmap-num">04</div>
-            <div><div class="roadmap-title">CRM &amp; Sadakat Grupları</div><div class="roadmap-desc">IceFlow algılanan değeri, TR şikâyetleri, Kutupayısı QR ve 4 sadakat grubu</div></div>
+            <div><div class="roadmap-title">CRM &amp; Sadakat Grupları</div><div class="roadmap-desc">IceFlow algılanan değeri, TR şikâyetleri, tr.stanley1913.com garanti ve 4 sadakat grubu</div></div>
             <div class="roadmap-meta"><span>Slayt 08–09</span><span>→</span></div>
           </button>
           <button class="roadmap-card" data-jump="10">
@@ -171,7 +171,7 @@
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">Çatı Şirket: PMI Worldwide (HAVI)</span>
-            <span class="badge badge-copper">TR Distribütörü: Kutupayısı</span>
+            <span class="badge badge-copper">TR Resmî Mağaza: tr.stanley1913.com</span>
           </div>
         </div>
 
@@ -257,7 +257,7 @@
                   <div class="prod-gallery-info">
                     <div class="prod-gallery-name">IceFlow Flip Straw (0,89 L)</div>
                     <div class="prod-gallery-role">12 sa Soğuk · 48 sa Buz · Sızdırmaz</div>
-                    <div class="prod-price-pill">~2.900–3.350 TL</div>
+                    <div class="prod-price-pill">~2.900–3.499 TL</div>
                   </div>
                 </div>
                 <div class="prod-gallery-tile">
@@ -293,7 +293,7 @@
         </div>
 
         <div class="slide-foot">
-          <span>Not: Ciro verileri Fast Company, Fortune &amp; Modern Retail tahminleri; TR fiyatları Kutupayısı, Boyner &amp; Akakçe (Aralık 2026) taramasıdır.</span>
+          <span>Not: Ciro verileri sektör tahminleri; TR fiyatları tr.stanley1913.com (3.329–3.499 TL; operasyon: Kutupayısı), Boyner &amp; Akakçe (Aralık 2026) taramasıdır.</span>
           <span>Bölüm 01 · Tarihçe</span>
         </div>
       `
@@ -348,7 +348,7 @@
               <p>Satın alma gücü ve ödeme istekliliği birleştiğinde istek <strong>talebe</strong> dönüşür.</p>
               <div class="card card-copper p-12 mt-4">
                 <div class="card-kicker">ICEFLOW &amp; ENFLASYON YORUMU</div>
-                <p>Türkiye’de yetkili satıcıda <strong>~2.900–3.350 TL</strong> bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Quencher’dan (~3.500–4.100 TL) daha erişilebilir</strong> olsa da enflasyonda ödeme gücü daraldıkça talep sahte ilanlara kayabilir.</p>
+                <p>Türkiye’de yetkili satıcıda <strong>~2.900–3.499 TL</strong> bandını ödeyebilen/taksitlendirebilen alıcı talebi oluşturur. <strong>Quencher’dan (~3.500–4.100 TL) daha erişilebilir</strong> olsa da enflasyonda ödeme gücü daraldıkça talep sahte ilanlara kayabilir.</p>
               </div>
             </div>
           </div>
@@ -372,7 +372,7 @@
             <div class="card">
               <div class="card-kicker">PAZAR SUNUMU &amp; PAZARLAMA MİYOPİSİ</div>
               <ul class="clean-list mt-4">
-                <li><strong>Pazar Sunumu (Ürün + Hizmet + Deneyim):</strong> IceFlow yalnızca çelik bir matara değil; <em>çantada sıfır sızıntı güveni, ömür boyu garanti, Kutupayısı QR güvencesi ve aktif sağlıklı yaşam deneyimi</em> sunar.</li>
+                <li><strong>Pazar Sunumu (Ürün + Hizmet + Deneyim):</strong> IceFlow yalnızca çelik bir matara değil; <em>çantada sıfır sızıntı güveni, Built for Life® ömür boyu garanti, tr.stanley1913.com teknik servis güvencesi ve aktif sağlıklı yaşam deneyimi</em> sunar.</li>
                 <li><strong>Pazarlama Miyopisi (Miyopluk):</strong> Yalnızca “klasik sıcak kamp termosu üretiyoruz” darlığında kalsaydı spor ve günlük soğuk su pazarını kaçıracaktı. <em>“Hareket hâlinde zahmetsiz soğuk hidrasyon”</em> faydasıyla miyopiyi aştı.</li>
               </ul>
             </div>
@@ -693,7 +693,7 @@
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">Tatmin = Performans ≥ Beklenti</span>
-            <span class="badge badge-copper">Kutupayısı QR Garanti</span>
+            <span class="badge badge-copper">tr.stanley1913.com · Fatura Bazlı Garanti</span>
           </div>
         </div>
 
@@ -703,7 +703,7 @@
               <div class="card-kicker">ALGILANAN MÜŞTERİ DEĞERİ &amp; TATMİN</div>
               <div class="card-title" style="color:#fff;">Algılanan Değer = Algılanan Faydalar − Algılanan Maliyetler</div>
               <p><strong>IceFlow Faydaları:</strong> 12 sa soğuk / 48 sa buz, çantada sıfır sızıntı, katlanır sap, bulaşık makinesi uyumu, ömür boyu garanti.<br/>
-                 <strong>Maliyetler:</strong> Fiyat (~2.900–3.350 TL), ~600 g ağırlık, sıcak içecekte kullanılamama, sahte ürün araştırma zahmeti.</p>
+                 <strong>Maliyetler:</strong> Fiyat (~2.900–3.499 TL), ~600 g ağırlık, sıcak içecekte kullanılamama, sahte ürün araştırma zahmeti.</p>
               <div style="background:rgba(255,255,255,0.09); padding:10px 12px; border-radius:10px; margin-top:4px;">
                 <strong style="color:#f3c485; font-size:12.5px;">Marka Delight’ı &amp; IceFlow Beklentisi:</strong>
                 <p style="margin-top:2px;">2023 yanan araba olayındaki CEO yanıtı çatı marka güvenini zirveye taşırken; IceFlow’da tatminin belirleyicisi <strong>çantada sıfır damlama + yazın 48 saat buz</strong> performansının tutmasıdır.</p>
@@ -713,9 +713,9 @@
             <div class="card">
               <div class="card-kicker">BAĞLILIK KURMA ARAÇLARI (3 BOYUT)</div>
               <ul class="clean-list mt-4">
-                <li><strong>Finansal Faydalar:</strong> <em>Stanley Club</em> sadakat puanı ve erken drop erişimi <strong>(ABD/küresel D2C)</strong>; Türkiye’de resmî sadakat kulübü henüz yok — dönemsel bayi/taksit kampanyaları öne çıkar.</li>
+                <li><strong>Finansal Faydalar:</strong> <em>Stanley Club</em> sadakat puanı ve erken drop erişimi <strong>(ABD/küresel D2C)</strong>; <code>tr.stanley1913.com</code>’da resmî sadakat kulübü henüz yok — dönemsel bayi/taksit kampanyaları öne çıkar.</li>
                 <li><strong>Sosyal Faydalar:</strong> <em>#WaterTok</em> topluluğu, tüketici kaynaklı pazarlama (UGC) videoları ve Messi / Olivia Rodrigo ortak kültür bağı.</li>
-                <li><strong>Yapısal Bağlar:</strong> <em>Built for Life®</em> ömür boyu garanti, ücretsiz yedek parça desteği ve Türkiye’de <strong>Kutupayısı barkod/QR garanti kayıt sistemi</strong>.</li>
+                <li><strong>Yapısal Bağlar:</strong> <em>Built for Life®</em> ömür boyu garanti, yedek parça desteği ve Türkiye’de <strong>tr.stanley1913.com fatura bazlı otomatik garanti &amp; teknik servis portalı</strong> (<code>0850 723 1913</code>).</li>
               </ul>
             </div>
           </div>
@@ -727,7 +727,7 @@
                 <thead><tr><th>Düzey</th><th>Stanley Uygulaması</th></tr></thead>
                 <tbody>
                   <tr><td><strong>Temel</strong></td><td>Pazaryerinden tek seferlik, takipsiz standart satın alma.</td></tr>
-                  <tr><td><strong>Tepkisel</strong></td><td>Kutupayısı / Stanley destek hattı &amp; Şikayetvar şikâyet telafisi.</td></tr>
+                  <tr><td><strong>Tepkisel</strong></td><td><code>tr.stanley1913.com</code> destek hattı (0850 723 1913) &amp; Şikayetvar şikâyet telafisi.</td></tr>
                   <tr><td><strong>Sorumlu</strong></td><td>D2C satış sonrası memnuniyet &amp; ürün değerlendirme e-postaları.</td></tr>
                   <tr><td><strong>Proaktif</strong></td><td>Yeni renk lansmanları, bakım/temizlik ve aksesuar önerileri.</td></tr>
                   <tr><td><strong>Ortaklık</strong></td><td>Starbucks, Target, REI ve büyük kurumsal B2B müşterilerle ortak tasarım.</td></tr>
@@ -741,7 +741,7 @@
               <p>Aralık 2024’teki 2,6M Switchback/Trigger Action kapak geri çağırması <strong>IceFlow’u kapsamasa da</strong> çatı marka güvenini etkiledi; ücretsiz yedek kapak hamlesi kriz CRM’i örneğidir.</p>
               <ul class="clean-list mt-4">
                 <li><strong>IceFlow TR Şikâyetleri:</strong> İlk kullanımda <em>pipet açma sertliği, kapak vakum yapması</em>, pazaryerinde sahte IceFlow ve düşme/ezilmenin garanti dışı kalması.</li>
-                <li><strong>Türkiye CRM Kanalı:</strong> <em>Kutupayısı</em> QR/fatura kaydı + garanti portalı; gelişim alanı: QR kayıtlı IceFlow sahibine yedek pipet &amp; bakım rehberi sunmak.</li>
+                <li><strong>Türkiye CRM Kanalı:</strong> <code>tr.stanley1913.com</code>’da ek ürün/QR kaydı gerekmeden fatura ile garanti sunuluyor; <strong>gelişim alanı:</strong> isteğe bağlı QR kaydı açıp yedek pipet &amp; bakım rehberi sunmak.</li>
               </ul>
             </div>
           </div>
@@ -798,8 +798,8 @@
                   <div class="card-title">🤝 Gerçek Dostlar (Gerçek Arkadaşlar)</div>
                   <span class="badge badge-pine">Yüksek Kâr · Uzun Sadakat</span>
                 </div>
-                <p><strong>Kim?</strong> <strong>IceFlow</strong> ile markaya girip Kutupayısı QR kaydı yapan, kışın Classic/AeroLight ve aksesuar ekleyen marka savunucuları ile düzenli kurumsal B2B alıcılar.</p>
-                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> QR kayıtlı müşteriye kışlık sıcak termos çapraz satışı, IceFlow 2.0 erken erişimi ve kişiselleştirme sun.</p>
+                <p><strong>Kim?</strong> <strong>IceFlow</strong> ile <code>tr.stanley1913.com</code>’dan markaya girip kışın Classic/AeroLight ve aksesuar ekleyen marka savunucuları ile düzenli kurumsal B2B alıcılar.</p>
+                <p><strong>Strateji:</strong> <strong>Sürekli ilişki yatırımı yap;</strong> kayıtlı D2C müşterisine kışlık sıcak termos çapraz satışı, IceFlow 2.0 erken erişimi ve kişiselleştirme sun.</p>
               </div>
 
               <div class="m-cell q-dog">
@@ -1320,7 +1320,7 @@
                   <div class="card-title mt-8">Tedarik, Dağıtım ve Sektörel Bütünleşme</div>
                   <ul class="clean-list mt-4" style="gap:7px;">
                     <li><strong>1. Geriye Doğru Dikey (Tedarik Denetimi):</strong> Çatı şirket <em>PMI Worldwide &amp; HAVI</em> gücüyle %90 geri dönüştürülmüş çelik tedarik ve kalite denetimi; Çin dışına alternatif fabrika önerisi.</li>
-                    <li><strong>2. İleriye Doğru Dikey (Dağıtım Denetimi):</strong> Aracı bağımlılığını azaltmak için <strong>stanley1913.com (D2C)</strong>, <em>Stanley Create</em> kişiselleştirme platformu ve pop-up mağazalar.</li>
+                    <li><strong>2. İleriye Doğru Dikey (Dağıtım Denetimi):</strong> Aracı bağımlılığını azaltmak için <strong>stanley1913.com / tr.stanley1913.com (D2C)</strong>, <em>Stanley Create</em> kişiselleştirme platformu ve pop-up mağazalar.</li>
                     <li><strong>3. Yatay Bütünleşme (Rakip/Tamamlayıcı):</strong> PMI çatısı altında <em>Aladdin</em> ve <em>Stanley</em>’nin birlikte yönetimi; tamamlayıcı outdoor markalarıyla stratejik ortaklık/satın alma seçenekleri.</li>
                   </ul>
                 </div>
@@ -1379,7 +1379,7 @@
             <div class="card">
               <div class="card-kicker">3 · PAZARLAMA ARACILARI</div>
               <div class="card-title">Distribütör, Perakende &amp; Lojistik</div>
-              <p>Küreselde Target, REI, Starbucks; Türkiye’de <strong>Kutupayısı</strong>, Boyner, Beymen, D&amp;R, e-ticaret pazaryerleri, denizyolu lojistiği ve taksit sağlayan bankalar.</p>
+              <p>Küreselde Target, REI, Starbucks; Türkiye’de <strong>tr.stanley1913.com</strong> (yetkili distribütör &amp; servis operatörü: <em>Kutupayısı</em>), Boyner, Beymen, D&amp;R, e-ticaret pazaryerleri, denizyolu lojistiği ve taksit sağlayan bankalar.</p>
             </div>
 
             <div class="card card-pine">
@@ -1447,7 +1447,7 @@
                 <span class="badge badge-rose">TEHDİT</span>
               </div>
               <div class="card-title">Enflasyon, Döviz Kuru &amp; Alım Gücü</div>
-              <p><strong>TÜİK yıllık enflasyonu %30,08 (Kasım 2026)</strong> ve kur baskısı IceFlow’u <strong>~2.900–3.350 TL</strong> bandında tutuyor; Quencher’dan uygun olsa da alım gücü daralan tüketici 6 taksit bekliyor veya sahte ürüne kayıyor.</p>
+              <p><strong>TÜİK yıllık enflasyonu %30,08 (Kasım 2026)</strong> ve kur baskısı IceFlow’u <strong>~2.900–3.499 TL</strong> bandında tutuyor; Quencher’dan uygun olsa da alım gücü daralan tüketici 6 taksit bekliyor veya sahte ürüne kayıyor.</p>
             </div>
 
             <div class="card">
@@ -1522,8 +1522,8 @@
               <ul class="clean-list mt-4">
                 <li><strong>Entegre sızdırmaz flip-straw</strong>, katlanır sap, bardaklık uyumu ve bulaşık makinesi kolaylığı.</li>
                 <li><strong>12 sa soğuk / 48 sa buz</strong> performansı, %90 geri dönüştürülmüş çelik ve <em>Built for Life®</em> garanti.</li>
-                <li>Quencher’a göre daha erişilebilir yetkili TR giriş fiyatı (<strong>~2.900–3.350 TL</strong>).</li>
-                <li>113 yıllık Stanley marka prestiji ve Türkiye’de güvenilir <strong>Kutupayısı</strong> yetkili distribütörlüğü.</li>
+                <li>Quencher’a göre daha erişilebilir yetkili TR giriş fiyatı (<strong>~2.900–3.499 TL</strong>).</li>
+                <li>113 yıllık Stanley marka prestiji ve Türkiye’de resmî <strong>tr.stanley1913.com</strong> D2C mağaza &amp; servis ağı.</li>
               </ul>
             </div>
 
@@ -1575,7 +1575,7 @@
               <p><strong>W + O Stratejisi:</strong> ~600 g ağırlık ve düşük bilinirlik zayıflığını (W) aşmak için spor salonları ve Boyner’de <em>IceFlow 2.0 AeroLight</em> (%33 hafif) deneme standları ve 6 taksitli paketler (O) devreye alınmalıdır.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-st">
-              <p><strong>S + T Stratejisi:</strong> Owala FreeSip ve sahte ürün tehdidine (T) karşı 113 yıllık marka güvencesi, 48 sa buz kanıtı ve Kutupayısı QR yetkili garanti (S) <em>“tek seferlik değil ömürlük yatırım”</em> mesajıyla savunulmalıdır.</p>
+              <p><strong>S + T Stratejisi:</strong> Owala FreeSip ve sahte ürün tehdidine (T) karşı 113 yıllık marka güvencesi, 48 sa buz kanıtı ve <code>tr.stanley1913.com</code> resmî garantisi (S) <em>“tek seferlik değil ömürlük yatırım”</em> mesajıyla savunulmalıdır.</p>
             </div>
             <div class="tab-panel mt-4" data-tab-panel="sw-wt">
               <p><strong>W + T Stratejisi:</strong> Soğuk-only mevsimselliği, pipet sertliği ve kurşun algısı (W) + Owala/kış daralması tehdidine (T) karşı: kolay açılır kapak, bağımsız kurşunsuz sertifika ve kışın sıcak termos (AeroLight/Classic) çapraz satışı uygulanmalıdır.</p>

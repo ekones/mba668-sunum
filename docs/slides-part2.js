@@ -36,7 +36,7 @@
             <div class="step-card">
               <span class="step-num">2</span>
               <div class="fw-700" style="font-size:12.5px;">İçsel Veriler</div>
-              <p style="font-size:11.2px;">stanley1913.com D2C satışları, garanti/kapak değişim talepleri, Kutupayısı QR kayıtları.</p>
+              <p style="font-size:11.2px;"><code>tr.stanley1913.com</code> D2C satışları, teknik servis ve garanti/kapak değişim talepleri.</p>
             </div>
             <div class="step-card">
               <span class="step-num">3</span>
@@ -61,8 +61,8 @@
               <div class="card-title">Şirket İçi Dijital Ayak İzi</div>
               <ul class="clean-list mt-4">
                 <li><strong>Satış &amp; Stok:</strong> IceFlow renk ve hacim devir hızı (<strong>0,89 L / 30 oz</strong> vs 0,65 L; yaz–kış mevsimselliği).</li>
-                <li><strong>Garanti &amp; Servis:</strong> Kutupayısı <em>IceFlow QR aktivasyonları</em>, yedek pipet/conta talepleri ve iade nedenleri.</li>
-                <li><strong>Sadakat:</strong> <em>Stanley Club (ABD/küresel D2C)</em> tekrar alım sıklığı; Türkiye’de resmî sadakat kulübü henüz yok.</li>
+                <li><strong>Garanti &amp; Servis:</strong> <code>tr.stanley1913.com</code> teknik servis başvuruları (fatura bazlı), yedek pipet/conta talepleri ve iade nedenleri.</li>
+                <li><strong>Sadakat:</strong> <em>Stanley Club (ABD/küresel D2C)</em> tekrar alım sıklığı; <code>tr.stanley1913.com</code>’da resmî sadakat kulübü henüz yok.</li>
               </ul>
             </div>
 
@@ -80,7 +80,7 @@
               <div class="card-kicker">YÖNTEM UYARISI &amp; TR VERİ KÖR NOKTASI</div>
               <div class="card-title">İletişim Formu ≠ Anket · Pazaryeri Kör Noktası</div>
               <p><strong>1. Metodoloji:</strong> Web sitesindeki <em>“Bize Ulaşın”</em> veya garanti formu yalnızca <strong>içsel veri kanalıdır</strong>; yapılandırılmış araştırma yerine geçmez.</p>
-              <p class="mt-4"><strong>2. Türkiye Kör Noktası:</strong> Trendyol/Hepsiburada’dan alan tüketici <em>Kutupayısı QR kaydı</em> yapmazsa içsel veri tabanına girmez; bu durum Türkiye CRM’i için kör nokta yaratır.</p>
+              <p class="mt-4"><strong>2. Türkiye Kör Noktası:</strong> <code>tr.stanley1913.com</code>’da garanti fatura ile otomatik işlediği ve ürün/QR kaydı bulunmadığı için Trendyol/Boyner alıcıları D2C/CRM veritabanına girmez.</p>
             </div>
           </div>
         </div>
@@ -134,11 +134,11 @@
                   </div>
                   <div style="background:rgba(255,255,255,0.08); padding:9px 12px; border-radius:10px;">
                     <strong style="color:#f3c485; font-size:12.5px;">2. Tanımlayıcı Araştırma (Sayısal Ölçer):</strong>
-                    <p style="margin-top:2px;">Büyükşehirlerde n=600 aktif tüketiciye <strong>yapılandırılmış anket</strong> → 2.900–3.350 TL fiyat eşiği, soğuk-only bariyer ağırlığı, IceFlow vs Owala tercih oranı ve marka bilinirliği ölçülür.</p>
+                    <p style="margin-top:2px;">Büyükşehirlerde n=600 aktif tüketiciye <strong>yapılandırılmış anket</strong> → 2.900–3.499 TL fiyat eşiği, soğuk-only bariyer ağırlığı, IceFlow vs Owala tercih oranı ve marka bilinirliği ölçülür.</p>
                   </div>
                   <div style="background:rgba(255,255,255,0.08); padding:9px 12px; border-radius:10px;">
                     <strong style="color:#f3c485; font-size:12.5px;">3. Nedensel Araştırma (Neden–Sonuç Test Eder):</strong>
-                    <p style="margin-top:2px;">İki benzer Boyner/spor mağazasında <strong>kontrollü A/B deneyi</strong> → “Ters Çevir &amp; Flip Pipeti Dene” deneyim standı + Kutupayısı QR doğrulama etiketi IceFlow dönüşüm oranını artırıyor mu?</p>
+                    <p style="margin-top:2px;">İki benzer Boyner/spor mağazasında <strong>kontrollü A/B deneyi</strong> → “Ters Çevir &amp; Flip Pipeti Dene” standı + önerilen <code>tr.stanley1913.com</code> QR doğrulama etiketi IceFlow dönüşümünü artırıyor mu?</p>
                   </div>
                 </div>
               </div>
@@ -166,7 +166,7 @@
 
               <div class="card card-rose p-12 flex-1">
                 <div class="card-kicker" style="color:var(--rose-600);">VERİ ETİĞİ (KVKK) &amp; ÖRNEKLEM YANLILIĞI</div>
-                <p style="font-size:11.4px;"><strong>KVKK:</strong> Kutupayısı QR &amp; D2C verileri açık rıza ve veri minimizasyonuyla işlenir. <strong>Yanlılık uyarısı:</strong> Anketi yalnızca Stanley takipçilerine yapmak seçim yanlılığı yaratır; rakip kullanıcıları ve almayanlar da katılmalıdır.</p>
+                <p style="font-size:11.4px;"><strong>KVKK:</strong> <code>tr.stanley1913.com</code> D2C ve önerilen QR kayıt verileri açık rıza ve veri minimizasyonuyla işlenir. <strong>Yanlılık uyarısı:</strong> Anketi yalnızca Stanley takipçilerine yapmak seçim yanlılığı yaratır; rakip kullanıcıları ve almayanlar da katılmalıdır.</p>
               </div>
             </div>
           </div>
@@ -207,7 +207,7 @@
                 <ul class="clean-list mt-4">
                   <li><strong>Ürün:</strong> <strong>IceFlow Flip Straw 0,89 L</strong> (sızdırmaz pipet, katlanır sap, 48 sa buz, pastel renkler).</li>
                   <li><strong>Fiyat:</strong> <strong>~3.100 TL</strong> + 6 taksit imkânı.</li>
-                  <li><strong>Dağıtım:</strong> Boyner vitrini / Kutupayısı yetkili mağaza &amp; online.</li>
+                  <li><strong>Dağıtım:</strong> <code>tr.stanley1913.com</code> resmî online mağaza &amp; Boyner vitrini.</li>
                   <li><strong>Tutundurma:</strong> Fitness/pilates içerikleri, ters çevirme videoları, 1913 dayanıklılık hikâyesi.</li>
                 </ul>
               </div>
@@ -236,10 +236,10 @@
               <div class="card-title">Gözlemlenebilir Tercih &amp; İlişki</div>
               <ul class="clean-list mt-4">
                 <li><strong>Ürün &amp; Marka Seçimi:</strong> Owala FreeSip yerine <em>Stanley IceFlow Flip Straw 0,89 L</em> seçimi.</li>
-                <li><strong>Satıcı / Kanal Seçimi:</strong> Sahte IceFlow şüphesi nedeniyle yetkili <em>Boyner / Kutupayısı</em> tercihi.</li>
+                <li><strong>Satıcı / Kanal Seçimi:</strong> Sahte IceFlow şüphesi nedeniyle yetkili <em>tr.stanley1913.com / Boyner</em> tercihi.</li>
                 <li><strong>Satın Alma Zamanı:</strong> Spor salonuna başlama, yaz başlangıcı veya taksit kampanyası.</li>
                 <li><strong>Miktar:</strong> 1 adet IceFlow + yedek pipet / silikon taban koruyucu.</li>
-                <li><strong>Marka İlişkisi:</strong> Kutupayısı QR garanti kaydı, spor çevresine tavsiye ve kışın sıcak termos alımı.</li>
+                <li><strong>Marka İlişkisi:</strong> Fatura bazlı garanti güvencesi, spor çevresine tavsiye ve kışın sıcak termos alımı.</li>
               </ul>
             </div>
           </div>
@@ -288,7 +288,7 @@
                 </div>
                 <div class="card card-stone p-12">
                   <div class="fw-700" style="font-size:13.5px;">3. Sosyal Sınıf (Üst · Orta · Alt Ayrımı)</div>
-                  <p>Türkiye’de <strong>~2.900–3.350 TL</strong> bandıyla IceFlow ağırlıklı olarak <strong>Orta-Üst ve Üst sosyal sınıfa</strong> hitap eder; 6 taksitle orta sınıf genç profesyoneller ve öğrencilere de ulaşır.</p>
+                  <p>Türkiye’de <strong>~2.900–3.499 TL</strong> bandıyla IceFlow ağırlıklı olarak <strong>Orta-Üst ve Üst sosyal sınıfa</strong> hitap eder; 6 taksitle orta sınıf genç profesyoneller ve öğrencilere de ulaşır.</p>
                 </div>
               </div>
             </div>
@@ -491,7 +491,7 @@
                     <tr>
                       <td><em>“Pazaryerinde sahte / kurşun riski.”</em></td>
                       <td><span class="badge badge-rose" style="font-size:9.5px; padding:2px 6px;">Engelliyor ✕</span></td>
-                      <td><strong>Kutupayısı anlık QR</strong> doğrulama + bağımsız <strong>kurşunsuz sertifika</strong> yayımla.</td>
+                      <td><strong>tr.stanley1913.com anlık QR doğrulama</strong> (öneri) + bağımsız <strong>kurşunsuz sertifika</strong> yayımla.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -542,8 +542,8 @@
                   <div class="card-title">★ Karmaşık Satın Alma</div>
                   <span class="badge badge-dark">● ICEFLOW ANA TÜR ✓</span>
                 </div>
-                <p><strong>Yüksek İlgilenim + Markalar Arası Belirgin Fark:</strong> İlk <strong>IceFlow Flip Straw (0,89 L)</strong> alımı pahalı (~2.900–3.350 TL), seyrek alınır ve sağlık/sızdırmazlık riski taşır. Tüketici IceFlow, <strong>Owala FreeSip</strong>, Hydro Flask ve Quencher’ı <strong>48 sa buz, sızdırmazlık, soğuk-only sınırı, ağırlık ve orijinallik</strong> açısından araştırır.</p>
-                <p><strong>IceFlow’un Rolü:</strong> Mağazada flip pipet &amp; ters çevirme denemesi, net soğuk-only bilgilendirmesi ve Kutupayısı QR doğrulama sunmak.</p>
+                <p><strong>Yüksek İlgilenim + Markalar Arası Belirgin Fark:</strong> İlk <strong>IceFlow Flip Straw (0,89 L)</strong> alımı pahalı (~2.900–3.499 TL), seyrek alınır ve sağlık/sızdırmazlık riski taşır. Tüketici IceFlow, <strong>Owala FreeSip</strong>, Hydro Flask ve Quencher’ı <strong>48 sa buz, sızdırmazlık, soğuk-only sınırı, ağırlık ve orijinallik</strong> açısından araştırır.</p>
+                <p><strong>IceFlow’un Rolü:</strong> Mağazada flip pipet &amp; ters çevirme denemesi, net soğuk-only bilgilendirmesi ve <code>tr.stanley1913.com</code> resmî garanti/QR güvencesi sunmak.</p>
               </div>
 
               <div class="m-cell q-star">
@@ -650,7 +650,7 @@
               <div class="card-kicker">AŞAMA 2 · 4 BİLGİ KAYNAĞI (EKSİKSİZ)</div>
               <div class="grid-4 mt-8">
                 <div class="card card-stone p-12"><strong>1. Kişisel:</strong> Arkadaş, aile ve spor/kamp grubu tavsiyeleri.</div>
-                <div class="card card-stone p-12"><strong>2. Ticari:</strong> stanley1913.com, Kutupayısı, Boyner satış danışmanları ve reklamlar.</div>
+                <div class="card card-stone p-12"><strong>2. Ticari:</strong> tr.stanley1913.com, Boyner satış danışmanları ve dijital reklamlar.</div>
                 <div class="card card-stone p-12"><strong>3. Kamusal:</strong> YouTube 24 saat buz testleri, TikTok incelemeleri, Şikayetvar ve tüketici haberleri.</div>
                 <div class="card card-stone p-12"><strong>4. Deneyimsel:</strong> Boyner’de IceFlow’un ~600 g ağırlığını, katlanır sapını ve flip pipet sertliğini elle denemek.</div>
               </div>
@@ -659,13 +659,13 @@
             <div class="tab-panel" data-inspect-pane="d3">
               <div class="card-kicker">AŞAMA 3 · KARŞILAŞTIRMA KRİTERLERİ</div>
               <div class="card-title mt-4">IceFlow 0,89 L vs Owala FreeSip vs Hydro Flask vs Quencher vs Decathlon</div>
-              <p class="mt-4">Tüketici 5 temel kritere ağırlık verir: <strong>(1) Çantada tam sızdırmazlık, (2) 12 sa soğuk / 48 sa buz performansı (ve yalnızca soğuk kısıtının bilinci), (3) ~600 g ağırlık &amp; bardaklık uyumu, (4) Kutupayısı QR garanti &amp; orijinallik, (5) Fiyat (~3.100 TL) ve renk.</strong></p>
+              <p class="mt-4">Tüketici 5 temel kritere ağırlık verir: <strong>(1) Çantada tam sızdırmazlık, (2) 12 sa soğuk / 48 sa buz performansı (ve yalnızca soğuk kısıtının bilinci), (3) ~600 g ağırlık &amp; bardaklık uyumu, (4) tr.stanley1913.com resmî garanti &amp; orijinallik, (5) Fiyat (~2.900–3.499 TL) ve renk.</strong></p>
             </div>
 
             <div class="tab-panel" data-inspect-pane="d4">
               <div class="card-kicker">AŞAMA 4 · NİYETTEN KARARA GEÇİŞTEKİ 2 ARA FAKTÖR</div>
               <div class="grid-2 mt-8">
-                <div class="card card-copper p-12"><strong>Başkalarının Tutumu:</strong> Arkadaşın <em>“Sıcak çay/kahve konmuyor ama sporda hiç akıtmıyor”</em> veya <em>“Sahtesi çok, sadece Boyner/Kutupayısı’ndan al”</em> uyarısı kararı şekillendirir.</div>
+                <div class="card card-copper p-12"><strong>Başkalarının Tutumu:</strong> Arkadaşın <em>“Sıcak çay/kahve konmuyor ama sporda hiç akıtmıyor”</em> veya <em>“Sahtesi çok, sadece tr.stanley1913.com veya Boyner’den al”</em> uyarısı kararı şekillendirir.</div>
                 <div class="card card-rose p-12"><strong>Beklenmedik Durumsal Faktörler:</strong> İstenen rengin stokta bitmesi, pazaryerinde “sahte olabilir” şüphesi veya kredi kartı taksit/fiyat artışı satın almayı erteleyebilir.</div>
               </div>
             </div>
@@ -675,11 +675,11 @@
               <div class="grid-2 mt-8">
                 <div class="card card-pine p-12">
                   <strong style="color:#f3c485;">Tatmin &amp; Delight:</strong>
-                  <p>Performans ≥ beklenti ise memnuniyet doğar; tüketici QR garanti kaydını yapar, sosyal medyada paylaşır ve tekrar alır.</p>
+                  <p>Performans ≥ beklenti ise memnuniyet doğar; tüketici faturasını saklar, sosyal medyada paylaşır ve tekrar alır.</p>
                 </div>
                 <div class="card card-copper p-12">
                   <strong>Bilişsel Uyumsuzluğu Azaltma:</strong>
-                  <p>Alım sonrası <em>“Orijinal mi / pipeti neden sert?”</em> kaygısı; <strong>Kutupayısı anlık QR onayı, doğru açma/bakım rehberi ve <em>Built for Life®</em> üretim hatası garantisi</strong> ile giderilir.</p>
+                  <p>Alım sonrası <em>“Orijinal mi / pipeti neden sert?”</em> kaygısı; <strong>tr.stanley1913.com resmî teknik servis hattı, doğru açma/bakım rehberi ve <em>Built for Life®</em> garantisi</strong> (öneri: anlık QR onayı) ile giderilir.</p>
                 </div>
               </div>
             </div>
@@ -717,7 +717,7 @@
             <div class="step-card"><span class="step-num">2</span><div class="fw-700" style="font-size:12.5px;">İlgi</div><p style="font-size:11px;">“Çantada sızdırmayan + 48 sa buzlu Stanley” vaadi merak uyandırır.</p></div>
             <div class="step-card"><span class="step-num">3</span><div class="fw-700" style="font-size:12.5px;">Değerlendirme</div><p style="font-size:11px;">Owala FreeSip &amp; Quencher ile fiyat (~3.100 TL), ağırlık ve soğuk kısıtını kıyaslar.</p></div>
             <div class="step-card"><span class="step-num">4</span><div class="fw-700" style="font-size:12.5px;">Deneme</div><p style="font-size:11px;">Mağazada flip pipet açma, katlanır sap ve ters çevirme testi yapar.</p></div>
-            <div class="step-card active"><span class="step-num">5</span><div class="fw-700" style="font-size:12.5px;">Benimseme</div><p style="font-size:11px;">Spor/ofis ana matarası olur; QR kaydı yapıp çevresine önerir.</p></div>
+            <div class="step-card active"><span class="step-num">5</span><div class="fw-700" style="font-size:12.5px;">Benimseme</div><p style="font-size:11px;">Spor/ofis ana matarası olur; düzenli kullanır ve çevresine önerir.</p></div>
           </div>
 
           <div class="split-55-45 flex-1 anim d3">
@@ -808,78 +808,93 @@
     },
 
     /* ======================================================================
-       SLIDE 26 · ENDÜSTRİYEL (B2B) PAZAR: 5 FARK & NELER
+       SLIDE 26 · ENDÜSTRİYEL (B2B) PAZAR: B2C Mİ B2B Mİ?, 5 FARK & TÜRETİLMİŞ TALEP
        ====================================================================== */
     {
       chapterCode: '11',
       chapter: 'Endüstriyel Pazar',
-      title: 'B2B Pazar: 5 Temel Fark, Türetilmiş Talep ve Neler Alınır?',
-      summary: 'Tüketici pazarından 5 fark · Türetilmiş talep · Çift yönlü B2B (Alıcı & Satıcı Stanley)',
+      title: 'B2C mi, B2B mi? 5 Temel Fark ve Türetilmiş Talep',
+      summary: 'Net karar: IceFlow öncelikle B2C ürünü · B2B karşılığı · 5 fark · Türetilmiş talep',
       html: `
         <div class="slide-head anim d1">
           <div>
             <div class="slide-kicker">11 · ENDÜSTRİYEL (B2B) PAZAR · BÖLÜM 6 (s. 174–176)</div>
-            <h2 class="slide-title">Endüstriyel Pazar: 5 Fark, Türetilmiş Talep &amp; Neler?</h2>
-            <p class="slide-subtitle">Başka ürün üretmek, işletmek veya yeniden satmak için alım yapan örgütler pazarı. Stanley hem <strong>endüstriyel alıcı</strong> hem <strong>endüstriyel satıcıdır</strong>.</p>
+            <h2 class="slide-title">B2C mi, B2B mi? 5 Fark ve Türetilmiş Talep</h2>
+            <p class="slide-subtitle">Önce net karar: <strong>IceFlow™ Flip Straw (0,89 L) öncelikle bir B2C (tüketici) ürünüdür</strong>; ancak bayiler, kurumsal wellness alımları ve üretim girdileri yönüyle B2B pazarda da yer alır.</p>
           </div>
           <div class="head-badges">
-            <span class="badge badge-pine">B2C’den 5 Temel Fark</span>
-            <span class="badge badge-copper">Türetilmiş Talep &amp; Çift Yönlü B2B</span>
+            <span class="badge badge-copper">● ICEFLOW: ÖNCELİKLE B2C</span>
+            <span class="badge badge-pine">5 Temel Fark · Türetilmiş Talep</span>
           </div>
         </div>
 
-        <div class="slide-body">
+        <div class="slide-body" style="gap:10px;">
+          <!-- Explicit B2C vs B2B Verdict Strip -->
+          <div class="grid-2 anim d2" style="gap:10px;">
+            <div class="card card-copper" style="padding:9px 13px; gap:3px; border:2px solid var(--copper-500);">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <span class="card-kicker" style="margin:0;">B2C · TÜKETİCİ PAZARI (ANA PAZAR)</span>
+                <span class="badge badge-copper" style="font-size:9.5px; padding:2px 7px;">● ICEFLOW BURADA</span>
+              </div>
+              <p style="font-size:11.6px;"><strong>Bireysel spor/ofis alıcısı (ör. Selin, 29):</strong> Kendi kullanımı için <code>tr.stanley1913.com</code> veya Boyner’den 1 adet alır (~2.900–3.499 TL); çok sayıda küçük alıcı, kişisel ve duygusal karar.</p>
+            </div>
+            <div class="card card-pine" style="padding:9px 13px; gap:3px;">
+              <div class="card-kicker" style="margin:0;">B2B · ENDÜSTRİYEL PAZAR KARŞILIĞI (ÇİFT YÖNLÜ)</div>
+              <p style="font-size:11.6px;"><strong>Satıcı Stanley:</strong> Yetkili bayiler (Boyner, Beymen, D&amp;R) + çalışanlarına toplu <em>logolu IceFlow wellness kiti</em> alan şirketler/spor zincirleri. <strong>Alıcı PMI:</strong> 18/8 çelik, flip pipet, conta ve kalıp tedariki.</p>
+            </div>
+          </div>
+
           <div class="split-55-45 flex-1">
             <!-- 5 Differences -->
-            <div class="card anim d2">
+            <div class="card anim d2" style="padding:11px 14px; gap:4px;">
               <div class="card-kicker">TÜKETİCİ PAZARINDAN (B2C) 5 TEMEL FARK (s. 174–176)</div>
-              <ul class="clean-list mt-4">
-                <li><strong>1. Daha Az Sayıda Ama Çok Büyük Alıcı:</strong> Tek bir perakende zinciri (Target / Boyner) veya kurumsal banka tek sözleşmede binlerce adet alır.</li>
-                <li><strong>2. Türetilmiş Talep:</strong> Endüstriyel talep nihai tüketici talebinden doğar: <strong>Tüketicinin IceFlow 0,89 L talebi → Stanley’nin %90 geri dönüştürülmüş 18/8 çelik, BPA-free flip pipet ve silikon conta talebini</strong>; çalışan wellness ilgisi ise <strong>kurumsal logolu B2B siparişini</strong> doğurur.</li>
-                <li><strong>3. Esnek Olmayan &amp; Daha Dalgalı Talep:</strong> Çelik fiyatı kısa vadede artsa da üretim sürer (esnek değil); ancak nihai tüketici talebi %10 yavaşlayınca fabrika hammadde siparişi sert düşer (hızlandıran etki / dalgalı).</li>
-                <li><strong>4. Profesyonel &amp; Çok Kişili Karar:</strong> Eğitimli satın almacılar, mühendisler ve kalite uzmanları birlikte karar verir.</li>
-                <li><strong>5. Karmaşık Resmî Süreç &amp; Uzun Vadeli İlişki:</strong> Teknik şartname, kalite sertifikası (FDA/ISO), ihale ve çok yıllık tedarik sözleşmeleri.</li>
+              <ul class="clean-list mt-4" style="gap:4px;">
+                <li><strong>1. Daha Az Sayıda Ama Çok Büyük Alıcı:</strong> Tek bir banka, teknoloji şirketi veya perakende zinciri tek sözleşmede binlerce IceFlow alır.</li>
+                <li><strong>2. Türetilmiş Talep:</strong> Endüstriyel talep nihai tüketici talebinden doğar: <strong>Tüketicinin IceFlow talebi → PMI’ın %90 geri dönüştürülmüş 18/8 çelik ve flip pipet/conta talebini</strong>; çalışan wellness ilgisi ise <strong>kurumsal B2B siparişini</strong> doğurur.</li>
+                <li><strong>3. Esnek Olmayan &amp; Daha Dalgalı Talep:</strong> Çelik fiyatı kısa vadede artsa da üretim sürer (esnek değil); ancak nihai talep %10 yavaşlayınca fabrika hammadde siparişi sert düşer (dalgalı).</li>
+                <li><strong>4. Profesyonel &amp; Çok Kişili Karar:</strong> Kurumsal alımda satın alma, İK, sürdürülebilirlik ve üst yönetim birlikte karar verir.</li>
+                <li><strong>5. Karmaşık Resmî Süreç &amp; Uzun Vadeli İlişki:</strong> Teknik şartname, FDA/kurşunsuz sertifika, yazılı teklif (RFP) ve yıllık sözleşmeler.</li>
               </ul>
             </div>
 
-            <!-- Two-way B2B: What Stanley Buys & Sells -->
-            <div style="display:flex; flex-direction:column; gap:10px;" class="anim d3">
-              <div class="card card-pine flex-1">
-                <div class="card-kicker">ALICI OLARAK STANLEY (PMI) NELER SATIN ALIR?</div>
-                <div class="grid-2 mt-4" style="gap:8px;">
-                  <div style="background:rgba(255,255,255,0.08); padding:9px 11px; border-radius:10px;">
-                    <strong style="color:#f3c485; font-size:12px;">Ham Madde</strong>
-                    <p style="font-size:11.5px; margin-top:2px;">%90 geri dönüştürülmüş 304 (18/8) paslanmaz çelik, BPA-free Tritan/PP, silikon conta, toz boya.</p>
+            <!-- Two-way B2B Detail -->
+            <div style="display:flex; flex-direction:column; gap:9px;" class="anim d3">
+              <div class="card card-stone flex-1" style="padding:11px 13px; gap:6px;">
+                <div class="card-kicker">ÜRETİCİ ALICI OLARAK PMI NELER SATIN ALIR? (TÜRETİLMİŞ TALEP)</div>
+                <div class="grid-2" style="gap:7px;">
+                  <div style="background:#fff; border:1px solid var(--line); padding:7px 9px; border-radius:8px;">
+                    <strong style="color:var(--pine-800); font-size:11.6px;">Ham Madde</strong>
+                    <p style="font-size:11px; margin-top:2px;">%90 geri dönüştürülmüş 18/8 çelik, BPA-free Tritan/PP, silikon conta, toz boya.</p>
                   </div>
-                  <div style="background:rgba(255,255,255,0.08); padding:9px 11px; border-radius:10px;">
-                    <strong style="color:#f3c485; font-size:12px;">Ekipman &amp; Kalıp</strong>
-                    <p style="font-size:11.5px; margin-top:2px;">Vakum kaynak hatları, kapak enjeksiyon kalıpları, lazer gravür makineleri.</p>
+                  <div style="background:#fff; border:1px solid var(--line); padding:7px 9px; border-radius:8px;">
+                    <strong style="color:var(--pine-800); font-size:11.6px;">Ekipman &amp; Kalıp</strong>
+                    <p style="font-size:11px; margin-top:2px;">Vakum kaynak hatları, flip-straw enjeksiyon kalıpları, lazer gravür makineleri.</p>
                   </div>
-                  <div style="background:rgba(255,255,255,0.08); padding:9px 11px; border-radius:10px;">
-                    <strong style="color:#f3c485; font-size:12px;">Ambalaj</strong>
-                    <p style="font-size:11.5px; margin-top:2px;">FSC karton kutular, barkod/QR etiketleri, ihracat kolileri.</p>
+                  <div style="background:#fff; border:1px solid var(--line); padding:7px 9px; border-radius:8px;">
+                    <strong style="color:var(--pine-800); font-size:11.6px;">Ambalaj</strong>
+                    <p style="font-size:11px; margin-top:2px;">FSC karton kutular, seri/barkod etiketleri, ihracat kolileri.</p>
                   </div>
-                  <div style="background:rgba(255,255,255,0.08); padding:9px 11px; border-radius:10px;">
-                    <strong style="color:#f3c485; font-size:12px;">Hizmet</strong>
-                    <p style="font-size:11.5px; margin-top:2px;">Konteyner deniz lojistiği, gıda/kurşun test laboratuvarları, e-tedarik yazılımı.</p>
+                  <div style="background:#fff; border:1px solid var(--line); padding:7px 9px; border-radius:8px;">
+                    <strong style="color:var(--pine-800); font-size:11.6px;">Hizmet</strong>
+                    <p style="font-size:11px; margin-top:2px;">Denizyolu lojistiği, gıda/kurşun test laboratuvarları, e-tedarik yazılımı.</p>
                   </div>
                 </div>
               </div>
 
-              <div class="card card-copper">
-                <div class="card-kicker">SATICI OLARAK STANLEY’NİN B2B PAZARLARI</div>
-                <p><strong>Yeniden Satıcılar (Bayiler):</strong> Kutupayısı, Boyner, Beymen, spor/outdoor perakendecileri, Target, REI. <strong>Kurumsal B2B Alıcıları:</strong> Fitness/pilates zincirleri, maraton sponsorları ve çalışanlarına <em>logolu IceFlow wellness kiti</em> dağıtan teknoloji şirketleri &amp; bankalar.</p>
+              <div class="card" style="padding:9px 13px; gap:3px; border-left:4px solid var(--copper-500);">
+                <div class="card-kicker" style="margin:0;">SONRAKİ 2 SLAYTIN ODAK SENARYOSU (SATICI STANLEY B2B)</div>
+                <p style="font-size:11.5px;">B2B satın alma tipleri, merkezi ve 8 aşama; <strong>kurumsal bir şirketin / spor zincirinin çalışan wellness programı için toplu logolu IceFlow 0,89 L alımı</strong> üzerinden tutarlı biçimde incelenmiştir.</p>
               </div>
             </div>
           </div>
 
-          <div class="card card-stone p-12 anim d4">
+          <div class="card card-stone p-12 anim d4" style="padding:8px 12px;">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
               <span class="card-kicker" style="margin:0;">TÜRETİLMİŞ TALEP ZİNCİRİ</span>
               <div class="chain-strip" style="flex:1; min-width:520px;">
                 <div class="chain-node"><strong>1. Nihai Tüketici</strong><span>IceFlow 0,89 L alır</span></div>
                 <div class="chain-sep">→</div>
-                <div class="chain-node"><strong>2. Bayi &amp; Kurum</strong><span>Boyner / Spor zinciri siparişi</span></div>
+                <div class="chain-node"><strong>2. Bayi &amp; Kurum</strong><span>Boyner / Kurumsal sipariş</span></div>
                 <div class="chain-sep">→</div>
                 <div class="chain-node"><strong>3. Üretici (PMI)</strong><span>Kapasite &amp; kalıp planlar</span></div>
                 <div class="chain-sep">→</div>
@@ -890,29 +905,30 @@
         </div>
 
         <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 6, s. 174–176 · 5 fark ve çift yönlü türetilmiş talep açıkça gösterildi.</span>
+          <span>Kotler &amp; Armstrong, Bölüm 6, s. 174–176 · Net B2C/B2B kararı, 5 fark ve türetilmiş talep zinciri</span>
           <span>Bölüm 11 · Endüstriyel Pazar</span>
         </div>
       `
     },
 
     /* ======================================================================
-       SLIDE 27 · ENDÜSTRİYEL SATIN ALMA TİPLERİ (4 TİP)
+       SLIDE 27 · ENDÜSTRİYEL SATIN ALMA TİPLERİ (4 TİP · TEK TUTARLI SENARYO)
        ====================================================================== */
     {
       chapterCode: '11',
       chapter: 'B2B Alım Tipleri',
-      title: 'Endüstriyel Satın Alma Tipleri: 4 Durum Ayrı Örneklerle',
+      title: 'Endüstriyel Satın Alma Tipleri: Kurumsal IceFlow™ Alımı',
       summary: 'Düz Yeniden · Değiştirilmiş Yeniden · Yeni Görev · Sistem Satın Alma (Anahtar Teslim)',
       html: `
         <div class="slide-head anim d1">
           <div>
             <div class="slide-kicker">11 · ENDÜSTRİYEL SATIN ALMA · KİTAP s. 177</div>
             <h2 class="slide-title">Endüstriyel Satın Alma Tipleri (4 Durum)</h2>
-            <p class="slide-subtitle">Düz yeniden alımdan <strong>Sistem Satın Alma</strong>ya (anahtar teslim çözüm) kadar 4 temel durumun her biri somut Stanley örnekleriyle incelendi.</p>
+            <p class="slide-subtitle"><strong>Tek tutarlı B2B senaryosu:</strong> Bir şirketin veya spor zincirinin çalışan wellness programı için Stanley’den toplu <strong>logolu IceFlow™ Flip Straw (0,89 L)</strong> satın alması.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-pine">4 Endüstriyel Satın Alma Durumu</span>
+            <span class="badge badge-copper">Satıcı Yönü: Kurumsal B2B</span>
           </div>
         </div>
 
@@ -923,8 +939,8 @@
               <div class="card-title">Düz (Doğrudan) Yeniden Satın Alma</div>
               <p>Alıcının hiçbir değişiklik yapmadan rutin olarak yeniden sipariş vermesidir.</p>
               <div class="card card-stone p-12 mt-4">
-                <div class="card-kicker">STANLEY ÖRNEĞİ</div>
-                <p><strong>Alıcı PMI:</strong> Onaylı tedarikçiden her çeyrek aynı spesifikasyonda 18/8 çelik rulo ve flip pipet siparişi.<br/><strong>Bayi (B2B):</strong> Kutupayısı’nın sezonluk <strong>IceFlow 0,89 L</strong> stok yenilemesi.</p>
+                <div class="card-kicker">KURUMSAL ICEFLOW ÖRNEĞİ</div>
+                <p>Mevcut kurumsal müşterinin (ör. banka / spor zinciri) her yıl yeni başlayan çalışanlara değişiklik yapmadan aynı şartlarda <strong>500 adet logolu IceFlow 0,89 L</strong> rutin siparişi vermesi.<br/><em style="font-size:10.6px; color:var(--ink-500);">(Üretim yönü: PMI’ın çeyreklik rutin çelik/pipet siparişi.)</em></p>
               </div>
             </div>
 
@@ -933,8 +949,8 @@
               <div class="card-title">Değiştirilmiş Yeniden Satın Alma</div>
               <p>Ürün özellikleri, fiyat, teslim koşulları veya tedarikçinin güncellenmek istenmesidir.</p>
               <div class="card card-copper p-12 mt-4">
-                <div class="card-kicker">STANLEY ÖRNEĞİ</div>
-                <p><strong>IceFlow Revizyonu:</strong> Kullanıcıların <em>pipet sertliği/vakum</em> şikâyetini azaltmak için yeni silikon conta &amp; kolay açılır kapak spesifikasyonu veya <strong>IceFlow 2.0 AeroLight</strong> hafif çelik tedariki.</p>
+                <div class="card-kicker">KURUMSAL ICEFLOW ÖRNEĞİ</div>
+                <p>Çalışanların <em>~600 g ağırlık ve pipet sertliği</em> geri bildirimi üzerine şirketin yeni dönemde <strong>%33 hafif IceFlow 2.0 AeroLight</strong> modeline geçmek, yeni kurumsal iskonto ve teslimat vadesi pazarlığı yapmak istemesi.</p>
               </div>
             </div>
 
@@ -943,8 +959,8 @@
               <div class="card-title">Yeni Görev</div>
               <p>Bir ürün veya hizmetin ilk kez alınması; en geniş araştırma, en uzun süreç ve en kalabalık satın alma merkezi.</p>
               <div class="card card-rose p-12 mt-4">
-                <div class="card-kicker" style="color:var(--rose-600);">STANLEY ÖRNEĞİ</div>
-                <p><strong>Fabrika:</strong> <em>IceFlow 2.0 AeroLight</em> ince duvarlı bükülmüş çelik hattı kurulumu.<br/><strong>Kurumsal Müşteri:</strong> Bir fitness zincirinin / bankanın çalışan wellness programı için ilk kez 3.000 adet <strong>logolu IceFlow</strong> siparişi.</p>
+                <div class="card-kicker" style="color:var(--rose-600);">KURUMSAL ICEFLOW ÖRNEĞİ</div>
+                <p>Bir teknoloji şirketinin veya fitness zincirinin ilk kez başlattığı plastik azaltma &amp; çalışan wellness programı için <strong>3.000 adet logolu IceFlow 0,89 L</strong> alımına çıkması (Stanley vs Owala/Hydro Flask ihalesi).</p>
               </div>
             </div>
 
@@ -953,39 +969,39 @@
               <div class="card-title" style="color:#fff;">Sistem Satın Alma</div>
               <p>Sorunun tüm çözümünü parça parça değil, <strong>tek satıcıdan anahtar teslim paket</strong> olarak almaktır.</p>
               <div style="background:rgba(255,255,255,0.1); padding:10px 12px; border-radius:10px; margin-top:4px;">
-                <div class="card-kicker">STANLEY ÖRNEĞİ</div>
-                <p><strong>Üretimde:</strong> Tek tedarikçiden vakum kaynak + flip-straw sızdırmazlık testi + paketleme otomasyon hattı.<br/><strong>Kurumsal B2B’de:</strong> Şirketin <em>IceFlow 0,89 L + lazer logo + yedek pipet + özel kutu + adres teslim kargo</em> paketini tek elden alması.</p>
+                <div class="card-kicker">KURUMSAL ICEFLOW ÖRNEĞİ</div>
+                <p>Şirketin ürün, baskı ve dağıtımı ayrı ayrı yönetmek yerine Stanley B2B’den <strong>“IceFlow 0,89 L + Stanley Create lazer logo + yedek pipet + özel kutu + çalışan adresine kargo + resmî garanti”</strong> paketini tek elden alması.</p>
               </div>
             </div>
           </div>
 
           <div class="verdict-bar anim d3">
             <div class="verdict-icon">⇄</div>
-            <p><strong>STRATEJİK B2B NOTU:</strong> Satıcı olarak Stanley, <strong>Yeni Görev</strong> alımı yapan kurumsal şirketlere <em>anahtar teslim (Sistem Satın Alma)</em> lazer baskı + kutulama + teslimat paketi sunarak rakiplerinden ayrışır ve sonraki yıllarda bu müşteriyi <strong>Düz Yeniden Alım</strong> döngüsüne bağlar.</p>
+            <p><strong>STRATEJİK B2B NOTU:</strong> Satıcı olarak Stanley, <strong>Yeni Görev</strong> alımı yapan kurumsal şirketlere <em>anahtar teslim (Sistem Satın Alma)</em> lazer baskı + kutulama + teslimat paketi sunarak fiyat rekabetinden ayrışır ve sonraki yıllarda bu müşteriyi <strong>Düz Yeniden Alım</strong> döngüsüne bağlar.</p>
           </div>
         </div>
 
         <div class="slide-foot">
-          <span>Kotler &amp; Armstrong, Bölüm 6, s. 177 · 4 endüstriyel satın alma tipinin her biri somut Stanley örnekleriyle gösterildi.</span>
+          <span>Kotler &amp; Armstrong, Bölüm 6, s. 177 · 4 endüstriyel satın alma tipinin tamamı tek tutarlı kurumsal IceFlow senaryosunda işlendi.</span>
           <span>Bölüm 11 · B2B Alım Tipleri</span>
         </div>
       `
     },
 
     /* ======================================================================
-       SLIDE 28 · SATIN ALMA MERKEZİ (5 ROL) & 8 AŞAMALI SÜREÇ
+       SLIDE 28 · SATIN ALMA MERKEZİ (5 ROL) & 8 AŞAMALI SÜREÇ (TEK SENARYO)
        ====================================================================== */
     {
       chapterCode: '11',
       chapter: 'Merkez & Süreç',
       title: 'Satın Alma Merkezi (5 Rol) ve 8 Aşamalı B2B Süreci',
-      summary: 'Kullanıcı · Etkileyici · Satın Almacı · Karar Verici · KAPI BEKÇİSİ + 8 aşama',
+      summary: 'Senaryo: Bir şirketin çalışan wellness programı için 3.000 adet logolu IceFlow alımı (Yeni Görev)',
       html: `
         <div class="slide-head anim d1">
           <div>
             <div class="slide-kicker">11 · ENDÜSTRİYEL SATIN ALMA · KİTAP s. 178–181</div>
             <h2 class="slide-title">Satın Alma Merkezi ve 8 Aşamalı Süreç</h2>
-            <p class="slide-subtitle">Senaryo: <strong>(A) Stanley’nin yeni nesil kolay açılır sızdırmaz IceFlow flip-straw kapak tedarikçisi seçimi</strong> veya <strong>(B) Kurumsal wellness paketi için 3.000 adet logolu IceFlow alımı</strong>.</p>
+            <p class="slide-subtitle"><strong>Senaryo (Yeni Görev):</strong> Bir teknoloji şirketinin / bankanın çalışan wellness ve sıfır-plastik programı için ilk kez <strong>3.000 adet logolu IceFlow™ Flip Straw (0,89 L)</strong> satın alması.</p>
           </div>
           <div class="head-badges">
             <span class="badge badge-copper">5 Satın Alma Merkezi Rolü · 8 Aşama</span>
@@ -998,48 +1014,48 @@
             <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 1</div>
               <div class="fw-700" style="font-size:12.8px;">Kullanıcılar</div>
-              <p style="font-size:11px; line-height:1.32;">Fabrika hattı / kurumsal hediye personeli. <em class="text-pine">“Gün boyu işimi kolaylaştırır mı?”</em></p>
+              <p style="font-size:11px; line-height:1.32;">Şirket çalışanları (hibrit ofis &amp; spor). <em class="text-pine">“Çantamda akıtmadan gün boyu taşır mıyım?”</em></p>
             </div>
             <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 2</div>
               <div class="fw-700" style="font-size:12.8px;">Etkileyiciler</div>
-              <p style="font-size:11px; line-height:1.32;">Kalite/Ar-Ge mühendisi (FDA/CPSC) / İK. <em class="text-pine">“Kurşunsuz ve teknik standart tam mı?”</em></p>
+              <p style="font-size:11px; line-height:1.32;">İK / Çalışan Deneyimi, İSG &amp; Sürdürülebilirlik ekibi. <em class="text-pine">“Kurşunsuz sertifika ve %90 geri dön. çelik tam mı?”</em></p>
             </div>
             <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 3</div>
               <div class="fw-700" style="font-size:12.8px;">Satın Almacılar</div>
-              <p style="font-size:11px; line-height:1.32;">Satın Alma Departmanı. <em class="text-pine">“Birim fiyat, vade ve teslimat eşdeğer mi?”</em></p>
+              <p style="font-size:11px; line-height:1.32;">Kurumsal Satın Alma Departmanı. <em class="text-pine">“Birim fiyat, vade, lazer baskı ve teslimat eşdeğer mi?”</em></p>
             </div>
             <div class="card" style="padding:9px 11px; gap:3px;">
               <div class="card-kicker">ROL 4</div>
               <div class="fw-700" style="font-size:12.8px;">Karar Vericiler</div>
-              <p style="font-size:11px; line-height:1.32;">Tedarik Direktörü, CFO veya Genel Müdür. <em class="text-pine">“Bütçeye ve marka prestijimize değer mi?”</em></p>
+              <p style="font-size:11px; line-height:1.32;">Genel Müdür, CFO veya İK Direktörü. <em class="text-pine">“Bütçeye ve işveren markası prestijimize değer mi?”</em></p>
             </div>
             <div class="card card-pine" style="padding:9px 11px; gap:3px; border:2px solid var(--copper-400);">
               <div class="card-kicker">ROL 5 ★ KRİTİK</div>
               <div class="fw-700" style="font-size:12.8px; color:#fff;">Kapı Bekçileri</div>
-              <p style="font-size:11px; line-height:1.32;">Yönetici asistanı, sekreter, ön eleme. <em style="color:#f3c485;">“Bu teklifi üst yönetime iletmeli miyim?”</em></p>
+              <p style="font-size:11px; line-height:1.32;">Yönetici asistanı, sekreter, ihale ön eleme. <em style="color:#f3c485;">“Stanley teklifini üst yönetime iletmeli miyim?”</em></p>
             </div>
           </div>
 
           <!-- 8 Stages -->
           <div class="card anim d3" style="padding:13px 15px; gap:8px;">
-            <div class="card-kicker">8 AŞAMALI ENDÜSTRİYEL SATIN ALMA SÜRECİ (ÖRNEK: YENİ NESİL ICEFLOW FLIP-STRAW KAPAK TEDARİKÇİSİ)</div>
+            <div class="card-kicker">8 AŞAMALI ENDÜSTRİYEL SATIN ALMA SÜRECİ (3.000 ADET LOGOLU ICEFLOW WELLNESS ALIMI)</div>
             <div class="grid-4" style="gap:9px;">
-              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">01</span><span>Sorunun Tanınması</span></div><p>IceFlow’da pipet sertliği/vakum şikâyetleri ve kurşunsuz güven beklentisi.</p></div>
-              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">02</span><span>Genel İhtiyaç Tanımı</span></div><p>Yıllık yüksek kapasite, tek elle yumuşak açılış ve tam sızdırmazlık hedefi.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">03</span><span>Ürün Spesifikasyonu</span></div><p>Ar-Ge: 18/8 %90 geri dönüştürülmüş çelik, FDA/BPA-free, sızdırmazlık toleransı.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">04</span><span>Tedarikçi Araştırması</span></div><p>Asya, Avrupa ve Amerika’da sertifikalı üreticilerin taranması.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">05</span><span>Teklif İsteme (RFP)</span></div><p>Birim fiyat, kalıp maliyeti, teslim süresi ve laboratuvar numunesi talebi.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">06</span><span>Tedarikçi Seçimi</span></div><p>Yalnızca en düşük fiyat değil; kalite tutarlılığı, etik üretim ve zamanında teslimat.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">07</span><span>Sipariş Rutini</span></div><p>Çeyreklik teslim takvimi, kalite kontrol protokolü ve garanti koşulları.</p></div>
-              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">08</span><span>Performans Değerlendirme</span></div><p>Hata/iade oranı, teslimat sadakati ve sözleşme yenileme kararı.</p></div>
+              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">01</span><span>Sorunun Tanınması</span></div><p>Ofiste pet şişe tüketimi yüksek; İK kalıcı ve prestijli sıfır-plastik wellness hediyesi arıyor.</p></div>
+              <div class="stage8-card stage8-early"><div class="stage8-head"><span class="stage8-num">02</span><span>Genel İhtiyaç Tanımı</span></div><p>3.000 çalışan için çantada sızdırmaz, ömür boyu dayanıklı, kurumsal logolu matara ihtiyacı.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">03</span><span>Ürün Spesifikasyonu</span></div><p>0,89 L hacim, %90 geri dön. 18/8 çelik, BPA-free/kurşunsuz sertifika, lazer logo ve 48 sa buz kriteri.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">04</span><span>Tedarikçi Araştırması</span></div><p>Stanley Türkiye B2B (<code>tr.stanley1913.com</code>), Owala, Hydro Flask ve promosyon tedarikçilerinin taranması.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">05</span><span>Teklif İsteme (RFP)</span></div><p>Birim fiyat, lazer gravür + kutu maliyeti, teslim süresi ve fiziksel numune IceFlow talebi.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">06</span><span>Tedarikçi Seçimi</span></div><p>Sadece en düşük fiyat değil; 1913 prestiji, Built for Life® garanti, kurşunsuz sertifika ve teslim güveni.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">07</span><span>Sipariş Rutini</span></div><p>3.000 adetlik teslim takvimi, kalite kabul protokolü, çalışan adresine kargo ve kurumsal fatura/garanti kapsamı.</p></div>
+              <div class="stage8-card"><div class="stage8-head"><span class="stage8-num">08</span><span>Performans Değerlendirme</span></div><p>Çalışan memnuniyet anketi, hasarlı/iade oranı ve ertesi yıl Düz Yeniden Alım sözleşme yenileme kararı.</p></div>
             </div>
           </div>
 
           <div class="verdict-bar anim d4" style="padding:10px 15px;">
             <div class="verdict-icon" style="width:32px; height:32px; font-size:15px;">💡</div>
-            <p style="font-size:12.5px;"><strong>SÜPER B2B HAMLESİ:</strong> Satıcı firma (Stanley B2B ekibi) <strong>ücretsiz numune ve lazer tasarım danışmanlığıyla 1. ve 2. aşamaya erken girerse</strong>, 3. aşamadaki teknik şartnameyi kendi kalite üstünlüğüne göre şekillendirme avantajı kazanır.</p>
+            <p style="font-size:12.5px;"><strong>SÜPER B2B HAMLESİ:</strong> Satıcı Stanley B2B ekibi <strong>ücretsiz numune IceFlow ve lazer tasarım danışmanlığıyla 1. ve 2. aşamaya erken girerse</strong>, 3. aşamadaki teknik şartnameyi kendi kalite üstünlüğüne (<em>48 sa buz, sızdırmaz flip-straw, %90 geri dön. çelik</em>) göre şekillendirme avantajı kazanır.</p>
           </div>
         </div>
 
@@ -1084,7 +1100,7 @@
               <div class="card-kicker">2 · DEMOGRAFİK BÖLÜMLEME</div>
               <ul class="clean-list mt-4">
                 <li><strong>Yaş (● IceFlow):</strong> 18–38 yaş arası aktif genç profesyoneller ve üniversite öğrencileri (kadın &amp; erkek dengeli).</li>
-                <li><strong>Gelir &amp; Eğitim:</strong> Orta-üst / üst gelir (~2.900–3.350 TL veya 6 taksitle erişilebilir premium segment).</li>
+                <li><strong>Gelir &amp; Eğitim:</strong> Orta-üst / üst gelir (~2.900–3.499 TL veya 6 taksitle erişilebilir premium segment).</li>
               </ul>
             </div>
 
@@ -1267,9 +1283,9 @@
                 <div class="card-kicker">ALGIYI NELER ETKİLER? (KİTAP s. 218 · 6 UNSUR)</div>
                 <ul class="clean-list mt-4">
                   <li><strong>1. Marka İmajı &amp; Miras:</strong> 1913 kuruluş yılı, kanatlı ayı logosu ve <em>Built for Life®</em> ömür boyu garanti vaadi.</li>
-                  <li><strong>2. Fiyat Sinyali:</strong> IceFlow’un <strong>~2.900–3.350 TL</strong> bandı premium kalite sinyali verirken Quencher’dan daha erişilebilir giriş sunar.</li>
+                  <li><strong>2. Fiyat Sinyali:</strong> IceFlow’un <strong>~2.900–3.499 TL</strong> bandı premium kalite sinyali verirken Quencher’dan daha erişilebilir giriş sunar.</li>
                   <li><strong>3. Ürün Tasarımı &amp; Ambalaj:</strong> Entegre flip-straw, üstten katlanır taşıma sapı, daraltılmış bardaklık tabanı ve canlı spor renkleri.</li>
-                  <li><strong>4. Mağaza / Kanal Deneyimi:</strong> Target, Beymen, Boyner ve Kutupayısı rafları (vs sahte pazaryerinin algı aşındırması).</li>
+                  <li><strong>4. Mağaza / Kanal Deneyimi:</strong> <code>tr.stanley1913.com</code>, Target, Beymen ve Boyner seçkin rafları (vs sahte pazaryerinin algı aşındırması).</li>
                   <li><strong>5. Reklam &amp; Ünlü Yüzler:</strong> Messi, Olivia Rodrigo, Starbucks ve Barbie iş birlikleri.</li>
                   <li><strong>6. Kullanıcı Yorumları &amp; Viral Kanıt:</strong> Yanan araba videosu (+ güven) vs XRF kurşun testi (− endişe).</li>
                 </ul>
@@ -1281,7 +1297,7 @@
                     <div class="pmap-thumb"><img src="assets/products/iceflow.png" alt="Stanley IceFlow Flip Straw 0,89 L" /></div>
                     <div>
                       <div class="card-kicker">● SEÇİLİ ÜRÜN · STANLEY ICEFLOW FLIP STRAW (0,89 L)</div>
-                      <p style="margin-top:3px;"><strong>Sağ Üst (~2.900–3.350 TL):</strong> Quencher’dan daha erişilebilir fiyatta tam sızdırmaz spor matarası. Birebir rakip: aynı fiyat bandındaki <em>Owala FreeSip</em>.</p>
+                      <p style="margin-top:3px;"><strong>Sağ Üst (~2.900–3.499 TL):</strong> Quencher’dan daha erişilebilir fiyatta tam sızdırmaz spor matarası. Birebir rakip: aynı fiyat bandındaki <em>Owala FreeSip</em>.</p>
                     </div>
                   </div>
                 </div>
@@ -1521,7 +1537,7 @@
               <div class="card card-stone p-12">
                 <div class="card-kicker">DESTEKLEYİCİ</div>
                 <div class="fw-700" style="font-size:13.5px;">2. Hizmet</div>
-                <p style="font-size:11.3px;">Built for Life® ömür boyu garanti, ücretsiz kapak değişimi ve Kutupayısı QR destek.</p>
+                <p style="font-size:11.3px;">Built for Life® ömür boyu garanti, ücretsiz kapak değişimi ve <code>tr.stanley1913.com</code> teknik servis desteği.</p>
               </div>
               <div class="card card-stone p-12">
                 <div class="card-kicker">DESTEKLEYİCİ</div>
@@ -1531,7 +1547,7 @@
               <div class="card card-stone p-12">
                 <div class="card-kicker">DESTEKLEYİCİ</div>
                 <div class="fw-700" style="font-size:13.5px;">4. Kanal</div>
-                <p style="font-size:11.3px;">Target, Beymen, Boyner, REI ve stanley1913.com seçkin dağıtım kapsamı.</p>
+                <p style="font-size:11.3px;"><code>tr.stanley1913.com</code>, Target, Beymen, Boyner ve REI seçkin dağıtım kapsamı.</p>
               </div>
               <div class="card card-stone p-12">
                 <div class="card-kicker">SINIRLI ROL</div>
@@ -1573,9 +1589,9 @@
           <div class="grid-2 flex-1 anim d2">
             <div class="card interactive" style="border-left:5px solid var(--rose-500);">
               <div class="card-kicker" style="color:var(--rose-600);">AKSİYON 01 · GÜVEN &amp; SAHTE ICEFLOW KALKANI</div>
-              <div class="card-title">Kurşunsuz Sertifika + Anlık Kutupayısı QR Doğrulama</div>
-              <p><strong>Bulgu:</strong> Pazaryerlerindeki sahte IceFlow ilanları ve çatı markadaki kurşun tartışması ~3.100 TL alımında algılanan riski artırıyor.</p>
-              <p><strong>Aksiyon:</strong> Bağımsız <em>kurşunsuz vakum sertifikası</em> yayımlamak + kutu/taban anlık QR doğrulama ile yetkili garanti kapsamını şeffafça göstermek.</p>
+              <div class="card-title">Kurşunsuz Sertifika + Anlık Dinamik QR Doğrulama (Yeni)</div>
+              <p><strong>Bulgu:</strong> Pazaryerlerindeki sahte IceFlow ilanları, kurşun algısı ve fatura bazlı garantide ürün doğrulama eksikliği algılanan riski artırıyor.</p>
+              <p><strong>Aksiyon:</strong> Bağımsız <em>kurşunsuz vakum sertifikası</em> yayımlamak + <code>tr.stanley1913.com</code> üzerinden kutu/taban anlık QR orijinallik doğrulaması başlatmak.</p>
               <div class="mt-4"><span class="badge badge-pine">Kavram: Proaktif Yanıt &amp; Algı</span> <span class="badge badge-copper">KPI: QR aktivasyon oranı, güven skoru</span></div>
             </div>
 
@@ -1597,9 +1613,9 @@
 
             <div class="card interactive" style="border-left:5px solid var(--slate-700);">
               <div class="card-kicker" style="color:var(--slate-700);">AKSİYON 04 · PAZARYERİ CRM KÖR NOKTASI &amp; KURUMSAL WELLNESS</div>
-              <div class="card-title">QR ile Ücretsiz Yedek Pipet Teşviki + B2B Sistem Satın Alma</div>
-              <p><strong>Bulgu:</strong> Trendyol/Hepsiburada alıcıları QR kaydı yapmadığında PBS kör noktası oluşuyor; spor/kurumsal wellness pazarı ise hızla büyüyor.</p>
-              <p><strong>Aksiyon:</strong> Kutu içi QR kaydı yapana ücretsiz yedek pipet teşviki (PBS/CRM kazanımı) + şirket ve spor kulüplerine <em>logolu IceFlow anahtar teslim</em> B2B paketi.</p>
+              <div class="card-title">İsteğe Bağlı QR Kaydına Ücretsiz Yedek Pipet + B2B Sistem Alım</div>
+              <p><strong>Bulgu:</strong> Mevcutta ürün kaydı gerekmediğinden Trendyol/Boyner alıcıları <code>tr.stanley1913.com</code> CRM’ine girmiyor (PBS kör noktası); kurumsal wellness pazarı hızla büyüyor.</p>
+              <p><strong>Aksiyon:</strong> Kutu içi isteğe bağlı QR kaydı yapana ücretsiz yedek pipet teşviki (CRM kazanımı) + şirket ve spor kulüplerine <em>logolu IceFlow anahtar teslim</em> B2B paketi.</p>
               <div class="mt-4"><span class="badge badge-pine">Kavram: PBS/CRM &amp; B2B Sistem Alım</span> <span class="badge badge-copper">KPI: Pazaryeri QR kaydı, B2B ciro payı, ROMI</span></div>
             </div>
           </div>
@@ -1650,7 +1666,7 @@
                   <li><strong>Fast Company, Fortune, Forbes &amp; Modern Retail (2024–2026):</strong> Stanley ciro büyümesi ($73M→$800M+), Terence Reilly → Matt Navarro liderlik geçişi, kurşun lehim davaları ve Owala/YETI rekabeti.</li>
                   <li><strong>PR Newswire (Kasım 2024):</strong> Lionel Messi × Stanley 1913 iş birliği ve Quencher ProTour Flip Straw lansmanı.</li>
                   <li><strong>Rakip Resmi Beyanları:</strong> YETI (SEC Filings), Hydro Flask &amp; Thermos resmi misyon belgeleri.</li>
-                  <li><strong>Türkiye Pazarı &amp; Makro Veriler (Aralık 2026):</strong> Kutupayısı garanti/QR, Boyner, Trendyol, Akakçe, Cimri &amp; Şikayetvar <em>IceFlow 0,89 L</em> fiyat/yorum taraması; TÜİK Kasım 2026 TÜFE (%30,08) ve 31 Aralık 2025 ilave gümrük vergisi kararı.</li>
+                  <li><strong>Türkiye Pazarı &amp; Makro Veriler (Aralık 2026):</strong> <code>tr.stanley1913.com</code> resmî TR mağaza &amp; garanti portalı (operasyon/distribütör: Kutupayısı), Boyner, Trendyol, Akakçe, Cimri &amp; Şikayetvar <em>IceFlow 0,89 L</em> taraması; TÜİK Kasım 2026 TÜFE (%30,08) ve 31 Aralık 2025 ilave gümrük vergisi kararı.</li>
                 </ul>
               </div>
             </div>
